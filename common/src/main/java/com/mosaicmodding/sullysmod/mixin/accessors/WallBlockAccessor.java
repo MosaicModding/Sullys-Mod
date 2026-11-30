@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.mixin;
+package com.mosaicmodding.sullysmod.mixin.accessors;
 
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockState;

@@ -4,6 +4,8 @@ import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.tessera.TesseraCore;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.network.chat.Style;
+import net.minecraft.network.chat.TextColor;
 
 import java.util.HashMap;
 
@@ -19,6 +21,9 @@ public class SMConstants {
         public static final Component MOD_TAB = createTranslatable("itemGroup.sullysmod.sullysmod_tab", "Sully's Mod");
         public static final Component ARTIFACTS_TAB = createTranslatable("itemGroup.sullysmod.artifact_tab", "Ancient Artifacts");
 
+        private static final Style POLISHING_STYLE = Style.EMPTY.withColor(TextColor.fromRgb(8355711)).withItalic(true);
+        public static final Style ARTIFACT_DESC_STYLE = Style.EMPTY.withColor(TextColor.fromRgb(13290210)).withItalic(true);
+
         public static MutableComponent createTranslatable(String translatable, String translation) {
             if (TesseraCore.PLAT_HELPER.isDuringDatagen()) {
                 TRANSLATABLES.put(translatable, translation);
@@ -28,6 +33,10 @@ public class SMConstants {
 
         public static MutableComponent createModTranslatable(String translatable, String translation) {
             return createTranslatable(SullysMod.ID + "." + translatable, translation);
+        }
+
+        public static void artifactDesc(String artifactName, String desc) {
+            createTranslatable("artifact.sullysmod." + artifactName + ".desc", desc);
         }
 
         public static void init() {}

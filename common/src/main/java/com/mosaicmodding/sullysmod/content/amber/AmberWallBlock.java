@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
 import com.google.common.collect.ImmutableMap;
-import com.mosaicmodding.sullysmod.mixin.WallBlockAccessor;
+import com.mosaicmodding.sullysmod.mixin.accessors.WallBlockAccessor;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;

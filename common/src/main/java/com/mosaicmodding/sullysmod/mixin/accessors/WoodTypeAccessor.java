@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.mixin;
+package com.mosaicmodding.sullysmod.mixin.accessors;
 
 import net.minecraft.world.level.block.state.properties.WoodType;
 import org.spongepowered.asm.mixin.Mixin;

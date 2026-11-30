@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.registry;
 
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeGravelDecorator;
-import com.mosaicmodding.sullysmod.mixin.TreeDecoratorTypeAccessor;
+import com.mosaicmodding.sullysmod.mixin.accessors.TreeDecoratorTypeAccessor;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
 import net.minecraft.core.registries.Registries;

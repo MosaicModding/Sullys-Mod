@@ -1,6 +1,7 @@
 package com.mosaicmodding.sullysmod.registry;
 
 import com.mosaicmodding.sullysmod.content.artifacts.*;
+import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.registry.properties.SMBlockProperties;
 import com.mosaicmodding.sullysmod.registry.properties.SMFoods;
 import com.mosaicmodding.sullysmod.registry.properties.SMItemProperties;
@@ -23,8 +24,6 @@ import java.util.function.Supplier;
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 public class SMArtifacts {
-    //We have this here so KubeJS can access it!
-    //todo public static final Rarity ANCIENT = Rarity.create("sullysmod:ancient", style -> style.withColor(15107584));
 
     public static final List<RegSupplier<Item>> MOD_ARTIFACTS = new ArrayList<>();
     public static final Map<Supplier<Item>, Integer> TRADES = new HashMap<>();
@@ -96,7 +95,6 @@ public class SMArtifacts {
     public static final RegSupplier<Block> DRIED_RED_FLOWER = registerPlaceable("dried_red_flower", "A delicate red flower that feels like home", () -> new ArtifactFlowerBlock(SMBlockProperties.ARTIFACT_FLOWER()), 22);
     public static final RegSupplier<Block> POTTED_DRIED_RED_FLOWER = RegHelper.registerBlock(path("potted_dried_red_flower"), () -> PlatHelper.newFlowerPot(() -> (FlowerPotBlock) Blocks.FLOWER_POT, DRIED_RED_FLOWER, SMBlockProperties.FLOWER_POT()));
 
-
     public static final RegSupplier<Block> BROKEN_BOWL = registerPlaceable("broken_bowl", "A large crack runs down the edge", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.BOWL(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 9);
     public static final RegSupplier<Block> BROKEN_VASE = registerPlaceable("broken_vase", "A large piece of the side is missing", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.VASE(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
     public static final RegSupplier<Block> BROKEN_CUP = registerPlaceable("broken_cup", "A small crack keeps it from retaining any liquid", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.CUP(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
@@ -155,7 +153,7 @@ public class SMArtifacts {
 
     private static RegSupplier<Item> registerArtifact(String name, String description, Supplier<Item> item, int price) {
         RegSupplier<Item> object = RegHelper.registerItem(path(name), item);
-        //todo SMTextUtil.artifactDesc(name, description);
+        SMConstants.Text.artifactDesc(name, description);
         MOD_ARTIFACTS.add(object);
         TRADES.put(object, price);
         return object;

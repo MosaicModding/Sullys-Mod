@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.mixin;
+package com.mosaicmodding.sullysmod.mixin.accessors;
 
 import com.mojang.serialization.MapCodec;
 import net.minecraft.world.level.levelgen.feature.treedecorators.TreeDecorator;

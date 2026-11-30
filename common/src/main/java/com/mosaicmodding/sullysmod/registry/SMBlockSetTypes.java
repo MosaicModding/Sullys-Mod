@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.registry;
 
-import com.mosaicmodding.sullysmod.mixin.BlockSetTypeAccessor;
+import com.mosaicmodding.sullysmod.mixin.accessors.BlockSetTypeAccessor;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
