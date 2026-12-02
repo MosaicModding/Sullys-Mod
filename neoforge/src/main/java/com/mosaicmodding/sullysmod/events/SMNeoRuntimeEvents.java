@@ -9,7 +9,7 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 public class SMNeoRuntimeEvents {
 
     @SubscribeEvent
-    private static void rightClickBlockEvent(PlayerInteractEvent.RightClickBlock event) {
+    static void rightClickBlockEvent(PlayerInteractEvent.RightClickBlock event) {
         var pickaxeStrippingResult = PickaxeStrippingHandler.handleInteraction(event.getEntity(), event.getLevel(), event.getHand(), event.getHitVec());
         if (pickaxeStrippingResult.consumesAction()) {
             event.setCancellationResult(pickaxeStrippingResult);

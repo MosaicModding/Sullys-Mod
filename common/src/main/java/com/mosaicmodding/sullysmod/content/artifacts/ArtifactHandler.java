@@ -22,13 +22,6 @@ public class ArtifactHandler {
             if (I18n.exists(descriptionKey)) {
                 components.add(Component.translatable(descriptionKey).withStyle(SMConstants.Text.ARTIFACT_DESC_STYLE));
             }
-
-            if (!itemStack.has(DataComponents.ATTRIBUTE_MODIFIERS)) return;
-
-            if (!itemStack.is(SMArtifacts.BROKEN_BOTTLE.get()) && !itemStack.is(SMArtifacts.PRIMITIVE_KNIFE.get())) {
-            }
         }
     }
-
-    
 }

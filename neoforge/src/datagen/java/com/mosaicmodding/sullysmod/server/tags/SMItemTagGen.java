@@ -27,5 +27,10 @@ public class SMItemTagGen extends TesseraItemTagsSystem {
         addCopies();
 
         this.tag(SMTags.Items.ARTIFACTS).addAll(SMArtifacts.MOD_ARTIFACTS.stream().map(RegSupplier::getKey).toList());
+        this.tag(SMTags.Items.HIDE_ATTRIBUTE_TOOLTIP)
+                .add(SMArtifacts.SMALL_DENTED_HELMET.get())
+                .add(SMArtifacts.LOST_CROWN.get())
+                .add(SMArtifacts.MINERS_HELMET.get())
+                .add(SMArtifacts.STONE_MASK.get());
     }
 }
