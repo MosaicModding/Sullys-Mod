@@ -8,18 +8,14 @@ import com.mosaicmodding.sullysmod.client.particle.RicochetParticle;
 import com.mosaicmodding.sullysmod.client.rendering.blockentity.AmberBER;
 import com.mosaicmodding.sullysmod.client.rendering.entity.BoulderingZombieRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.LanternfishRenderer;
-import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMBlockEntityTypes;
 import com.mosaicmodding.sullysmod.registry.SMEntityTypes;
 import com.mosaicmodding.sullysmod.registry.SMParticleTypes;
-import com.mosaicmodding.tessera.TesseraBlockProperties;
 import net.mehvahdjukaar.moonlight.api.misc.EventCalled;
 import net.mehvahdjukaar.moonlight.api.platform.ClientHelper;
-import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
 import net.minecraft.client.model.HumanoidArmorModel;
 import net.minecraft.client.model.geom.builders.CubeDeformation;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
-import net.minecraft.client.renderer.RenderType;
 
 public class SMClientRegistration {
 

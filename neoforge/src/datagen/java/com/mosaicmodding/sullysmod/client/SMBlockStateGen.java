@@ -2,11 +2,11 @@ package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.content.amber.AmberLayeredCauldronBlock;
+import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.core.SMUtils;
-import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_sets.SimpleBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
 import com.mosaicmodding.tessera.datagen.BlockStateSmithTypes;
 import com.mosaicmodding.tessera.datagen.ItemModelSmithTypes;
 import com.mosaicmodding.tessera.datagen.providers.block.TesseraBlockStateSystem;

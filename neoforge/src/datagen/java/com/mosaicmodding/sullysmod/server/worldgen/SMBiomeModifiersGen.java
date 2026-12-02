@@ -19,7 +19,6 @@ import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
 import java.util.Arrays;
 import java.util.List;
-import java.util.function.Supplier;
 
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 

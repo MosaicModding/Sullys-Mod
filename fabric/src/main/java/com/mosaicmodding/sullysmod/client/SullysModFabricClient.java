@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.client;
 
-import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.client.events.SMClientEventHandler;
+import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.tessera.TesseraBlockProperties;
 import com.mosaicmodding.tessera.api.TesseraFabricClientUtil;
 import net.fabricmc.api.ClientModInitializer;

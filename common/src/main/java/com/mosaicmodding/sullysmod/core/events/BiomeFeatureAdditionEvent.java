@@ -6,8 +6,6 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 
-import java.util.List;
-
 @FunctionalInterface
 public interface BiomeFeatureAdditionEvent {
     void register(TagKey<Biome> biomeTag, ResourceKey<PlacedFeature> placed, GenerationStep.Decoration decoration, String... requiredModFeatures);

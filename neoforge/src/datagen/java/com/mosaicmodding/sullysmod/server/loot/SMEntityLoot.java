@@ -1,8 +1,8 @@
 package com.mosaicmodding.sullysmod.server.loot;
 
+import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMEntityTypes;
 import com.mosaicmodding.sullysmod.registry.SMItems;
-import com.mosaicmodding.sullysmod.core.SMUtils;
 import net.minecraft.advancements.critereon.EntityFlagsPredicate;
 import net.minecraft.advancements.critereon.EntityPredicate;
 import net.minecraft.core.HolderLookup;

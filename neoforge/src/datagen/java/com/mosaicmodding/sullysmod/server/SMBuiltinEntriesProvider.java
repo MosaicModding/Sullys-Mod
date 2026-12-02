@@ -2,10 +2,10 @@ package com.mosaicmodding.sullysmod.server;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.registry.datapack.SMPetrifiedTreeVariants;
+import com.mosaicmodding.sullysmod.server.worldgen.SMBiomeModifiersGen;
 import com.mosaicmodding.sullysmod.server.worldgen.SMConfiguredFeatureGen;
 import com.mosaicmodding.sullysmod.server.worldgen.SMPetrifiedTreeVariantGen;
 import com.mosaicmodding.sullysmod.server.worldgen.SMPlacedFeatureGen;
-import com.mosaicmodding.sullysmod.server.worldgen.SMBiomeModifiersGen;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;

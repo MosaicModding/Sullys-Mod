@@ -2,9 +2,9 @@ package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.SMConstants;
+import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
-import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.tessera.datagen.providers.TesseraDefaultLangProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.BlockItem;

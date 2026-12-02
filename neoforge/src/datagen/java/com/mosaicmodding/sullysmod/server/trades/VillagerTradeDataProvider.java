@@ -1,26 +1,20 @@
 package com.mosaicmodding.sullysmod.server.trades;
 
 import com.mojang.serialization.Codec;
-import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
-import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.server.fabricated_conditions.DatagenConfigFlagCondition;
 import net.mehvahdjukaar.moonlight.api.trades.ModItemListing;
-import net.mehvahdjukaar.moonlight.api.trades.SimpleItemListing;
-import net.mehvahdjukaar.moonlight.api.util.Utils;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.item.trading.ItemCost;
 import net.neoforged.neoforge.common.conditions.ConditionalOps;
 import net.neoforged.neoforge.common.conditions.ICondition;
 import net.neoforged.neoforge.common.conditions.WithConditions;
 
 import java.nio.file.Path;
-import java.util.*;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 
 // Custom data provider for moonlight's data driven villager trades.

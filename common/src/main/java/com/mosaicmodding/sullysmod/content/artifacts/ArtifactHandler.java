@@ -1,11 +1,9 @@
 package com.mosaicmodding.sullysmod.content.artifacts;
 
 import com.mosaicmodding.sullysmod.core.SMConstants;
-import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
 import net.minecraft.Util;
 import net.minecraft.client.resources.language.I18n;
-import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;

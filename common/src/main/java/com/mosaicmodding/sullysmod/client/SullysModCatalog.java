@@ -7,7 +7,6 @@ import com.mojang.serialization.JsonOps;
 import com.mosaicmodding.sullysmod.SullysMod;
 import net.mehvahdjukaar.moonlight.api.client.gui.ModCatalogAPI;
 import net.mehvahdjukaar.moonlight.api.util.FileDownloadUtils;
-import net.mehvahdjukaar.moonlight.core.Moonlight;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 

@@ -5,8 +5,6 @@ import com.mosaicmodding.sullysmod.registry.SMRaritiesNeo;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Block;
 
-import java.util.function.Supplier;
-
 public class SMPlatHelperNeoImpl implements SMPlatHelper {
 
     @Override

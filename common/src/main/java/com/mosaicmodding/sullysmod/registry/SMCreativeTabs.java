@@ -12,11 +12,9 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 
-import java.util.Objects;
-
+import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 import static com.mosaicmodding.sullysmod.registry.SMBlocks.*;
 import static com.mosaicmodding.sullysmod.registry.SMItems.*;
-import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 public class SMCreativeTabs {
 

@@ -1,8 +1,8 @@
 package com.mosaicmodding.sullysmod.content.petrified;
 
 import com.mojang.serialization.MapCodec;
-import com.mosaicmodding.sullysmod.registry.datapack.SMBuiltInLootTables;
 import com.mosaicmodding.sullysmod.registry.SMTreeDecoratorTypes;
+import com.mosaicmodding.sullysmod.registry.datapack.SMBuiltInLootTables;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.random.SimpleWeightedRandomList;
 import net.minecraft.world.level.block.Blocks;
