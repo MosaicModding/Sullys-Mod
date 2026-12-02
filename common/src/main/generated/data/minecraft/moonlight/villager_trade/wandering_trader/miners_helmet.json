@@ -1,0 +1,26 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "type": "moonlight:simple",
+  "max_trades": 3,
+  "offer": {
+    "count": 15,
+    "id": "minecraft:emerald"
+  },
+  "price": {
+    "count": 1,
+    "id": "sullysmod:miners_helmet"
+  },
+  "price_multiplier": 1.0,
+  "xp": 15
+}

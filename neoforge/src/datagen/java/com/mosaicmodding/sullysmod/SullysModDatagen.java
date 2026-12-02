@@ -13,6 +13,8 @@ import com.mosaicmodding.sullysmod.server.tags.SMBiomeTagGen;
 import com.mosaicmodding.sullysmod.server.tags.SMBlockTagGen;
 import com.mosaicmodding.sullysmod.server.tags.SMEntityTypeTagGen;
 import com.mosaicmodding.sullysmod.server.tags.SMItemTagGen;
+import com.mosaicmodding.sullysmod.server.trades.SMTradeGen;
+import com.mosaicmodding.sullysmod.server.trades.VillagerTradeDataProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
@@ -63,6 +65,8 @@ public class SullysModDatagen {
 
         var dataMapGen = new SMDataMapGen(output, modRegistryProvider);
 
+        var villagerTradeGen = new SMTradeGen(output, modRegistryProvider);
+
         //Generator additions
         generator.addProvider(includeClient, languageGen);
         generator.addProvider(includeClient, itemModelGen);
@@ -81,6 +85,8 @@ public class SullysModDatagen {
         generator.addProvider(includeServer, recipeDatagen);
 
         generator.addProvider(includeServer, dataMapGen);
+
+        generator.addProvider(includeServer, villagerTradeGen);
 
     }
 }
