@@ -13,10 +13,11 @@ public class SullysModFabricClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ItemTooltipCallback.EVENT.register(SMClientEventHandler::onItemTooltip);
-        defineBlockRenderTypes();
+        //defineBlockRenderTypes();
     }
 
     //TODO for some reason this only works sometimes... Maybe thread problem?
+    @Deprecated
     private static void defineBlockRenderTypes() {
         for (var block : SMUtils.getAllModBlocks()) {
             if (block.get().properties() instanceof TesseraBlockProperties properties) {
