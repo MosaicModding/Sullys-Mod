@@ -8,6 +8,7 @@ import dev.uraneptus.fabricatedconditions.ConvertibleCondition;
 import dev.uraneptus.fabricatedconditions.fake_fabric.FakeFabricCondition;
 import net.neoforged.neoforge.common.conditions.ICondition;
 
+//Use this for datagen only
 public record DatagenConfigFlagCondition(String feature) implements ICondition, ConvertibleCondition {
     public static final MapCodec<DatagenConfigFlagCondition> CODEC = RecordCodecBuilder.mapCodec(
             builder -> builder.group(

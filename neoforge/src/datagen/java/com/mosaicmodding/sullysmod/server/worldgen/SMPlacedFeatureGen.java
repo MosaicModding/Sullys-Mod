@@ -16,19 +16,24 @@ import org.apache.commons.lang3.tuple.Pair;
 
 import java.util.List;
 
-import static com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions.CONFIGURED_PETRIFIED_TREE;
-import static com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions.CONFIGURED_PETRIFIED_TREE_SAPLING;
+import static com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions.*;
 
 public class SMPlacedFeatureGen {
 
     public static void add(BootstrapContext<PlacedFeature> context) {
 
-        registerBasicPlacedFeature(context, CONFIGURED_PETRIFIED_TREE_SAPLING, PlacementUtils.filteredByBlockSurvival(SMBlocks.PETRIFIED_WOOD_BLOCK_SET.getSapling().get()));
-        registerBasicPlacedFeature(context, CONFIGURED_PETRIFIED_TREE,
+        registerBasicPlacedFeature(context, PETRIFIED_TREE_SAPLING, PlacementUtils.filteredByBlockSurvival(SMBlocks.PETRIFIED_WOOD_BLOCK_SET.getSapling().get()));
+        registerBasicPlacedFeature(context, PETRIFIED_TREE,
                 RarityFilter.onAverageOnceEvery(7),
                 InSquarePlacement.spread(),
                 HeightRangePlacement.triangle(VerticalAnchor.bottom(), VerticalAnchor.absolute(0)),
                 EnvironmentScanPlacement.scanningFor(Direction.DOWN, BlockPredicate.solid(), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
+                BiomeFilter.biome()
+        );
+        registerBasicPlacedFeature(context, ARTIFACT_GRAVEL,
+                CountPlacement.of(40),
+                InSquarePlacement.spread(),
+                HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.absolute(62)),
                 BiomeFilter.biome()
         );
     }

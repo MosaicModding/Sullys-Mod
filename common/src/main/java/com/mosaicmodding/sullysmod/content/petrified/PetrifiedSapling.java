@@ -14,7 +14,7 @@ import java.util.Optional;
 public class PetrifiedSapling extends SaplingBlock {
 
     public PetrifiedSapling(Properties properties) {
-        super(new TreeGrower("petrified", Optional.empty(), Optional.of(SMWorldgenFeatureDefinitions.CONFIGURED_PETRIFIED_TREE_SAPLING.getLeft()), Optional.empty()), properties);
+        super(new TreeGrower("petrified", Optional.empty(), Optional.of(SMWorldgenFeatureDefinitions.PETRIFIED_TREE_SAPLING.getLeft()), Optional.empty()), properties);
     }
 
     @Override

@@ -10,6 +10,7 @@ import net.fabricmc.fabric.api.resource.conditions.v1.ResourceConditionType;
 import net.minecraft.core.HolderLookup;
 import org.jetbrains.annotations.Nullable;
 
+//Never use this! It's only used for parsing the previously faked condition from the json files
 public record ConfigFlagCondition(String feature) implements ResourceCondition {
     public static final MapCodec<ConfigFlagCondition> CODEC = RecordCodecBuilder.mapCodec(
             builder -> builder.group(

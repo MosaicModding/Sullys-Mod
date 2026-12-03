@@ -1,0 +1,9 @@
+{
+  "type": "sullysmod:optional_add_feature",
+  "biomes": "#sullysmod:artifact_gravel_generates_in",
+  "feature": "sullysmod:artifact_gravel",
+  "required_mod_features": [
+    "artifacts"
+  ],
+  "step": "underground_decoration"
+}

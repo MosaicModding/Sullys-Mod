@@ -1,4 +1,5 @@
-// 1.21.1	2026-11-19T02:47:52.7316874	Registries
+// 1.21.1	2026-12-03T21:27:53.7413257	Registries
+fcbb1813336fef2b1b4225871b16c1a0cf4b081e data/sullysmod/neoforge/biome_modifier/artifact_gravel.json
 2cd629ee3514fcd58598500a7d87153e91c26633 data/sullysmod/neoforge/biome_modifier/bouldering_zombie.json
 29feee506752b4c481dff426489989e978912ad8 data/sullysmod/neoforge/biome_modifier/lanternfish.json
 0953cbb5accebadb73eedf04425616d0614b2715 data/sullysmod/neoforge/biome_modifier/petrified_tree.json
@@ -22,7 +23,9 @@ ae9632e1244af2844102759b03a957832997fb91 data/sullysmod/sullysmod/petrified_tree
 d238d308e955a7b189c573e6373c960a0a08a85b data/sullysmod/sullysmod/petrified_tree_variants/small1.json
 ea7ff9a2cc30f8a3b230b4512805ba313ad5c820 data/sullysmod/sullysmod/petrified_tree_variants/small2.json
 a1fdb93dc34947ec7b6b365a1814a17a5c2ba5b2 data/sullysmod/sullysmod/petrified_tree_variants/small3.json
+5324443241a17f964d4162438fb50bbb5140dcb5 data/sullysmod/worldgen/configured_feature/artifact_gravel.json
 c9d09cdfd64514bd1d3c47ffd01c6db6b13d01fa data/sullysmod/worldgen/configured_feature/petrified_tree.json
 8835e323f3018af861ac1df4721941bf5a3e0052 data/sullysmod/worldgen/configured_feature/petrified_tree_sapling.json
+b01dbd57079b4bfc64b69a8cb38bef985b32ae7a data/sullysmod/worldgen/placed_feature/artifact_gravel.json
 c0ad2009b4653f8c2c77c140238ac912a5202830 data/sullysmod/worldgen/placed_feature/petrified_tree.json
 3efdbaf86f4e0abfc79afa94e83d8d96453854e4 data/sullysmod/worldgen/placed_feature/petrified_tree_sapling.json

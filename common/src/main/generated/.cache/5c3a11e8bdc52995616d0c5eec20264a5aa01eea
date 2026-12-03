@@ -1,3 +1,4 @@
-// 1.21.1	2026-11-19T02:10:41.0186677	Tags for minecraft:worldgen/biome mod id sullysmod
+// 1.21.1	2026-12-03T21:27:53.7398748	Tags for minecraft:worldgen/biome mod id sullysmod
+3ca2ed65c7371e33f6449245c8ef04ef39f2f00c data/sullysmod/tags/worldgen/biome/artifact_gravel_generates_in.json
 8b7d2428a2e24960c147b9733f1c5508f2f15552 data/sullysmod/tags/worldgen/biome/bouldering_zombie_spawn_in.json
 b020f6cdcd2d955793278b2f89a178a1d31e599a data/sullysmod/tags/worldgen/biome/petrified_tree_generates_in.json

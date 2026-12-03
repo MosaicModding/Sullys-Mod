@@ -5,6 +5,7 @@ import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.BiomeTagsProvider;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BiomeTags;
 import net.minecraft.world.level.biome.Biomes;
 import net.neoforged.neoforge.common.Tags;
@@ -38,5 +39,8 @@ public class SMBiomeTagGen extends BiomeTagsProvider {
                 .add(Biomes.LUSH_CAVES)
                 .add(Biomes.DRIPSTONE_CAVES);
         tag(SMTags.Biomes.PETRIFIED_TREE_GENERATES_IN).addTag(BiomeTags.IS_OVERWORLD);
+        tag(SMTags.Biomes.ARTIFACT_GRAVEL_GENERATES_IN)
+                .addTag(BiomeTags.IS_OVERWORLD)
+                .addOptionalTag(ResourceLocation.fromNamespaceAndPath("twilightforest", "in_twilight_forest"));
     }
 }

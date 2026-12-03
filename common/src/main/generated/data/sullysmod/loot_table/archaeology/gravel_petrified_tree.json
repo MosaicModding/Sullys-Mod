@@ -38,6 +38,17 @@
           "type": "minecraft:item",
           "name": "minecraft:music_disc_relic",
           "weight": 50
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "sullysmod:config_flag_loot_condition",
+              "feature": "artifacts"
+            }
+          ],
+          "name": "sullysmod:amber_encased_bug",
+          "weight": 50
         }
       ],
       "rolls": 1.0

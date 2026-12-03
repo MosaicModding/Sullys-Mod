@@ -5,6 +5,8 @@ import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import dev.uraneptus.fabricatedconditions.fake_fabric.FakeFabricCondition;
 
+//Never use this! It's only used for converting the neo condition to fabric.
+//Use DatagenConfigFlagCondition instead
 public record FakeFabricConfigFlagCondition(String feature) implements FakeFabricCondition {
     public static final MapCodec<FakeFabricConfigFlagCondition> CODEC = RecordCodecBuilder.mapCodec(
             builder -> builder.group(

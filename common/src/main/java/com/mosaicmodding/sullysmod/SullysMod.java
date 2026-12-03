@@ -34,6 +34,7 @@ public class SullysMod {
         SMParticleTypes.init();
         SMTreeDecoratorTypes.init();
         SMWorldgenFeatures.init();
+        SMLootItemConditionTypes.init();
 
         PlatHelper.getPhysicalSide().ifClient(SullysModClient::init);
     }
