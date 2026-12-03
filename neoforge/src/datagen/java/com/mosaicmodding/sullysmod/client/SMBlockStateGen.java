@@ -56,9 +56,12 @@ public class SMBlockStateGen extends TesseraBlockStateSystem {
         BlockStateSmithTypes.ORIENTABLE_WITH_BOTTOM_BLOCK.act(data, SMBlocks.MINIMU_GOURD_LANTERN);
 
         setTexturePath("artifacts");
-        basedOnTemplate(data, SMArtifacts.BROKEN_BOWL, "bowl", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
-        basedOnTemplate(data, SMArtifacts.BROKEN_VASE, "vase", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
-        basedOnTemplate(data, SMArtifacts.BROKEN_CUP, "cup", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
+        basedOnTemplate(data, SMArtifacts.FIXABLE_BOWL.getLeft(), "bowl", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
+        basedOnTemplate(data, SMArtifacts.FIXABLE_BOWL.getRight(), "bowl", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
+        basedOnTemplate(data, SMArtifacts.FIXABLE_VASE.getLeft(), "vase", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
+        basedOnTemplate(data, SMArtifacts.FIXABLE_VASE.getRight(), "vase", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
+        basedOnTemplate(data, SMArtifacts.FIXABLE_CUP.getLeft(), "cup", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
+        basedOnTemplate(data, SMArtifacts.FIXABLE_CUP.getRight(), "cup", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
         basedOnTemplate(data, SMArtifacts.GOLDEN_IDOL, false, data.provider().getVanillaBlockTexture(Blocks.GOLD_BLOCK));
         basedOnTemplate(data, SMArtifacts.GOLDEN_GOBLET, false, data.provider().getVanillaBlockTexture(Blocks.GOLD_BLOCK));
         basedOnTemplate(data, SMArtifacts.FAMILIAR_CUBE, false);

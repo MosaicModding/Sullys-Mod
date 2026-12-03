@@ -1,4 +1,4 @@
-// 1.21.1	2026-11-23T00:25:36.3308723	Item Models: sullysmod
+// 1.21.1	2026-12-03T01:04:22.8690965	Item Models: sullysmod
 332a97ed32255e25f5d26ef800632de9ea5be066 assets/sullysmod/models/item/amber_encased_bug.json
 32361b5bb07b045d40e8dff9be1b75d17766887b assets/sullysmod/models/item/ancient_relic.json
 f863e5069194421d105b2dc4d39bb276f5ff436b assets/sullysmod/models/item/arrowhead.json
@@ -21,6 +21,9 @@ c24cb0e4614dc7163fcdd4b82cd658703f118d8b assets/sullysmod/models/item/dried_red_
 ca78fa0930ac6456a3bcb832161d6d1fe953ffed assets/sullysmod/models/item/emerald_earring.json
 ef60ea57647e715f0a7ba8aa579b2dc84f4872b0 assets/sullysmod/models/item/eye_tablet.json
 9411e5dbb3d7957080f9f82a7d40ac4e88205743 assets/sullysmod/models/item/familiar_cube.json
+8e8de26522e0e66dfecaf96aed16bb696e4c32e5 assets/sullysmod/models/item/fixed_bowl.json
+5da1ac4c8127ed847c5198c714a612e9c6663688 assets/sullysmod/models/item/fixed_cup.json
+09e376e3322456737b0f50ce8e00335c5749a35e assets/sullysmod/models/item/fixed_vase.json
 a0166413eab14482f7eb4e662e6a88971ef6ab1c assets/sullysmod/models/item/fossilised_beak.json
 148471ea969eb70329fb77f1b51995020432181d assets/sullysmod/models/item/fossilised_bone.json
 736df3b6bc515a786be0490bf9cd5476943e33be assets/sullysmod/models/item/fossilised_fish.json

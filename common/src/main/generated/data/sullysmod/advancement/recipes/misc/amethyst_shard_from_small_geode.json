@@ -1,0 +1,44 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_small_geode": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sullysmod:small_geode"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sullysmod:amethyst_shard_from_small_geode"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_small_geode"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sullysmod:amethyst_shard_from_small_geode"
+    ]
+  }
+}

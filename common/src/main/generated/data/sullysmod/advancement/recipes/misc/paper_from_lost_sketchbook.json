@@ -1,0 +1,44 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lost_sketchbook": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sullysmod:lost_sketchbook"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sullysmod:paper_from_lost_sketchbook"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lost_sketchbook"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sullysmod:paper_from_lost_sketchbook"
+    ]
+  }
+}

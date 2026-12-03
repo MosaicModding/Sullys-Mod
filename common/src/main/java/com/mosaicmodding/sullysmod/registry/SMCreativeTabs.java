@@ -2,8 +2,10 @@ package com.mosaicmodding.sullysmod.registry;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.SMConstants;
+import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
+import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
 import net.mehvahdjukaar.moonlight.api.platform.TabAdderHelper;
@@ -11,6 +13,8 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+
+import java.util.function.Supplier;
 
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 import static com.mosaicmodding.sullysmod.registry.SMBlocks.*;
@@ -43,7 +47,10 @@ public class SMCreativeTabs {
         REG_SETS.forEach(set -> set.addToTab(tabAdder));
 
         if (SMCommonConfig.isEnabled(SMCommonConfig.ARTIFACTS.getSecond())) {
-            event.addItems(ARTIFACTS_TAB.getKey(), null, false, SMArtifacts.MOD_ARTIFACTS.stream().map(RegSupplier::get).map(Item::getDefaultInstance).toList());
+            SMUtils.getAllModItems().stream().map(Supplier::get).map(Item::getDefaultInstance).forEach(i -> {
+                if (!i.is(SMTags.Items.ARTIFACTS)) return;
+                event.add(ARTIFACTS_TAB.getKey(), i);
+            });
         }
     }
 

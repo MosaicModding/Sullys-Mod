@@ -14,6 +14,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.material.MapColor;
+import org.apache.commons.lang3.tuple.Pair;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -95,9 +96,9 @@ public class SMArtifacts {
     public static final RegSupplier<Block> DRIED_RED_FLOWER = registerPlaceable("dried_red_flower", "A delicate red flower that feels like home", () -> new ArtifactFlowerBlock(SMBlockProperties.ARTIFACT_FLOWER()), 22);
     public static final RegSupplier<Block> POTTED_DRIED_RED_FLOWER = RegHelper.registerBlock(path("potted_dried_red_flower"), () -> PlatHelper.newFlowerPot(() -> (FlowerPotBlock) Blocks.FLOWER_POT, DRIED_RED_FLOWER, SMBlockProperties.FLOWER_POT()));
 
-    public static final RegSupplier<Block> BROKEN_BOWL = registerPlaceable("broken_bowl", "A large crack runs down the edge", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.BOWL(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 9);
-    public static final RegSupplier<Block> BROKEN_VASE = registerPlaceable("broken_vase", "A large piece of the side is missing", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.VASE(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
-    public static final RegSupplier<Block> BROKEN_CUP = registerPlaceable("broken_cup", "A small crack keeps it from retaining any liquid", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.CUP(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
+    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_BOWL = registerPlaceableWithFixed("bowl", "A large crack runs down the edge", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.BOWL(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 9);
+    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_VASE = registerPlaceableWithFixed("vase", "A large piece of the side is missing", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.VASE(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
+    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_CUP = registerPlaceableWithFixed("cup", "A small crack keeps it from retaining any liquid", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.CUP(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
     public static final RegSupplier<Block> GOLDEN_IDOL = registerPlaceable("golden_idol", "The red rock on top is warm to the touch", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.GOLDEN_IDOL(), SMBlockProperties.GOLDEN_IDOL()), 35);
     public static final RegSupplier<Block> GOLDEN_GOBLET = registerPlaceable("golden_goblet", "An old but beautiful chalice made by a skilled goldsmith", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.GOLDEN_GOBLET(), SMBlockProperties.GOLDEN_GOBLET()), 29);
     public static final RegSupplier<Block> FAMILIAR_CUBE = registerPlaceable("familiar_cube", "Hot to the touch and has strange growths on it", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.FAMILIAR_CUBE(), SMBlockProperties.FAMILIAR_CUBE()), 30);
@@ -145,6 +146,14 @@ public class SMArtifacts {
         RegSupplier<Block> object = RegHelper.registerBlock(path(name), block);
         registerArtifact(name, description, () -> new BlockItem(object.get(), SMItemProperties.ARTIFACT()), price);
         return object;
+    }
+
+    private static Pair<RegSupplier<Block>, RegSupplier<Block>> registerPlaceableWithFixed(String name, String description, Supplier<Block> block, int price) {
+        RegSupplier<Block> artifactBlock = RegHelper.registerBlock(path("broken_" + name), block);
+        registerArtifact("broken_" + name, description, () -> new BlockItem(artifactBlock.get(), SMItemProperties.ARTIFACT()), price);
+
+        RegSupplier<Block> fixedBlock = RegHelper.registerBlockWithItem(path("fixed_" + name), block);
+        return Pair.of(artifactBlock, fixedBlock);
     }
 
     private static RegSupplier<Item> registerArtifact(String name, String description, int price) {

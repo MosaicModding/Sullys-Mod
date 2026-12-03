@@ -45,6 +45,9 @@ public class SMItemModelGen extends TesseraItemModelSystem {
                 ItemModelSmithTypes.GENERATED_ITEM.act(data, i.get());
             }
         });
+        ItemModelSmithTypes.GENERATED_ITEM.act(data, SMArtifacts.FIXABLE_CUP.getRight().get());
+        ItemModelSmithTypes.GENERATED_ITEM.act(data, SMArtifacts.FIXABLE_VASE.getRight().get());
+        ItemModelSmithTypes.GENERATED_ITEM.act(data, SMArtifacts.FIXABLE_BOWL.getRight().get());
 
         setTexturePath("petrified");//TODO the auto item gen in the block model should automatically use this path
     }

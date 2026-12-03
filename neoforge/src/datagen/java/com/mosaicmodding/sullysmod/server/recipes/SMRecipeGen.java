@@ -2,6 +2,7 @@ package com.mosaicmodding.sullysmod.server.recipes;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
+import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
 import com.mosaicmodding.sullysmod.registry.SMItems;
 import com.mosaicmodding.sullysmod.registry.registry_sets.SimpleBlockRegistrySet;
@@ -12,6 +13,9 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.conditions.AndCondition;
 import net.neoforged.neoforge.common.conditions.ICondition;
 
@@ -37,6 +41,39 @@ public class SMRecipeGen extends TesseraRecipeProvider {
         });
 
         cookingRecipes(SMItems.LANTERNFISH.get(), SMItems.COOKED_LANTERNFISH.get(), 0.35F, withFeature(SMCommonConfig.LANTERNFISH.getSecond(), recipeOutput));
+
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_SKETCHBOOK.get(), () -> Items.PAPER, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_JOURNAL.get(), () -> Items.PAPER, 2, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_RECIPE_BOOK.get(), () -> Items.PAPER, 2, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_BAG.get(), () -> Items.STRING, 4, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.TORN_CLOTH.get(), () -> Items.STRING, 4, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.SMALL_DIAMOND_GEODE.get(), () -> Items.DIAMOND, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.SMALL_EMERALD_GEODE.get(), () -> Items.EMERALD, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.SMALL_GEODE.get(), () -> Items.AMETHYST_SHARD, 3, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        /*
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.TINY_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 3, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.CRACKED_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.CRESTED_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.FLATBILLED_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.GIGANTIC_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.HORNED_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.LONG_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.WIDE_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.RIBBED_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.UNICORN_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.MISC, SMArtifacts.SNOUTED_ANCIENT_SKULL.getFirst().get(), () -> Items.BONE_MEAL, 5, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+         */
+        
+        fixArtifactRecipe(SMArtifacts.FIXABLE_VASE.getLeft().get(), () -> Items.BRICK, SMArtifacts.FIXABLE_VASE.getRight().get(), recipeOutput);
+        fixArtifactRecipe(SMArtifacts.FIXABLE_CUP.getLeft().get(), () -> Items.BRICK, SMArtifacts.FIXABLE_CUP.getRight().get(), recipeOutput);
+        fixArtifactRecipe(SMArtifacts.FIXABLE_BOWL.getLeft().get(), () -> Items.BRICK, SMArtifacts.FIXABLE_BOWL.getRight().get(), recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, Items.ARROW, 4)
+                .define('#', Items.STICK).define('X', SMArtifacts.ARROWHEAD.get()).define('Y', Items.FEATHER)
+                .pattern("X").pattern("#").pattern("Y")
+                .unlockedBy(getHasName(Items.FEATHER), has(Items.FEATHER))
+                .unlockedBy(getHasName(SMArtifacts.ARROWHEAD.get()), has(SMArtifacts.ARROWHEAD.get()))
+                .save(withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
     }
 
     private void createForBlockSet(SimpleBlockRegistrySet blockSet, RecipeOutput recipeOutput) {
@@ -89,6 +126,17 @@ public class SMRecipeGen extends TesseraRecipeProvider {
         fenceGateRecipe(planks, blockSet.getFenceGate().get(), featureOutput);
         signRecipe(planks, blockSet.getSign().getLeft().get(), featureOutput);
         hangingSignRecipe(planks, blockSet.getHangingSign().getLeft().get(), featureOutput);
+    }
+
+    protected void fixArtifactRecipe(ItemLike broken, ItemLike repairCost, ItemLike result, RecipeOutput recipeOutput) {
+        ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, result)
+                .define('#', repairCost)
+                .define('X', broken)
+                .pattern(" # ")
+                .pattern("#X#")
+                .pattern(" # ")
+                .unlockedBy(getHasName(broken), has(broken))
+                .save(withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
     }
     
     private RecipeOutput withFeature(String feature, RecipeOutput output) {

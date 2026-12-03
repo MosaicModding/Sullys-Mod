@@ -1,0 +1,44 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "sullysmod:config",
+      "feature": "artifacts"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sullysmod:string_from_torn_cloth"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_torn_cloth": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sullysmod:torn_cloth"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_torn_cloth"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sullysmod:string_from_torn_cloth"
+    ]
+  }
+}
