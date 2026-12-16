@@ -106,7 +106,7 @@ dependencies {
 
     datagenImplementation("com.mosaicmodding:tessera-datagen:$tessera_version-$tessera_build") //we only want the datagen dependency here
     //datagenCompileOnly(sourceSets.main.output) //we want the compile output of main inside datagen (e.g for biome modifiers)
-    datagenImplementation("dev.uraneptus:fabricatedconditions:$fabricated_conditions_version")
+    datagenImplementation "dev.uraneptus:chromatica-fabricated-conditions:$fabricated_conditions_version"
 
 
     jarJar(runtimeOnly("com.mosaicmodding:mosaic_cosmetics-neoforge")) {

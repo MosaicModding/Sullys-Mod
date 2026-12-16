@@ -55,8 +55,11 @@ repositories {
         url "https://maven.mosaicmodding.com/release/"
         content {
             includeGroup "com.mosaicmodding"
-            includeGroup "dev.uraneptus"
         }
+    }
+    maven {
+        name "Upcraft Maven" //used for chromatica
+        url "https://maven.uuid.gg/snapshots"
     }
 
     maven {
