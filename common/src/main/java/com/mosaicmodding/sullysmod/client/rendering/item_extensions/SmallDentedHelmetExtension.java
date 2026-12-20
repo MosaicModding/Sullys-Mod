@@ -13,6 +13,6 @@ public class SmallDentedHelmetExtension implements ItemRenderExtension {
 
     @Override
     public void renderHelmetOverlay(ItemStack stack, Player player, GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
-        SMClientHelper.renderTextureOverlay(guiGraphics, path("textures/misc/tinyhelmetblur.png"), 1.0F);
+        SMClientHelper.renderTextureOverlay(guiGraphics, path("textures/misc/small_dented_helmet_overlay.png"), 1.0F);
     }
 }

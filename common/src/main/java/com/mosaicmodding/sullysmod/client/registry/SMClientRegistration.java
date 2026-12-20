@@ -11,12 +11,10 @@ import com.mosaicmodding.sullysmod.client.rendering.blockentity.AmberBER;
 import com.mosaicmodding.sullysmod.client.rendering.entity.BoulderingZombieRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.LanternfishRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.MauledRenderer;
+import com.mosaicmodding.sullysmod.client.rendering.item_extensions.CarvedGourdExtension;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.MinersHelmetExtension;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.SmallDentedHelmetExtension;
-import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.registry.SMBlockEntityTypes;
-import com.mosaicmodding.sullysmod.registry.SMEntityTypes;
-import com.mosaicmodding.sullysmod.registry.SMParticleTypes;
+import com.mosaicmodding.sullysmod.registry.*;
 import net.mehvahdjukaar.moonlight.api.misc.EventCalled;
 import net.mehvahdjukaar.moonlight.api.platform.ClientHelper;
 import net.minecraft.client.model.HumanoidArmorModel;
@@ -68,6 +66,8 @@ public class SMClientRegistration {
     private static void registerItemRenderExtensions(ClientHelper.ItemRendererEvent event) {
         event.register(SMArtifacts.MINERS_HELMET.get(), new MinersHelmetExtension());
         event.register(SMArtifacts.SMALL_DENTED_HELMET.get(), new SmallDentedHelmetExtension());
+        event.register(SMBlocks.CARVED_GIGANTO_GOURD.get(), new CarvedGourdExtension("giganto"));
+        event.register(SMBlocks.CARVED_MINIMU_GOURD.get(), new CarvedGourdExtension("minimu"));
     }
 
     public static void init() {
