@@ -4,8 +4,8 @@ import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
-import dev.uraneptus.chromatica.ConvertibleCondition;
-import dev.uraneptus.chromatica.fake_fabric.FakeFabricCondition;
+import dev.uraneptus.chromatica_fabricated_conditions.ConvertibleCondition;
+import dev.uraneptus.chromatica_fabricated_conditions.fake_fabric.FakeFabricCondition;
 import net.neoforged.neoforge.common.conditions.ICondition;
 
 //Use this for datagen only

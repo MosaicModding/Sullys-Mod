@@ -5,7 +5,7 @@ import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
-import dev.uraneptus.chromatica.provider.ChromaticaDefaultLangProvider;
+import dev.uraneptus.chromatica_language.provider.ChromaticaDefaultLangProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.SolidBucketItem;

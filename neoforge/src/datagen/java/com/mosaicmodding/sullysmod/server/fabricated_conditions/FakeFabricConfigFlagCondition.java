@@ -3,7 +3,7 @@ package com.mosaicmodding.sullysmod.server.fabricated_conditions;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import dev.uraneptus.chromatica.fake_fabric.FakeFabricCondition;
+import dev.uraneptus.chromatica_fabricated_conditions.fake_fabric.FakeFabricCondition;
 
 //Never use this! It's only used for converting the neo condition to fabric.
 //Use DatagenConfigFlagCondition instead

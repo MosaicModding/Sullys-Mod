@@ -8,7 +8,7 @@ import com.mosaicmodding.sullysmod.registry.SMItems;
 import com.mosaicmodding.sullysmod.registry.registry_sets.SimpleBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
 import com.mosaicmodding.sullysmod.server.fabricated_conditions.DatagenConfigFlagCondition;
-import dev.uraneptus.chromatica.provider.ChromaticaRecipeProvider;
+import dev.uraneptus.chromatica_recipe.provider.ChromaticaRecipeProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;

@@ -2,7 +2,7 @@ package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.registry.SMSoundEvents;
-import dev.uraneptus.chromatica.ChromaticaSoundEventSystem;
+import dev.uraneptus.chromatica_sound.ChromaticaSoundEventSystem;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 

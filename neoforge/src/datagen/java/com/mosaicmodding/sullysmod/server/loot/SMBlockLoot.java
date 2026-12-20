@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.server.loot;
 
 import com.mosaicmodding.sullysmod.core.SMUtils;
-import dev.uraneptus.chromatica.provider.ChromaticaBlockLootSubProvider;
+import dev.uraneptus.chromatica_loot.provider.ChromaticaBlockLootSubProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.level.block.Block;

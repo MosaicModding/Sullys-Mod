@@ -67,7 +67,7 @@ public class SullysModDatagen {
         var villagerTradeGen = new SMTradeGen(output, modRegistryProvider);
 
         //Generator additions
-        //generator.addProvider(includeClient, languageGen);
+        generator.addProvider(includeClient, languageGen);
         generator.addProvider(includeClient, itemModelGen);
         generator.addProvider(includeClient, blockstateGen);
         generator.addProvider(includeClient, soundGen);
