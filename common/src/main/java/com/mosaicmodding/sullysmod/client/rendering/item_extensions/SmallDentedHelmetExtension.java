@@ -1,0 +1,18 @@
+package com.mosaicmodding.sullysmod.client.rendering.item_extensions;
+
+import com.mosaicmodding.sullysmod.client.SMClientHelper;
+import net.mehvahdjukaar.moonlight.api.client.ItemRenderExtension;
+import net.minecraft.client.DeltaTracker;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+
+import static com.mosaicmodding.sullysmod.core.SMUtils.path;
+
+public class SmallDentedHelmetExtension implements ItemRenderExtension {
+
+    @Override
+    public void renderHelmetOverlay(ItemStack stack, Player player, GuiGraphics guiGraphics, DeltaTracker deltaTracker) {
+        SMClientHelper.renderTextureOverlay(guiGraphics, path("textures/misc/tinyhelmetblur.png"), 1.0F);
+    }
+}

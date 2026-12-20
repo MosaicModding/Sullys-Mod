@@ -9,6 +9,9 @@ import com.mosaicmodding.sullysmod.client.particle.RicochetParticle;
 import com.mosaicmodding.sullysmod.client.rendering.blockentity.AmberBER;
 import com.mosaicmodding.sullysmod.client.rendering.entity.BoulderingZombieRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.LanternfishRenderer;
+import com.mosaicmodding.sullysmod.client.rendering.item_extensions.MinersHelmetExtension;
+import com.mosaicmodding.sullysmod.client.rendering.item_extensions.SmallDentedHelmetExtension;
+import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlockEntityTypes;
 import com.mosaicmodding.sullysmod.registry.SMEntityTypes;
 import com.mosaicmodding.sullysmod.registry.SMParticleTypes;
@@ -45,6 +48,7 @@ public class SMClientRegistration {
         event.register(SMBlockEntityTypes.AMBER.get(), AmberBER::new);
     }
 
+    @EventCalled
     private static void registerParticleProvider(ClientHelper.ParticleEvent event) {
         event.register(SMParticleTypes.RICOCHET.get(), RicochetParticle.RicochetParticleProvider::new);
         event.register(SMParticleTypes.BLOT_EYES.get(), BlotEyesParticle.BlotEyesParticleProvider::new);
@@ -53,12 +57,19 @@ public class SMClientRegistration {
         event.register(SMParticleTypes.AMBER_LAND.get(), AmberParticle.AmberLandedParticleProvider::new);
     }
 
+    @EventCalled
+    private static void registerItemRenderExtensions(ClientHelper.ItemRendererEvent event) {
+        event.register(SMArtifacts.MINERS_HELMET.get(), new MinersHelmetExtension());
+        event.register(SMArtifacts.SMALL_DENTED_HELMET.get(), new SmallDentedHelmetExtension());
+    }
+
     public static void init() {
         ClientHelper.addModelLayerRegistration(SMClientRegistration::registerModelLayers);
         ClientHelper.addEntityRenderersRegistration(SMClientRegistration::registerEntityRenderers);
         ClientHelper.addBlockEntityRenderersRegistration(SMClientRegistration::registerBlockEntityRenderers);
         ClientHelper.addEntityLayersRegistration(new SMEntityLayers());
         ClientHelper.addParticleRegistration(SMClientRegistration::registerParticleProvider);
+        ClientHelper.addItemRenderersRegistration(SMClientRegistration::registerItemRenderExtensions);
     }
 
 }
