@@ -2,6 +2,7 @@ package com.mosaicmodding.sullysmod.client.registry;
 
 import com.mosaicmodding.sullysmod.client.model.BoulderingZombieModel;
 import com.mosaicmodding.sullysmod.client.model.LanternfishModel;
+import com.mosaicmodding.sullysmod.client.model.MinersHelmetModel;
 import com.mosaicmodding.sullysmod.client.particle.AmberParticle;
 import com.mosaicmodding.sullysmod.client.particle.BlotEyesParticle;
 import com.mosaicmodding.sullysmod.client.particle.RicochetParticle;
@@ -18,16 +19,19 @@ import net.minecraft.client.model.geom.builders.CubeDeformation;
 import net.minecraft.client.model.geom.builders.LayerDefinition;
 
 public class SMClientRegistration {
+    public static final CubeDeformation OUTER_ARMOR_DEFORMATION = new CubeDeformation(1.0F);
+    public static final CubeDeformation INNER_ARMOR_DEFORMATION = new CubeDeformation(0.5F);
 
     @EventCalled
     private static void registerModelLayers(ClientHelper.ModelLayerEvent event) {
-        LayerDefinition INNER_ARMOR_DEF = LayerDefinition.create(HumanoidArmorModel.createBodyLayer(new CubeDeformation(0.5F)), 64, 32);
-        LayerDefinition OUTER_ARMOR_DEF = LayerDefinition.create(HumanoidArmorModel.createBodyLayer(new CubeDeformation(1.0F)), 64, 32);
+        LayerDefinition OUTER_ARMOR_LAYER = LayerDefinition.create(HumanoidArmorModel.createBodyLayer(OUTER_ARMOR_DEFORMATION), 64, 32);
+        LayerDefinition INNER_ARMOR_LAYER = LayerDefinition.create(HumanoidArmorModel.createBodyLayer(INNER_ARMOR_DEFORMATION), 64, 32);
 
         event.register(BoulderingZombieModel.LAYER_LOCATION, BoulderingZombieModel::createBodyLayer);
-        event.register(BoulderingZombieModel.INNER_ARMOR, () -> INNER_ARMOR_DEF);
-        event.register(BoulderingZombieModel.OUTER_ARMOR, () -> OUTER_ARMOR_DEF);
+        event.register(BoulderingZombieModel.INNER_ARMOR, () -> INNER_ARMOR_LAYER);
+        event.register(BoulderingZombieModel.OUTER_ARMOR, () -> OUTER_ARMOR_LAYER);
         event.register(LanternfishModel.LAYER_LOCATION, LanternfishModel::createBodyLayer);
+        event.register(MinersHelmetModel.LAYER_LOCATION, MinersHelmetModel::createBodyLayer);
     }
 
     @EventCalled
