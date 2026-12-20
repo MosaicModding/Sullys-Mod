@@ -2,6 +2,7 @@ package com.mosaicmodding.sullysmod.server.loot;
 
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.core.loot.ConfigFlagLootItemCondition;
+import com.mosaicmodding.sullysmod.registry.SMItems;
 import net.minecraft.advancements.critereon.LocationPredicate;
 import net.minecraft.advancements.critereon.MinMaxBounds;
 import net.minecraft.core.Holder;
@@ -10,8 +11,12 @@ import net.minecraft.core.HolderSet;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.Biomes;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.predicates.LocationCheck;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
+import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceWithEnchantedBonusCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -87,5 +92,11 @@ public class SMCommonLootConditions {
     public static LootItemCondition.Builder biomeConditionCheck(HolderLookup.RegistryLookup<Biome> lookup, ResourceKey<Biome>... biomes) {
         var list = Arrays.stream(biomes).map(lookup::getOrThrow).toList();
         return LocationCheck.checkLocation(LocationPredicate.Builder.location().setBiomes(HolderSet.direct(list)));
+    }
+
+    public static LootPool.Builder createBugMeatPool(String name, float pChance, HolderLookup.Provider registries) {
+        return LootPool.lootPool().name(name).setRolls(ConstantValue.exactly(1.0F))
+                .add(LootItem.lootTableItem(SMItems.BUG_MEAT.get()).when(ConfigFlagLootItemCondition.isEnabled(SMCommonConfig.BUG_MEAT.getSecond()))
+                        .when(LootItemRandomChanceWithEnchantedBonusCondition.randomChanceAndLootingBoost(registries, pChance, 1.2F)));
     }
 }

@@ -2,7 +2,7 @@ package com.mosaicmodding.sullysmod.client.rendering.entity.layer;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import com.mosaicmodding.sullysmod.client.model.LanternfishModel;
+import com.mosaicmodding.sullysmod.client.model.entity.LanternfishModel;
 import com.mosaicmodding.sullysmod.content.lanternfish.LanternfishEntity;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;

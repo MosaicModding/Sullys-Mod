@@ -22,6 +22,7 @@ public class SMItemModelGen extends ChromaticaItemModelSystem {
         var data = new ChromaticaItemModelSystemData(this, SMUtils.getAllModItems());
 
         ChromaticaItemModelSmithTypes.SPAWN_EGG_ITEM.act(data, SMItems.BOULDERING_ZOMBIE_SPAWN_EGG.get());
+        ChromaticaItemModelSmithTypes.SPAWN_EGG_ITEM.act(data, SMItems.MAULED_SPAWN_EGG.get());
 
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.MOLTEN_AMBER_BUCKET.get());
 
@@ -36,6 +37,10 @@ public class SMItemModelGen extends ChromaticaItemModelSystem {
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.GIGANTO_SLICE.get());
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.MINIMU_SEEDS.get());
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.GIGANTO_SEEDS.get());
+
+        setTexturePath("bug_meat");
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.BUG_MEAT.get());
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.COOKED_BUG_MEAT.get());
 
         setTexturePath("artifacts");
         SMArtifacts.MOD_ARTIFACTS.forEach(i -> {

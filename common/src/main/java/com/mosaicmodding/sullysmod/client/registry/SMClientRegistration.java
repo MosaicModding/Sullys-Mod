@@ -1,14 +1,16 @@
 package com.mosaicmodding.sullysmod.client.registry;
 
-import com.mosaicmodding.sullysmod.client.model.BoulderingZombieModel;
-import com.mosaicmodding.sullysmod.client.model.LanternfishModel;
+import com.mosaicmodding.sullysmod.client.model.entity.BoulderingZombieModel;
+import com.mosaicmodding.sullysmod.client.model.entity.LanternfishModel;
 import com.mosaicmodding.sullysmod.client.model.MinersHelmetModel;
+import com.mosaicmodding.sullysmod.client.model.entity.MauledModel;
 import com.mosaicmodding.sullysmod.client.particle.AmberParticle;
 import com.mosaicmodding.sullysmod.client.particle.BlotEyesParticle;
 import com.mosaicmodding.sullysmod.client.particle.RicochetParticle;
 import com.mosaicmodding.sullysmod.client.rendering.blockentity.AmberBER;
 import com.mosaicmodding.sullysmod.client.rendering.entity.BoulderingZombieRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.LanternfishRenderer;
+import com.mosaicmodding.sullysmod.client.rendering.entity.MauledRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.MinersHelmetExtension;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.SmallDentedHelmetExtension;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
@@ -35,12 +37,17 @@ public class SMClientRegistration {
         event.register(BoulderingZombieModel.OUTER_ARMOR, () -> OUTER_ARMOR_LAYER);
         event.register(LanternfishModel.LAYER_LOCATION, LanternfishModel::createBodyLayer);
         event.register(MinersHelmetModel.LAYER_LOCATION, MinersHelmetModel::createBodyLayer);
+
+        event.register(MauledModel.MAIN_LAYER, MauledModel::createBodyLayer);
+        event.register(MauledModel.INNER_ARMOR, () -> MauledModel.INNER_ARMOR_DEF_M);
+        event.register(MauledModel.OUTER_ARMOR, () -> MauledModel.OUTER_ARMOR_DEF_M);
     }
 
     @EventCalled
     private static void registerEntityRenderers(ClientHelper.EntityRendererEvent event) {
         event.register(SMEntityTypes.BOULDERING_ZOMBIE.get(), BoulderingZombieRenderer::new);
         event.register(SMEntityTypes.LANTERNFISH.get(), LanternfishRenderer::new);
+        event.register(SMEntityTypes.MAULED.get(), MauledRenderer::new);
     }
 
     @EventCalled

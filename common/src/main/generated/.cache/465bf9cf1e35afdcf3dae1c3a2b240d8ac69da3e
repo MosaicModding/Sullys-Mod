@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-03T01:04:22.8690965	Item Models: sullysmod
+// 1.21.1	2026-12-21T00:08:19.6728657	Item Models: sullysmod
 332a97ed32255e25f5d26ef800632de9ea5be066 assets/sullysmod/models/item/amber_encased_bug.json
 32361b5bb07b045d40e8dff9be1b75d17766887b assets/sullysmod/models/item/ancient_relic.json
 f863e5069194421d105b2dc4d39bb276f5ff436b assets/sullysmod/models/item/arrowhead.json
@@ -9,7 +9,9 @@ b1243830249afa93912281e08215c0c1507a0cc1 assets/sullysmod/models/item/broken_bow
 28bc86a1db406ba3b5829574639c259bfa4cdee8 assets/sullysmod/models/item/broken_fancy_dagger.json
 b386c3494ee996f7383fff4e869935e29ee14357 assets/sullysmod/models/item/broken_mug.json
 a0cc2397edbd83f5b3c03e2fbdede6651aa2a960 assets/sullysmod/models/item/broken_vase.json
+fb5881a59235b65c73f4a727a0ef8de4cb80c8ff assets/sullysmod/models/item/bug_meat.json
 aa7ef2bbbd9c7a66425121017effe70548615ca3 assets/sullysmod/models/item/cave_carrot.json
+f8f7bdc69d4f6115499c28c8a60ecf73bb790b6d assets/sullysmod/models/item/cooked_bug_meat.json
 af59e9a4f0ee0e3d6ecbb0ed84372f63b244b467 assets/sullysmod/models/item/cooked_lanternfish.json
 c3a96a9fa6e41314b0dad13f31c8689b60b6cd91 assets/sullysmod/models/item/copper_cog.json
 72c25f9984ed8484360d71286737ee19be9c053f assets/sullysmod/models/item/copper_spoon.json
@@ -49,6 +51,7 @@ c23be1c13e54e1f8b2be693cca482e1466edd312 assets/sullysmod/models/item/lost_journ
 56577f8b0ac105e02b87781efca4604329636dba assets/sullysmod/models/item/lost_recipe_book.json
 7492379a227792c2ec3f4be6a1c4ec94b08607d9 assets/sullysmod/models/item/lost_shoe.json
 6d193dd0654218661e44466b16dece584497a8ca assets/sullysmod/models/item/lost_sketchbook.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/sullysmod/models/item/mauled_spawn_egg.json
 65a78ec7bf2c537eed563ddfa10dea58d01b68bb assets/sullysmod/models/item/metallic_skull.json
 5a9b3709f31233d175ed33076612c19570b44fa0 assets/sullysmod/models/item/miners_helmet.json
 1ea8d32737a1f7f5188cb3daabe9f2685d06ed12 assets/sullysmod/models/item/minimu_seeds.json

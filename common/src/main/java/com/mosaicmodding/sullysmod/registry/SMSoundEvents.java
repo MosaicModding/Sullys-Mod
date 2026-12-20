@@ -12,6 +12,12 @@ public class SMSoundEvents {
     public static final RegSupplier<SoundEvent> BOULDERING_ZOMBIE_HURT = RegHelper.registerSound(path("entity.bouldering_zombie.hurt"));
     public static final RegSupplier<SoundEvent> BOULDERING_ZOMBIE_DEATH = RegHelper.registerSound(path("entity.bouldering_zombie.death"));
 
+    public static final RegSupplier<SoundEvent> MAULED_AMBIENT = RegHelper.registerSound(path("entity.mauled.ambient"));
+    public static final RegSupplier<SoundEvent> MAULED_HURT = RegHelper.registerSound(path("entity.mauled.hurt"));
+    public static final RegSupplier<SoundEvent> MAULED_DEATH = RegHelper.registerSound(path("entity.mauled.death"));
+    public static final RegSupplier<SoundEvent> MAULED_STEP = RegHelper.registerSound(path("entity.mauled.step"));
+    public static final RegSupplier<SoundEvent> MAULED_SHED = RegHelper.registerSound(path("entity.mauled.shed"));
+
     public static final RegSupplier<SoundEvent> LANTERNFISH_FLOP = RegHelper.registerSound(path("entity.lanternfish.flop"));
     public static final RegSupplier<SoundEvent> LANTERNFISH_HURT = RegHelper.registerSound(path("entity.lanternfish.hurt"));
     public static final RegSupplier<SoundEvent> LANTERNFISH_DEATH = RegHelper.registerSound(path("entity.lanternfish.death"));

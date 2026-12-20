@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.client.rendering.entity;
 
-import com.mosaicmodding.sullysmod.client.model.BoulderingZombieModel;
+import com.mosaicmodding.sullysmod.client.model.entity.BoulderingZombieModel;
 import com.mosaicmodding.sullysmod.content.undead_variants.BoulderingZombieEntity;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;

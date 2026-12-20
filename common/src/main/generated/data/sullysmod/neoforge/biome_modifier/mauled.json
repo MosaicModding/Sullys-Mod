@@ -1,0 +1,13 @@
+{
+  "type": "sullysmod:optional_add_spawns",
+  "biomes": "#sullysmod:mauled_spawn_in",
+  "required_mod_features": [
+    "mauled"
+  ],
+  "spawners": {
+    "type": "sullysmod:mauled",
+    "maxCount": 4,
+    "minCount": 2,
+    "weight": 100
+  }
+}

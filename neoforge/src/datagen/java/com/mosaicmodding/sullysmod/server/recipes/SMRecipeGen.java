@@ -41,6 +41,7 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
         });
 
         cookingRecipes(SMItems.LANTERNFISH.get(), SMItems.COOKED_LANTERNFISH.get(), 0.35F, withFeature(SMCommonConfig.LANTERNFISH.getSecond(), recipeOutput));
+        cookingRecipes(SMItems.BUG_MEAT.get(), SMItems.COOKED_BUG_MEAT.get(), 0.35F, withFeature(SMCommonConfig.BUG_MEAT.getSecond(), recipeOutput));
 
         convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_SKETCHBOOK.get(), () -> Items.PAPER, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
         convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_JOURNAL.get(), () -> Items.PAPER, 2, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));

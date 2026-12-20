@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.client.model;
+package com.mosaicmodding.sullysmod.client.model.entity;
 
 import com.mosaicmodding.sullysmod.client.animation.BoulderingZombieAnimation;
 import com.mosaicmodding.sullysmod.content.undead_variants.BoulderingZombieEntity;

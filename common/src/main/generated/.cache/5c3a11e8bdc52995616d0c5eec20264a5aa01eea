@@ -1,4 +1,11 @@
-// 1.21.1	2026-12-03T21:27:53.7398748	Tags for minecraft:worldgen/biome mod id sullysmod
+// 1.21.1	2026-12-21T00:04:33.8948045	Tags for minecraft:worldgen/biome mod id sullysmod
 3ca2ed65c7371e33f6449245c8ef04ef39f2f00c data/sullysmod/tags/worldgen/biome/artifact_gravel_generates_in.json
 8b7d2428a2e24960c147b9733f1c5508f2f15552 data/sullysmod/tags/worldgen/biome/bouldering_zombie_spawn_in.json
+c3d4e55bd4ed5d178abb10df76626eccdab7c209 data/sullysmod/tags/worldgen/biome/jade_generates_in.json
+c3d4e55bd4ed5d178abb10df76626eccdab7c209 data/sullysmod/tags/worldgen/biome/jungle_spider_spawn_in.json
+ef7079a5aa40a6a963541ec4ca8c48c769b94970 data/sullysmod/tags/worldgen/biome/lanternfish_spawn_in.json
+8b7d2428a2e24960c147b9733f1c5508f2f15552 data/sullysmod/tags/worldgen/biome/mauled_spawn_in.json
 b020f6cdcd2d955793278b2f89a178a1d31e599a data/sullysmod/tags/worldgen/biome/petrified_tree_generates_in.json
+656c2a198d825eb673604ebc6303c8ac5625712b data/sullysmod/tags/worldgen/biome/piranha_spawn_in.json
+1d31e217ba50999e58671c9aead06636a9ca93e5 data/sullysmod/tags/worldgen/biome/snowy_mountains.json
+d62c35c3c85178e9aeed9c2da26e2238967c50cf data/sullysmod/tags/worldgen/biome/tortoises_spawn_in.json
