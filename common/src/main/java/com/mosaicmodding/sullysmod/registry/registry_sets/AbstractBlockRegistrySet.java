@@ -1,6 +1,9 @@
 package com.mosaicmodding.sullysmod.registry.registry_sets;
 
+import dev.uraneptus.chromatica.ChromaticaBlockItemTagBundle;
 import net.mehvahdjukaar.moonlight.api.platform.TabAdderHelper;
+
+import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 public abstract class AbstractBlockRegistrySet {
     public final String id;
@@ -19,8 +22,8 @@ public abstract class AbstractBlockRegistrySet {
         return name.replace(regex, id);
     }
 
-    public BlockItemTagBundle createTag(String tag) {
-        return new BlockItemTagBundle(id + "_" + tag);
+    public ChromaticaBlockItemTagBundle createTag(String tag) {
+        return new ChromaticaBlockItemTagBundle(path(id + "_" + tag));
     }
 
     public abstract void addToTab(TabAdderHelper helper);

@@ -2,7 +2,8 @@ package com.mosaicmodding.sullysmod.registry.registry_sets;
 
 import com.mosaicmodding.sullysmod.core.blocks.SMStairBlock;
 import com.mosaicmodding.sullysmod.registry.properties.SMBlockProperties;
-import com.mosaicmodding.tessera.TesseraBlockProperties;
+import dev.uraneptus.chromatica.ChromaticaBlockItemTagBundle;
+import dev.uraneptus.chromatica.ChromaticaBlockProperties;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
@@ -43,38 +44,38 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
 
     private final int buttonTicksPressed;
 
-    private final BlockItemTagBundle logsTagBundle;
+    private final ChromaticaBlockItemTagBundle logsTagBundle;
 
     private ResourceKey<CreativeModeTab> blocksTab = CreativeModeTabs.BUILDING_BLOCKS;
     private ResourceKey<CreativeModeTab> signsTab = CreativeModeTabs.FUNCTIONAL_BLOCKS;
     private ResourceKey<CreativeModeTab> naturalsTab = CreativeModeTabs.NATURAL_BLOCKS;
 
     private WoodBlockRegistrySet(String id, String feature, WoodType type, Supplier<Block> sapling, int buttonTicksPressed,
-                                 Supplier<TesseraBlockProperties> planksProps, Supplier<TesseraBlockProperties> logProps,
-                                 Supplier<TesseraBlockProperties> strippedLogProps, Supplier<TesseraBlockProperties> woodProps,
-                                 Supplier<TesseraBlockProperties> strippedWoodProps, Supplier<TesseraBlockProperties> pressurePlateProps,
-                                 Supplier<TesseraBlockProperties> buttonProps, Supplier<TesseraBlockProperties> trapdoorProps,
-                                 Supplier<TesseraBlockProperties> doorProps, Supplier<TesseraBlockProperties> stairsProps,
-                                 Supplier<TesseraBlockProperties> slabProps, Supplier<TesseraBlockProperties> fenceProps,
-                                 Supplier<TesseraBlockProperties> fenceGateProps, Supplier<TesseraBlockProperties> signProps,
-                                 Supplier<TesseraBlockProperties> hangingSignProps,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedPlanks,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedLog,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedStrippedLog,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedWood,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedStrippedWood,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedPressurePlate,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedButton,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedTrapdoor,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedDoor,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedStairs,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedSlab,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedFence,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedFenceGate,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedStandingSign,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedWallSign,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedHangingSign,
-                                 @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedWallHangingSign) {
+                                 Supplier<ChromaticaBlockProperties> planksProps, Supplier<ChromaticaBlockProperties> logProps,
+                                 Supplier<ChromaticaBlockProperties> strippedLogProps, Supplier<ChromaticaBlockProperties> woodProps,
+                                 Supplier<ChromaticaBlockProperties> strippedWoodProps, Supplier<ChromaticaBlockProperties> pressurePlateProps,
+                                 Supplier<ChromaticaBlockProperties> buttonProps, Supplier<ChromaticaBlockProperties> trapdoorProps,
+                                 Supplier<ChromaticaBlockProperties> doorProps, Supplier<ChromaticaBlockProperties> stairsProps,
+                                 Supplier<ChromaticaBlockProperties> slabProps, Supplier<ChromaticaBlockProperties> fenceProps,
+                                 Supplier<ChromaticaBlockProperties> fenceGateProps, Supplier<ChromaticaBlockProperties> signProps,
+                                 Supplier<ChromaticaBlockProperties> hangingSignProps,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedPlanks,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedLog,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedStrippedLog,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedWood,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedStrippedWood,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedPressurePlate,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedButton,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedTrapdoor,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedDoor,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedStairs,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedSlab,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedFence,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedFenceGate,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedStandingSign,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedWallSign,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedHangingSign,
+                                 @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedWallHangingSign) {
         super(id, feature);
 
         this.buttonTicksPressed = buttonTicksPressed;
@@ -116,7 +117,7 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
 
     }
 
-    private RegSupplier<Block> registerBasic(String name, Supplier<TesseraBlockProperties> properties, Function<TesseraBlockProperties, Block> defaultBlock, @Nullable Supplier<Function<TesseraBlockProperties, Block>> possiblyModified) {
+    private RegSupplier<Block> registerBasic(String name, Supplier<ChromaticaBlockProperties> properties, Function<ChromaticaBlockProperties, Block> defaultBlock, @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> possiblyModified) {
         var fullName = path(name(name));
         if (possiblyModified == null) {
             return RegHelper.registerBlockWithItem(fullName, () -> defaultBlock.apply(properties.get()));
@@ -125,7 +126,7 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
         }
     }
 
-    private RegSupplier<Block> registerBasicNoItem(String name, Supplier<TesseraBlockProperties> properties, Function<TesseraBlockProperties, Block> defaultBlock, @Nullable Supplier<Function<TesseraBlockProperties, Block>> possiblyModified) {
+    private RegSupplier<Block> registerBasicNoItem(String name, Supplier<ChromaticaBlockProperties> properties, Function<ChromaticaBlockProperties, Block> defaultBlock, @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> possiblyModified) {
         var fullName = path(name(name));
         if (possiblyModified == null) {
             return RegHelper.registerBlock(fullName, () -> defaultBlock.apply(properties.get()));
@@ -222,7 +223,7 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
         return pottedSaplingBlock;
     }
 
-    public BlockItemTagBundle getLogsTagBundle() {
+    public ChromaticaBlockItemTagBundle getLogsTagBundle() {
         return logsTagBundle;
     }
 
@@ -235,11 +236,11 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
     }
 
     public static class Builder {
-        Supplier<TesseraBlockProperties> planksProps, logProps, strippedLogProps, woodProps, strippedWoodProps,
+        Supplier<ChromaticaBlockProperties> planksProps, logProps, strippedLogProps, woodProps, strippedWoodProps,
                 pressurePlateProps, buttonProps, trapdoorProps, doorProps, stairsProps, slabProps, fenceProps,
                 fenceGateProps, signProps, hangingSignProps;
 
-        @Nullable Supplier<Function<TesseraBlockProperties, Block>> modifiedPlanks = null, modifiedLog = null,
+        @Nullable Supplier<Function<ChromaticaBlockProperties, Block>> modifiedPlanks = null, modifiedLog = null,
                 modifiedStrippedLog = null, modifiedWood = null, modifiedStrippedWood = null, modifiedPressurePlate = null,
                 modifiedButton = null, modifiedTrapdoor = null, modifiedDoor = null, modifiedStairs = null, modifiedSlab = null,
                 modifiedFence = null, modifiedFenceGate = null, modifiedStandingSign = null, modifiedWallSign = null,
@@ -247,7 +248,7 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
 
         int buttonTicksPressed = 30;
 
-        public Builder(Supplier<TesseraBlockProperties> baseProperties) {
+        public Builder(Supplier<ChromaticaBlockProperties> baseProperties) {
             this.planksProps = baseProperties;
             this.logProps = baseProperties;
             this.strippedLogProps = baseProperties;
@@ -262,39 +263,39 @@ public class WoodBlockRegistrySet extends AbstractBlockRegistrySet {
             this.fenceProps = baseProperties;
             this.fenceGateProps = baseProperties;
 
-            Supplier<TesseraBlockProperties> signProps = () -> baseProperties.get().forceSolidOn().noCollission().strength(1.0F);
+            Supplier<ChromaticaBlockProperties> signProps = () -> baseProperties.get().forceSolidOn().noCollission().strength(1.0F);
             this.signProps = signProps;
             this.hangingSignProps = signProps;
         }
 
         //TODO add the rest: I don't wanna do that rn
 
-        public Builder modifyPlanks(Supplier<Function<TesseraBlockProperties, Block>> block) {
+        public Builder modifyPlanks(Supplier<Function<ChromaticaBlockProperties, Block>> block) {
             this.modifiedPlanks = block;
             return this;
         }
 
-        public Builder modifyPlankProps(Supplier<TesseraBlockProperties> prop) {
+        public Builder modifyPlankProps(Supplier<ChromaticaBlockProperties> prop) {
             this.planksProps = prop;
             return this;
         }
 
-        public Builder modifyLogProps(Supplier<TesseraBlockProperties> prop) {
+        public Builder modifyLogProps(Supplier<ChromaticaBlockProperties> prop) {
             this.logProps = prop;
             return this;
         }
 
-        public Builder modifyStrippedLogProps(Supplier<TesseraBlockProperties> prop) {
+        public Builder modifyStrippedLogProps(Supplier<ChromaticaBlockProperties> prop) {
             this.strippedLogProps = prop;
             return this;
         }
 
-        public Builder modifyWoodProps(Supplier<TesseraBlockProperties> prop) {
+        public Builder modifyWoodProps(Supplier<ChromaticaBlockProperties> prop) {
             this.woodProps = prop;
             return this;
         }
 
-        public Builder modifyStrippedWoodProps(Supplier<TesseraBlockProperties> prop) {
+        public Builder modifyStrippedWoodProps(Supplier<ChromaticaBlockProperties> prop) {
             this.strippedWoodProps = prop;
             return this;
         }

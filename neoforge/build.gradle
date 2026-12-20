@@ -99,14 +99,18 @@ dependencies {
     implementation("net.mehvahdjukaar:moonlight-neoforge:$moonlight_version")
     runtimeOnly("net.mehvahdjukaar:codecui-neoforge:$codecui_version")
 
-    jarJar(implementation("com.mosaicmodding:tessera-neoforge:$tessera_version-$tessera_build")) {
+    jarJar(implementation("dev.uraneptus:chromatica-base-neoforge:$chromatica_version")) {
         //TODO add version definitions
     }
 
 
-    datagenImplementation("com.mosaicmodding:tessera-datagen:$tessera_version-$tessera_build") //we only want the datagen dependency here
-    //datagenCompileOnly(sourceSets.main.output) //we want the compile output of main inside datagen (e.g for biome modifiers)
     datagenImplementation "dev.uraneptus:chromatica-fabricated-conditions:$fabricated_conditions_version"
+    datagenImplementation "dev.uraneptus:chromatica-model-smithing-gen:$model_smithing_version"
+    datagenImplementation "dev.uraneptus:chromatica-loot-gen:$loot_version"
+    datagenImplementation "dev.uraneptus:chromatica-sounds-gen:$sound_version"
+    datagenImplementation "dev.uraneptus:chromatica-recipe-gen:$recipe_version"
+    datagenImplementation "dev.uraneptus:chromatica-tags-gen:$tag_version"
+    datagenImplementation "dev.uraneptus:chromatica-language-gen:$lang_version"
 
 
     jarJar(runtimeOnly("com.mosaicmodding:mosaic_cosmetics-neoforge")) {

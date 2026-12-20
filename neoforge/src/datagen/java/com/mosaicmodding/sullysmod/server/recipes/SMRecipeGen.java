@@ -8,7 +8,7 @@ import com.mosaicmodding.sullysmod.registry.SMItems;
 import com.mosaicmodding.sullysmod.registry.registry_sets.SimpleBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
 import com.mosaicmodding.sullysmod.server.fabricated_conditions.DatagenConfigFlagCondition;
-import com.mosaicmodding.tessera.datagen.providers.TesseraRecipeProvider;
+import dev.uraneptus.chromatica.provider.ChromaticaRecipeProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
@@ -23,7 +23,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
-public class SMRecipeGen extends TesseraRecipeProvider {
+public class SMRecipeGen extends ChromaticaRecipeProvider {
 
     public SMRecipeGen(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
         super(SullysMod.ID, output, registries);

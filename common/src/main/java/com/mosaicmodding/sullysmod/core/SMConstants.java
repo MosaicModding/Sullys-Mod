@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.core;
 
 import com.mosaicmodding.sullysmod.SullysMod;
-import com.mosaicmodding.tessera.TesseraCore;
+import dev.uraneptus.chromatica.ChromaticaCore;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
@@ -25,7 +25,7 @@ public class SMConstants {
         public static final Style ARTIFACT_DESC_STYLE = Style.EMPTY.withColor(TextColor.fromRgb(13290210)).withItalic(true);
 
         public static MutableComponent createTranslatable(String translatable, String translation) {
-            if (TesseraCore.PLAT_HELPER.isDuringDatagen()) {
+            if (ChromaticaCore.PLAT_HELPER.isDuringDatagen()) {
                 TRANSLATABLES.put(translatable, translation);
             }
             return Component.translatable(translatable);

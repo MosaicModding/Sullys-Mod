@@ -5,7 +5,7 @@ import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
-import com.mosaicmodding.tessera.datagen.providers.TesseraDefaultLangProvider;
+import dev.uraneptus.chromatica.provider.ChromaticaDefaultLangProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.SolidBucketItem;
@@ -14,7 +14,7 @@ import net.minecraft.world.level.block.WallSignBlock;
 
 import java.util.Map;
 
-public class SMLanguageGen extends TesseraDefaultLangProvider {
+public class SMLanguageGen extends ChromaticaDefaultLangProvider {
 
     public SMLanguageGen(PackOutput output) {
         super(output, SullysMod.ID);

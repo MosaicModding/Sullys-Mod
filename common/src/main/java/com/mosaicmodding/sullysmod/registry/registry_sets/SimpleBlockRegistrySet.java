@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.registry.registry_sets;
 
 import com.mosaicmodding.sullysmod.registry.properties.SMBlockProperties;
-import com.mosaicmodding.tessera.TesseraBlockProperties;
+import dev.uraneptus.chromatica.ChromaticaBlockProperties;
 import net.mehvahdjukaar.moonlight.api.block.ModStairBlock;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
@@ -25,7 +25,7 @@ import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 //TODO modify to make work like WoodBlockRegistrySet (with Builder etc)
 public class SimpleBlockRegistrySet extends AbstractBlockRegistrySet {
-    private final TesseraBlockProperties defaultProperties;
+    private final ChromaticaBlockProperties defaultProperties;
     private final RegSupplier<Block> bricksBlock;
     private final RegSupplier<Block> stairsBlock;
     private final RegSupplier<Block> slabBlock;
@@ -35,7 +35,7 @@ public class SimpleBlockRegistrySet extends AbstractBlockRegistrySet {
     private @Nullable RegSupplier<Block> chiseledBlock;
     private ResourceKey<CreativeModeTab> tab = CreativeModeTabs.BUILDING_BLOCKS;
 
-    public SimpleBlockRegistrySet(String id, Function<TesseraBlockProperties, Block> bricksBlock, BiFunction<Supplier<Block>, BlockBehaviour.Properties, Block> stairsBlock, Function<TesseraBlockProperties, Block> slabBlock, TesseraBlockProperties properties, String feature, RegSupplier<Block> baseIngredient) {
+    public SimpleBlockRegistrySet(String id, Function<ChromaticaBlockProperties, Block> bricksBlock, BiFunction<Supplier<Block>, BlockBehaviour.Properties, Block> stairsBlock, Function<ChromaticaBlockProperties, Block> slabBlock, ChromaticaBlockProperties properties, String feature, RegSupplier<Block> baseIngredient) {
         super(id, feature);
 
         this.bricksBlock = RegHelper.registerBlockWithItem(path(name("%s_bricks")), () -> bricksBlock.apply(properties));
@@ -45,7 +45,7 @@ public class SimpleBlockRegistrySet extends AbstractBlockRegistrySet {
         this.baseIngredient = baseIngredient;
     }
 
-    public SimpleBlockRegistrySet(String id, TesseraBlockProperties properties, String feature, RegSupplier<Block> baseIngredient) {
+    public SimpleBlockRegistrySet(String id, ChromaticaBlockProperties properties, String feature, RegSupplier<Block> baseIngredient) {
         this(id, Block::new, ModStairBlock::new, SlabBlock::new, properties, feature, baseIngredient);
     }
 
@@ -58,12 +58,12 @@ public class SimpleBlockRegistrySet extends AbstractBlockRegistrySet {
         return this;
     }
 
-    public SimpleBlockRegistrySet withWall(Function<TesseraBlockProperties, Block> blockFunction) {
+    public SimpleBlockRegistrySet withWall(Function<ChromaticaBlockProperties, Block> blockFunction) {
         this.wallBlock = RegHelper.registerBlockWithItem(path(name("%s_bricks_wall")), () -> createBlock(blockFunction, this.defaultProperties.forceSolidOn()));
         return this;
     }
 
-    public SimpleBlockRegistrySet withWall(Function<TesseraBlockProperties, Block> blockFunction, TesseraBlockProperties properties) {
+    public SimpleBlockRegistrySet withWall(Function<ChromaticaBlockProperties, Block> blockFunction, ChromaticaBlockProperties properties) {
         this.wallBlock = RegHelper.registerBlockWithItem(path(name("%s_bricks_wall")), () -> createBlock(blockFunction, properties));
         return this;
     }
@@ -73,12 +73,12 @@ public class SimpleBlockRegistrySet extends AbstractBlockRegistrySet {
         return this;
     }
 
-    public SimpleBlockRegistrySet withPillar(Function<TesseraBlockProperties, Block> blockFunction) {
+    public SimpleBlockRegistrySet withPillar(Function<ChromaticaBlockProperties, Block> blockFunction) {
         this.pillarBlock = RegHelper.registerBlockWithItem(path(name("%s_pillar")), () -> createBlock(blockFunction, this.defaultProperties));
         return this;
     }
 
-    public SimpleBlockRegistrySet withPillar(Function<TesseraBlockProperties, Block> blockFunction, TesseraBlockProperties properties) {
+    public SimpleBlockRegistrySet withPillar(Function<ChromaticaBlockProperties, Block> blockFunction, ChromaticaBlockProperties properties) {
         this.pillarBlock = RegHelper.registerBlockWithItem(path(name("%s_pillar")), () -> createBlock(blockFunction, properties));
         return this;
     }
@@ -88,17 +88,17 @@ public class SimpleBlockRegistrySet extends AbstractBlockRegistrySet {
         return this;
     }
 
-    public SimpleBlockRegistrySet withChiseled(Function<TesseraBlockProperties, Block> blockFunction) {
+    public SimpleBlockRegistrySet withChiseled(Function<ChromaticaBlockProperties, Block> blockFunction) {
         this.chiseledBlock = RegHelper.registerBlockWithItem(path(name("chiseled_%s")), () -> createBlock(blockFunction, this.defaultProperties));
         return this;
     }
 
-    public SimpleBlockRegistrySet withChiseled(Function<TesseraBlockProperties, Block> blockFunction, TesseraBlockProperties properties) {
+    public SimpleBlockRegistrySet withChiseled(Function<ChromaticaBlockProperties, Block> blockFunction, ChromaticaBlockProperties properties) {
         this.chiseledBlock = RegHelper.registerBlockWithItem(path(name("chiseled_%s")), () -> createBlock(blockFunction, properties));
         return this;
     }
 
-    private Block createBlock(Function<TesseraBlockProperties, Block> blockFunction, TesseraBlockProperties properties) {
+    private Block createBlock(Function<ChromaticaBlockProperties, Block> blockFunction, ChromaticaBlockProperties properties) {
         return blockFunction.apply(properties);
     }
 

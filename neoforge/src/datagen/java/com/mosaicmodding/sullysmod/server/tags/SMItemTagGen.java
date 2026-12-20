@@ -4,8 +4,8 @@ import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
-import com.mosaicmodding.tessera.datagen.providers.tag.TesseraBlockTagsSystem;
-import com.mosaicmodding.tessera.datagen.providers.tag.TesseraItemTagsSystem;
+import dev.uraneptus.chromatica.provider.ChromaticaBlockTagsSystem;
+import dev.uraneptus.chromatica.provider.ChromaticaItemTagsSystem;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -14,9 +14,9 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import java.util.HashSet;
 import java.util.concurrent.CompletableFuture;
 
-public class SMItemTagGen extends TesseraItemTagsSystem {
+public class SMItemTagGen extends ChromaticaItemTagsSystem {
 
-    public SMItemTagGen(PackOutput pOutput, CompletableFuture<HolderLookup.Provider> pLookupProvider, TesseraBlockTagsSystem blockTagsSystem, ExistingFileHelper existingFileHelper) {
+    public SMItemTagGen(PackOutput pOutput, CompletableFuture<HolderLookup.Provider> pLookupProvider, ChromaticaBlockTagsSystem blockTagsSystem, ExistingFileHelper existingFileHelper) {
         super(pOutput, pLookupProvider, blockTagsSystem, SullysMod.ID, existingFileHelper);
     }
 

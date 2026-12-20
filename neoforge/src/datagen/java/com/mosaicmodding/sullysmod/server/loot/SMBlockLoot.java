@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.server.loot;
 
 import com.mosaicmodding.sullysmod.core.SMUtils;
-import com.mosaicmodding.tessera.datagen.providers.loot.TesseraBlockLootSubProvider;
+import dev.uraneptus.chromatica.provider.ChromaticaBlockLootSubProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.level.block.Block;
@@ -13,7 +13,7 @@ import java.util.function.Supplier;
 
 import static com.mosaicmodding.sullysmod.registry.SMBlocks.*;
 
-public class SMBlockLoot extends TesseraBlockLootSubProvider {
+public class SMBlockLoot extends ChromaticaBlockLootSubProvider {
 
     protected SMBlockLoot(HolderLookup.Provider registries) {
         super(Set.of(), FeatureFlags.REGISTRY.allFlags(), registries);

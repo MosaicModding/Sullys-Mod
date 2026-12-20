@@ -3,7 +3,7 @@ package com.mosaicmodding.sullysmod.server.tags;
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
-import com.mosaicmodding.tessera.datagen.providers.tag.TesseraBlockTagsSystem;
+import dev.uraneptus.chromatica.provider.ChromaticaBlockTagsSystem;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -15,7 +15,7 @@ import java.util.HashSet;
 import java.util.concurrent.CompletableFuture;
 
 @SuppressWarnings("unchecked")
-public class SMBlockTagGen extends TesseraBlockTagsSystem {
+public class SMBlockTagGen extends ChromaticaBlockTagsSystem {
     public SMBlockTagGen(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, lookupProvider, SullysMod.ID, existingFileHelper);
     }

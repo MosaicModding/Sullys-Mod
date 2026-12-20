@@ -15,8 +15,7 @@ dependencies {
     modImplementation("net.mehvahdjukaar:moonlight-fabric:$moonlight_version")
     modRuntimeOnly("net.mehvahdjukaar:codecui-fabric:$codecui_version")
 
-    modImplementation("com.mosaicmodding:tessera-fabric:$tessera_version-$tessera_build")
-    include "com.mosaicmodding:tessera-fabric:$tessera_version-$tessera_build"
+    modImplementation include("dev.uraneptus:chromatica-base-fabric:$chromatica_version")
 
     modImplementation("com.mosaicmodding:mosaic_cosmetics-fabric:${cosmetics_version}-${minecraft_version}")
     include "com.mosaicmodding:mosaic_cosmetics-fabric:${cosmetics_version}-${minecraft_version}"

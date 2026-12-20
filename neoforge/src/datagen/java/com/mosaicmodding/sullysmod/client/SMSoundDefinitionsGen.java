@@ -2,11 +2,11 @@ package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.registry.SMSoundEvents;
-import com.mosaicmodding.tessera.datagen.sound.TesseraSoundEventSystem;
+import dev.uraneptus.chromatica.ChromaticaSoundEventSystem;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
-public class SMSoundDefinitionsGen extends TesseraSoundEventSystem {
+public class SMSoundDefinitionsGen extends ChromaticaSoundEventSystem {
 
     public SMSoundDefinitionsGen(PackOutput packOutput, ExistingFileHelper existingFileHelper) {
         super(packOutput, SullysMod.ID, existingFileHelper);

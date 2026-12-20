@@ -24,7 +24,7 @@ dependencies {
 
     compileOnly("net.mehvahdjukaar:moonlight-common:$moonlight_version")
 
-    implementation("com.mosaicmodding:tessera-common:$tessera_version-$tessera_build")
+    implementation "dev.uraneptus:chromatica-base-common:$chromatica_version"
 }
 
 configurations {
