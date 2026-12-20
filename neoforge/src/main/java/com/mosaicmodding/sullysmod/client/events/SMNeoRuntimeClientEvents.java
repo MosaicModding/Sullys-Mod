@@ -1,9 +1,11 @@
 package com.mosaicmodding.sullysmod.client.events;
 
 import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
+import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.GatherSkippedAttributeTooltipsEvent;
 import net.neoforged.neoforge.event.entity.player.ItemTooltipEvent;
 
@@ -22,5 +24,10 @@ public class SMNeoRuntimeClientEvents {
         if (event.getStack().is(SMTags.Items.HIDE_ATTRIBUTE_TOOLTIP)) {
             event.setSkipAll(true);
         }
+    }
+
+    @SubscribeEvent
+    static void onClientTickPost(ClientTickEvent.Post event) {
+        SMClientEventHandler.onClientTickPost(Minecraft.getInstance());
     }
 }
