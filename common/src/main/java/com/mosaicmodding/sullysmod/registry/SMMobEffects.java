@@ -11,11 +11,11 @@ import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 public class SMMobEffects {
 
-    public static final RegSupplier<MobEffect> MINIMU_EFFECT = RegHelper.registerEffect(path("minimu_effect"), () -> new SizeChangeEffect(0xBF6CAD)
+    public static final RegSupplier<MobEffect> MINIMU_EFFECT = RegHelper.registerEffect(path("minimu"), () -> new SizeChangeEffect(0xBF6CAD)
             .addAttributeModifier(Attributes.SCALE, path("effect.minimu"), -0.5F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
     );
 
-    public static final RegSupplier<MobEffect> GIGANTO_EFFECT = RegHelper.registerEffect(path("giganto_effect"), () -> new SizeChangeEffect(0x64A97E)
+    public static final RegSupplier<MobEffect> GIGANTO_EFFECT = RegHelper.registerEffect(path("giganto"), () -> new SizeChangeEffect(0x64A97E)
             .addAttributeModifier(Attributes.SCALE, path("effect.giganto"), 0.5F, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL)
     );
 

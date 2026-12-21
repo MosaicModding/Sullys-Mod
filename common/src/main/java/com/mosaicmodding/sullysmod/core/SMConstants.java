@@ -2,12 +2,15 @@ package com.mosaicmodding.sullysmod.core;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import dev.uraneptus.chromatica.ChromaticaCore;
+import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
 import net.minecraft.network.chat.TextColor;
+import net.minecraft.world.item.alchemy.Potion;
 
 import java.util.HashMap;
+import java.util.Map;
 
 public class SMConstants {
 
@@ -17,6 +20,7 @@ public class SMConstants {
 
     public static class Text {
         public static HashMap<String, String> TRANSLATABLES = new HashMap<>();
+        public static Map<RegSupplier<Potion>, String> POTION_TRANSLATIONS = new HashMap<>();
 
         public static final Component MOD_TAB = createTranslatable("itemGroup.sullysmod.sullysmod_tab", "Sully's Mod");
         public static final Component ARTIFACTS_TAB = createTranslatable("itemGroup.sullysmod.artifact_tab", "Ancient Artifacts");
@@ -37,6 +41,12 @@ public class SMConstants {
 
         public static void artifactDesc(String artifactName, String desc) {
             createTranslatable("artifact.sullysmod." + artifactName + ".desc", desc);
+        }
+
+        public static void addPotionTranslation(RegSupplier<Potion> potion, String translation) {
+            if (ChromaticaCore.PLAT_HELPER.isDuringDatagen()) {
+                POTION_TRANSLATIONS.put(potion, translation);
+            }
         }
 
         public static void init() {}

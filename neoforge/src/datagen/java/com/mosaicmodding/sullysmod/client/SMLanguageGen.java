@@ -6,9 +6,13 @@ import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import dev.uraneptus.chromatica_language.provider.ChromaticaDefaultLangProvider;
+import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.SolidBucketItem;
+import net.minecraft.world.item.alchemy.Potion;
+import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.level.block.WallHangingSignBlock;
 import net.minecraft.world.level.block.WallSignBlock;
 
@@ -40,6 +44,10 @@ public class SMLanguageGen extends ChromaticaDefaultLangProvider {
             forStringMap(SMConstants.Text.TRANSLATABLES);
         }
 
+        if (!SMConstants.Text.POTION_TRANSLATIONS.isEmpty()) {
+            SMConstants.Text.POTION_TRANSLATIONS.forEach(this::addPotionsForEffect);
+        }
+
 
         //todo make this more convenient. probably through tessera
         add("subtitles.entity.bouldering_zombie.ambient", "Bouldering Zombie groans");
@@ -65,6 +73,13 @@ public class SMLanguageGen extends ChromaticaDefaultLangProvider {
         }
 
         return name;
+    }
+
+    protected void addPotionsForEffect(RegSupplier<Potion> potionEffect, String name) {
+        add(PotionContents.createItemStack(Items.POTION, potionEffect), "Potion of " + toTitleCase(name));
+        add(PotionContents.createItemStack(Items.SPLASH_POTION, potionEffect), "Splash Potion of " + toTitleCase(name));
+        add(PotionContents.createItemStack(Items.LINGERING_POTION, potionEffect), "Lingering Potion of " + toTitleCase(name));
+        add(PotionContents.createItemStack(Items.TIPPED_ARROW, potionEffect), "Arrow of " + toTitleCase(name));
     }
 
     /* todo nah
