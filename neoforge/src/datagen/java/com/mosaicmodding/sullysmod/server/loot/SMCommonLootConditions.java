@@ -5,7 +5,6 @@ import com.mosaicmodding.sullysmod.core.loot.ConfigFlagLootItemCondition;
 import com.mosaicmodding.sullysmod.registry.SMItems;
 import net.minecraft.advancements.critereon.LocationPredicate;
 import net.minecraft.advancements.critereon.MinMaxBounds;
-import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.HolderSet;
 import net.minecraft.resources.ResourceKey;
@@ -18,9 +17,7 @@ import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceWithEnchantedBonusCondition;
 import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.List;
 
 public class SMCommonLootConditions {
     //Features

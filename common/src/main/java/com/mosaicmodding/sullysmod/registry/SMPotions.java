@@ -15,7 +15,6 @@ import java.util.function.Supplier;
 
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
-//TODO add recipes, I'm to tired to do that now
 public class SMPotions {
 
     public static final RegSupplier<Potion> MINIMU_POTION = register("minimu", () -> new Potion(new MobEffectInstance(SMMobEffects.MINIMU_EFFECT, 3600)));

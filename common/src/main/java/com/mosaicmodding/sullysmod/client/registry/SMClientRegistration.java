@@ -1,8 +1,8 @@
 package com.mosaicmodding.sullysmod.client.registry;
 
+import com.mosaicmodding.sullysmod.client.model.MinersHelmetModel;
 import com.mosaicmodding.sullysmod.client.model.entity.BoulderingZombieModel;
 import com.mosaicmodding.sullysmod.client.model.entity.LanternfishModel;
-import com.mosaicmodding.sullysmod.client.model.MinersHelmetModel;
 import com.mosaicmodding.sullysmod.client.model.entity.MauledModel;
 import com.mosaicmodding.sullysmod.client.particle.AmberParticle;
 import com.mosaicmodding.sullysmod.client.particle.BlotEyesParticle;

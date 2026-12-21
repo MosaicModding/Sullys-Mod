@@ -6,7 +6,6 @@ import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeConfig;
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeFeature;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
-import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
 
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
