@@ -1,5 +1,6 @@
 package com.mosaicmodding.sullysmod.registry;
 
+import com.mosaicmodding.sullysmod.content.gourd.GourdStewItem;
 import com.mosaicmodding.sullysmod.registry.properties.SMFoods;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
@@ -26,6 +27,7 @@ public class SMItems {
     public static final RegSupplier<Item> MINIMU_SEEDS = RegHelper.registerItem(path("minimu_seeds"), SMItems::basicItem);
     public static final RegSupplier<Item> GIGANTO_SLICE = RegHelper.registerItem(path("giganto_slice"), () -> foodItem(SMFoods.GIGANTO_SLICE));
     public static final RegSupplier<Item> GIGANTO_SEEDS = RegHelper.registerItem(path("giganto_seeds"), SMItems::basicItem);
+    public static final RegSupplier<Item> GOURD_STEW = RegHelper.registerItem(path("gourd_stew"), () -> new GourdStewItem(GOURD_STEW()));
 
     public static final RegSupplier<Item> LANTERNFISH_SPAWN_EGG = RegHelper.registerItem(path("lanternfish_spawn_egg"), () -> PlatHelper.newSpawnEgg(SMEntityTypes.LANTERNFISH, 0xFCE3D3, 0x8DFFE5, new Item.Properties()));
     public static final RegSupplier<Item> LANTERNFISH_BUCKET = RegHelper.registerItem(path("lanternfish_bucket"), () -> new MobBucketItem(SMEntityTypes.LANTERNFISH.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY_FISH, SINGLE_STACK()));

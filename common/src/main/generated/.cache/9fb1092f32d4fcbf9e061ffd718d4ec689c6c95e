@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-21T00:04:33.901325	Recipes
+// 1.21.1	2026-12-21T01:21:49.4149409	Recipes
 5c57c9b4c4b08e55168b2e121bb219f813fdd497 data/minecraft/advancement/recipes/combat/arrow.json
 1bb10ba2dfecc633682902aea02aef9163e624db data/minecraft/recipe/arrow.json
 fac90c7577fe299fc67ba8b6b4cc0ec1865bd881 data/sullysmod/advancement/recipes/building_blocks/amber_bricks.json
@@ -39,6 +39,7 @@ c994e3983bf3b09099f1fbaffd357e9d0921a890 data/sullysmod/advancement/recipes/buil
 72da44b66328fd1d82363f483715589a4843c956 data/sullysmod/advancement/recipes/food/cooked_lanternfish.json
 2ba0d60b39f9048a09a11f6e874be397b76990ae data/sullysmod/advancement/recipes/food/cooked_lanternfish_from_campfire_cooking.json
 947d5732122d0004a193a49258e9540a09c30d36 data/sullysmod/advancement/recipes/food/cooked_lanternfish_from_campfire_smoking.json
+980e7726a34fce3271a9758b54ded62f0ce7f050 data/sullysmod/advancement/recipes/food/gourd_stew.json
 ba22e26a62217f87b1c93a5f8c38094a08e56951 data/sullysmod/advancement/recipes/misc/amethyst_shard_from_small_geode.json
 a8b2a2c9609a03c949bf2b69a83c8058fb67f93b data/sullysmod/advancement/recipes/misc/diamond_from_small_diamond_geode.json
 3383cb153b39a2256dc291845425205c1b5ff794 data/sullysmod/advancement/recipes/misc/emerald_from_small_emerald_geode.json
@@ -77,6 +78,7 @@ f4a77e7a778c91b115f674947a334d2ae8ed4763 data/sullysmod/recipe/cooked_lanternfis
 7b9923250222b482f7982423122a073553b7c93d data/sullysmod/recipe/fixed_bowl.json
 897e2aa9caf5ebbd27a690ff11a18c55119ab002 data/sullysmod/recipe/fixed_cup.json
 57ec2df5a949c66ca630aeb138badb88fa48c7af data/sullysmod/recipe/fixed_vase.json
+7b4113e8dff7b186da23d34406c6ed94287d992c data/sullysmod/recipe/gourd_stew.json
 36955139cbadc680957a3cbe32f750849f21fb02 data/sullysmod/recipe/paper_from_lost_journal.json
 becccbeaa98e43fdf3d895fcdbcf4167d79a3cb4 data/sullysmod/recipe/paper_from_lost_recipe_book.json
 4c4b98cafc3b9ca9a9bc97e7894d49a919f50cb2 data/sullysmod/recipe/paper_from_lost_sketchbook.json

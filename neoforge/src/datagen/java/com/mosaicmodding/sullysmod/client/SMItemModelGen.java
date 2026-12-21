@@ -37,6 +37,7 @@ public class SMItemModelGen extends ChromaticaItemModelSystem {
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.GIGANTO_SLICE.get());
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.MINIMU_SEEDS.get());
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.GIGANTO_SEEDS.get());
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.GOURD_STEW.get());
 
         setTexturePath("bug_meat");
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.BUG_MEAT.get());

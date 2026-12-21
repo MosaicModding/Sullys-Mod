@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-21T00:08:19.6728657	Item Models: sullysmod
+// 1.21.1	2026-12-21T01:12:08.7497222	Item Models: sullysmod
 332a97ed32255e25f5d26ef800632de9ea5be066 assets/sullysmod/models/item/amber_encased_bug.json
 32361b5bb07b045d40e8dff9be1b75d17766887b assets/sullysmod/models/item/ancient_relic.json
 f863e5069194421d105b2dc4d39bb276f5ff436b assets/sullysmod/models/item/arrowhead.json
@@ -38,6 +38,7 @@ f8278334722b618a786c6e5ab2800d17be7844b6 assets/sullysmod/models/item/giganto_sl
 1616ffefffce4a06d6d5cf9c45c57d513c57226a assets/sullysmod/models/item/golden_belt_buckle.json
 be353dcc4daca0eec73efe81ebc460b90b2a1595 assets/sullysmod/models/item/golden_goblet.json
 6658310aa59bac7eec846277aa47425821e6e66d assets/sullysmod/models/item/golden_idol.json
+f0c4b067b00bda8aef3e74ba8c64d7f7054cec5d assets/sullysmod/models/item/gourd_stew.json
 8f7f68329fac083e8d356fd2088f3395553a4c48 assets/sullysmod/models/item/jade_amulet.json
 be88a4dce623b19aa12e3046f9b15b277f1e1298 assets/sullysmod/models/item/jade_ring.json
 4bf281939d547ca3fc48374d992aaaee308ce8ae assets/sullysmod/models/item/lanternfish.json

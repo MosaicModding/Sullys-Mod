@@ -14,7 +14,9 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
+import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.conditions.AndCondition;
 import net.neoforged.neoforge.common.conditions.ICondition;
@@ -75,6 +77,14 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
                 .unlockedBy(getHasName(Items.FEATHER), has(Items.FEATHER))
                 .unlockedBy(getHasName(SMArtifacts.ARROWHEAD.get()), has(SMArtifacts.ARROWHEAD.get()))
                 .save(withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, SMItems.GOURD_STEW.get())
+                .requires(SMItems.MINIMU_SLICE.get())
+                .requires(SMItems.GIGANTO_SLICE.get())
+                .requires(Items.BOWL)
+                .unlockedBy(getHasName(SMItems.MINIMU_SLICE.get()), has(SMItems.MINIMU_SLICE.get()))
+                .unlockedBy(getHasName(SMItems.GIGANTO_SLICE.get()), has(SMItems.GIGANTO_SLICE.get()))
+                .save(withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
     }
 
     private void createForBlockSet(SimpleBlockRegistrySet blockSet, RecipeOutput recipeOutput) {

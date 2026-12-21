@@ -25,4 +25,8 @@ public class SMItemProperties {
         return new Item.Properties().rarity(SullysMod.PLAT_HELPER.getAncientRarity()).durability(maxDamage);
     }
 
+    public static Item.Properties GOURD_STEW() {
+        return SINGLE_STACK().food(SMFoods.GOURD_STEW);
+    }
+
 }
