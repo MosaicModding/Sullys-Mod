@@ -6,12 +6,15 @@ import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
 import com.mosaicmodding.sullysmod.registry.SMEntityTypes;
 import com.mosaicmodding.sullysmod.registry.SMFabricConditions;
+import com.mosaicmodding.sullysmod.registry.SMPotions;
 import com.mosaicmodding.sullysmod.registry.datapack.SMPetrifiedTreeVariants;
 import com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.event.registry.DynamicRegistries;
+import net.fabricmc.fabric.api.registry.FabricBrewingRecipeRegistryBuilder;
 import net.fabricmc.fabric.api.registry.StrippableBlockRegistry;
+import net.minecraft.world.item.alchemy.PotionBrewing;
 
 import java.util.Arrays;
 
@@ -25,6 +28,7 @@ public class SullysModFabric implements ModInitializer {
         DynamicRegistries.register(SMPetrifiedTreeVariants.REGISTRY_KEY, PetrifiedTreeVariant.CODEC);
         registerBiomeModifications();
         registerStrippableBlocks();
+        FabricBrewingRecipeRegistryBuilder.BUILD.register(this::registerBrewingRecipes);
     }
 
     private void registerBiomeModifications() {
@@ -46,5 +50,13 @@ public class SullysModFabric implements ModInitializer {
                 StrippableBlockRegistry.register(input.get(), stripped.get());
             }
         }));
+    }
+
+    private void registerBrewingRecipes(PotionBrewing.Builder builder) {
+        SMPotions.addBrewingRecipes((base, input, result, feature) -> {
+            if (SMCommonConfig.isEnabled(feature)) {
+                builder.addMix(base, input, result);
+            }
+        });
     }
 }
