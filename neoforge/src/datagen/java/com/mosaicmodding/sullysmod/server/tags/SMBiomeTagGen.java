@@ -87,5 +87,6 @@ public class SMBiomeTagGen extends BiomeTagsProvider {
                 .add(Biomes.GROVE)
                 .add(Biomes.JAGGED_PEAKS);
         tag(SMTags.Biomes.JADE_GENERATES_IN).addTag(BiomeTags.IS_JUNGLE);
+        tag(SMTags.Biomes.GOURD_PATCH_GENERATES_IN).add(Biomes.WARPED_FOREST);
     }
 }

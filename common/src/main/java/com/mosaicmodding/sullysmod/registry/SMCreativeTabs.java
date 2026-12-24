@@ -41,6 +41,7 @@ public class SMCreativeTabs {
         tabAdder.after(Items.MILK_BUCKET, CreativeModeTabs.TOOLS_AND_UTILITIES, SMCommonConfig.LANTERNFISH.getSecond(), LANTERNFISH_BUCKET);
 
         tabAdder.after(Items.CHORUS_FRUIT, CreativeModeTabs.FOOD_AND_DRINKS, SMCommonConfig.GOURDS.getSecond(), MINIMU_SLICE, GIGANTO_SLICE, GOURD_STEW);
+        tabAdder.after(Items.TORCHFLOWER_SEEDS, CreativeModeTabs.NATURAL_BLOCKS, SMCommonConfig.GOURDS.getSecond(), MINIMU_SEEDS, GIGANTO_SEEDS);
         tabAdder.after(Items.COD, CreativeModeTabs.FOOD_AND_DRINKS, SMCommonConfig.LANTERNFISH.getSecond(), LANTERNFISH, COOKED_LANTERNFISH);
         tabAdder.after(Items.SPIDER_EYE, CreativeModeTabs.FOOD_AND_DRINKS, SMCommonConfig.BUG_MEAT.getSecond(), BUG_MEAT, COOKED_BUG_MEAT);
 

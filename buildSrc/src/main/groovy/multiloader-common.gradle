@@ -66,6 +66,11 @@ repositories {
         url "https://maven.sinytra.org" //for wiki assets export
     }
 
+    maven {
+        name "JEI maven"
+        url = "https://maven.blamejared.com/"
+    }
+
     //TODO sable companion
 }
 

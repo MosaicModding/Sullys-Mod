@@ -124,4 +124,5 @@ dependencies {
 
     runtimeOnly "org.sinytra:wiki-exporter-neoforge:2.2.1+1.21.1" //only for wiki assets export
 
+    runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:19.76.1.484"
 }

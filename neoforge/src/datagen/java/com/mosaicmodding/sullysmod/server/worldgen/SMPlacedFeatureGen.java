@@ -18,24 +18,27 @@ import java.util.List;
 
 import static com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions.*;
 
+//Rely more on PlacementUtils
 public class SMPlacedFeatureGen {
 
     public static void add(BootstrapContext<PlacedFeature> context) {
 
-        registerBasicPlacedFeature(context, PETRIFIED_TREE_SAPLING, PlacementUtils.filteredByBlockSurvival(SMBlocks.PETRIFIED_WOOD_BLOCK_SET.getSapling().get()));
-        registerBasicPlacedFeature(context, PETRIFIED_TREE,
+        register(context, PETRIFIED_TREE_SAPLING, PlacementUtils.filteredByBlockSurvival(SMBlocks.PETRIFIED_WOOD_BLOCK_SET.getSapling().get()));
+        register(context, PETRIFIED_TREE,
                 RarityFilter.onAverageOnceEvery(7),
                 InSquarePlacement.spread(),
                 HeightRangePlacement.triangle(VerticalAnchor.bottom(), VerticalAnchor.absolute(0)),
                 EnvironmentScanPlacement.scanningFor(Direction.DOWN, BlockPredicate.solid(), BlockPredicate.ONLY_IN_AIR_PREDICATE, 12),
                 BiomeFilter.biome()
         );
-        registerBasicPlacedFeature(context, ARTIFACT_GRAVEL,
+        register(context, ARTIFACT_GRAVEL,
                 CountPlacement.of(40),
                 InSquarePlacement.spread(),
                 HeightRangePlacement.uniform(VerticalAnchor.bottom(), VerticalAnchor.absolute(62)),
                 BiomeFilter.biome()
         );
+
+        register(context, PATCH_GOURD, CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.FULL_RANGE, BiomeFilter.biome());
     }
 
     private static PlacedFeature orePlacement(Holder<ConfiguredFeature<?, ?>> configureFeature, int minHeight, int maxHeight, int count, PlacementModifier... extraModifiers) {
@@ -49,11 +52,7 @@ public class SMPlacedFeatureGen {
         return new PlacedFeature(configureFeature, modifiers);
     }
 
-    private static PlacedFeature addFeaturePlacement(BootstrapContext<PlacedFeature> context, ResourceKey<ConfiguredFeature<?, ?>> config, PlacementModifier... placementModifiers) {
-        return new PlacedFeature(context.lookup(Registries.CONFIGURED_FEATURE).get(config).orElseThrow(), List.of(placementModifiers));
-    }
-
-    private static void registerBasicPlacedFeature(BootstrapContext<PlacedFeature> context, Pair<ResourceKey<ConfiguredFeature<?, ?>>, ResourceKey<PlacedFeature>> features, PlacementModifier... placementModifiers) {
-        context.register(features.getRight(), addFeaturePlacement(context, features.getLeft(), placementModifiers));
+    private static void register(BootstrapContext<PlacedFeature> context, Pair<ResourceKey<ConfiguredFeature<?, ?>>, ResourceKey<PlacedFeature>> features, PlacementModifier... placementModifiers) {
+        PlacementUtils.register(context, features.getRight(), context.lookup(Registries.CONFIGURED_FEATURE).get(features.getLeft()).orElseThrow(), placementModifiers);
     }
 }

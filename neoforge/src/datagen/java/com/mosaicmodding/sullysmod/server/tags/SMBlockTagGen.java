@@ -55,6 +55,12 @@ public class SMBlockTagGen extends ChromaticaBlockTagsSystem {
 
         tag(BlockTags.MINEABLE_WITH_AXE).remove(SMTags.Blocks.IS_PETRIFIED); //TODO look for a way to do this on fabric
 
+        tag(SMTags.Blocks.GOURD_GROWS_ON).add(
+                Blocks.NETHERRACK,
+                Blocks.WARPED_NYLIUM,
+                Blocks.CRIMSON_NYLIUM
+        );
+
         addTagsFromBlockProperties(blocks);
     }
 }

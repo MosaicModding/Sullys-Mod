@@ -31,6 +31,7 @@ public class SMTags {
     public static class Blocks {
         public static final TagKey<Block> MELTS_AMBER = modTag("melts_amber");
         public static final TagKey<Block> IS_PETRIFIED = modTag("is_petrified");
+        public static final TagKey<Block> GOURD_GROWS_ON = modTag("gourd_grows_on");
 
         public static TagKey<Block> modTag(String id) {
             return createModTag(Registries.BLOCK, id);
@@ -47,6 +48,7 @@ public class SMTags {
 
         public static final TagKey<Biome> PETRIFIED_TREE_GENERATES_IN = modTag("petrified_tree_generates_in");
         public static final TagKey<Biome> ARTIFACT_GRAVEL_GENERATES_IN = modTag("artifact_gravel_generates_in");
+        public static final TagKey<Biome> GOURD_PATCH_GENERATES_IN = modTag("gourd_patch_generates_in");
         public static final TagKey<Biome> JADE_GENERATES_IN = modTag("jade_generates_in");
 
         public static final TagKey<Biome> SNOWY_MOUNTAINS = modTag("snowy_mountains");

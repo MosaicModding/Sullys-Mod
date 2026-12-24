@@ -1,0 +1,55 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "sullysmod:config",
+      "feature": "gourds"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "sullysmod:config",
+      "feature": "gourds"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_giganto_gourd_carved": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sullysmod:giganto_gourd_carved"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "sullysmod:giganto_gourd_lantern"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_torch": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:torch"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_giganto_gourd_carved",
+      "has_torch"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sullysmod:giganto_gourd_lantern"
+    ]
+  }
+}

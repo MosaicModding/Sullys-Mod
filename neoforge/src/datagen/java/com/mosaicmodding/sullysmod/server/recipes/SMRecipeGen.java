@@ -16,6 +16,7 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.conditions.AndCondition;
 import net.neoforged.neoforge.common.conditions.ICondition;
@@ -84,6 +85,12 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
                 .unlockedBy(getHasName(SMItems.MINIMU_SLICE.get()), has(SMItems.MINIMU_SLICE.get()))
                 .unlockedBy(getHasName(SMItems.GIGANTO_SLICE.get()), has(SMItems.GIGANTO_SLICE.get()))
                 .save(withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+
+        lanternRecipe(RecipeCategory.DECORATIONS, SMBlocks.CARVED_MINIMU_GOURD.get(), SMBlocks.MINIMU_GOURD_LANTERN.get(), withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+        lanternRecipe(RecipeCategory.DECORATIONS, SMBlocks.CARVED_GIGANTO_GOURD.get(), SMBlocks.GIGANTO_GOURD_LANTERN.get(), withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+
+        convertRecipe(RecipeCategory.FOOD, SMBlocks.MINIMU_GOURD.get(), SMItems.MINIMU_SEEDS.get(), 4, withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.FOOD, SMBlocks.GIGANTO_GOURD.get(), SMItems.GIGANTO_SEEDS.get(), 4, withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
     }
 
     private void createForBlockSet(SimpleBlockRegistrySet blockSet, RecipeOutput recipeOutput) {
@@ -136,6 +143,15 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
         fenceGateRecipe(planks, blockSet.getFenceGate().get(), featureOutput);
         signRecipe(planks, blockSet.getSign().getLeft().get(), featureOutput);
         hangingSignRecipe(planks, blockSet.getHangingSign().getLeft().get(), featureOutput);
+    }
+
+    //MOVETO Chromatica
+    protected void lanternRecipe(RecipeCategory category, ItemLike input, ItemLike result, RecipeOutput output) {
+        ShapelessRecipeBuilder.shapeless(category, result)
+                .requires(input).requires(Items.TORCH)
+                .unlockedBy(getHasName(input), has(input))
+                .unlockedBy(getHasName(Items.TORCH), has(Items.TORCH))
+                .save(output);
     }
 
     protected void fixArtifactRecipe(ItemLike broken, ItemLike repairCost, ItemLike result, RecipeOutput recipeOutput) {

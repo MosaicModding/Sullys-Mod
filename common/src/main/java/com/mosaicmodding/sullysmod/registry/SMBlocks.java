@@ -46,12 +46,12 @@ public class SMBlocks {
             .modifyButtonPressedTicks(20)
             .build("petrified", SMCommonConfig.PETRIFIED_TREES.getSecond(), SMWoodTypes.PETRIFIED, () -> new PetrifiedSapling(SAPLING()));
 
-    public static final RegSupplier<Block> MINIMU_GOURD = RegHelper.registerBlockWithItem(path("minimu_gourd"), () -> new GourdBlock(GOURD(MapColor.COLOR_PINK, false)));
     public static final RegSupplier<Block> CARVED_MINIMU_GOURD = RegHelper.registerBlockWithItem(path("minimu_gourd_carved"), () -> new EquipableGourdBlock(GOURD(MapColor.COLOR_PINK, false)));
+    public static final RegSupplier<Block> MINIMU_GOURD = RegHelper.registerBlockWithItem(path("minimu_gourd"), () -> new GourdBlock(CARVED_MINIMU_GOURD, SMItems.MINIMU_SEEDS, GOURD(MapColor.COLOR_PINK, false)));
     public static final RegSupplier<Block> MINIMU_GOURD_LANTERN = RegHelper.registerBlockWithItem(path("minimu_gourd_lantern"), () -> new CarvedGourdBlock(GOURD(MapColor.COLOR_PINK, true)));
 
-    public static final RegSupplier<Block> GIGANTO_GOURD = RegHelper.registerBlockWithItem(path("giganto_gourd"), () -> new GourdBlock(GOURD(MapColor.COLOR_LIGHT_GREEN, false)));
     public static final RegSupplier<Block> CARVED_GIGANTO_GOURD = RegHelper.registerBlockWithItem(path("giganto_gourd_carved"), () -> new EquipableGourdBlock(GOURD(MapColor.COLOR_LIGHT_GREEN, false)));
+    public static final RegSupplier<Block> GIGANTO_GOURD = RegHelper.registerBlockWithItem(path("giganto_gourd"), () -> new GourdBlock(CARVED_GIGANTO_GOURD, SMItems.GIGANTO_SEEDS, GOURD(MapColor.COLOR_LIGHT_GREEN, false)));
     public static final RegSupplier<Block> GIGANTO_GOURD_LANTERN = RegHelper.registerBlockWithItem(path("giganto_gourd_lantern"), () -> new CarvedGourdBlock(GOURD(MapColor.COLOR_LIGHT_GREEN, true)));
 
     public static void addStrippableBlocks(StrippableBlockRegistryEvent event) {
