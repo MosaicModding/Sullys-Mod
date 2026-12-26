@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-24T01:48:53.2672089	Sully's Mod Block Tags
+// 1.21.1	2026-12-27T00:26:10.0424192	Sully's Mod Block Tags
 cb74ac3479b1cba3601f2f1f276d8db4bd380b5d data/c/tags/block/stripped_logs.json
 f3ecc2d55cb6d929f38019416c98f82f6a21cbdc data/c/tags/block/stripped_woods.json
 1277504e35a41014911336e0ef1133af472b118e data/minecraft/tags/block/buttons.json
@@ -8,7 +8,7 @@ c2d5e5c375924b0e323a6d66de43ad71fa37ad87 data/minecraft/tags/block/ceiling_hangi
 1c6cca4b3ce09af1c698589678f65f804bbb0480 data/minecraft/tags/block/fence_gates.json
 cd2261470efb6c106724ce4befcf6b909e5bd327 data/minecraft/tags/block/logs.json
 6b42651bc232dfa429d637545b46c8e3d12bd1e2 data/minecraft/tags/block/mineable/axe.json
-be41d676058f49aa48d2e1d2e2820fa8f67b5c34 data/minecraft/tags/block/mineable/pickaxe.json
+3972d8a3efca0ed199e4d9549b42b0abea082597 data/minecraft/tags/block/mineable/pickaxe.json
 dc7e2f47c811cd8a92fc4e0b4112d6ddeffa99c5 data/minecraft/tags/block/planks.json
 3052ba453c2b78c0ab4aad5f67997b2ce3c44270 data/minecraft/tags/block/pressure_plates.json
 78f64da8cf64cd972056d34681938a5ad91ffe2f data/minecraft/tags/block/saplings.json

@@ -2,7 +2,7 @@ package com.mosaicmodding.sullysmod.core;
 
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.WoodBlockRegistrySet;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.FlowerPotBlock;
 

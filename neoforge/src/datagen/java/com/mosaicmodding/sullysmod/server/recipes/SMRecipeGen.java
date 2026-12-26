@@ -5,8 +5,9 @@ import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
 import com.mosaicmodding.sullysmod.registry.SMItems;
-import com.mosaicmodding.sullysmod.registry.registry_sets.SimpleBlockRegistrySet;
-import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.SimpleBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.WoodBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.system.BlockPart;
 import com.mosaicmodding.sullysmod.server.fabricated_conditions.DatagenConfigFlagCondition;
 import dev.uraneptus.chromatica_recipe.provider.ChromaticaRecipeProvider;
 import net.minecraft.core.HolderLookup;
@@ -16,7 +17,6 @@ import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.crafting.ShapelessRecipe;
 import net.minecraft.world.level.ItemLike;
 import net.neoforged.neoforge.common.conditions.AndCondition;
 import net.neoforged.neoforge.common.conditions.ICondition;
@@ -95,34 +95,42 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
 
     private void createForBlockSet(SimpleBlockRegistrySet blockSet, RecipeOutput recipeOutput) {
         var baseIngredient = blockSet.getBaseIngredient().get();
-        bricksLikeBlockRecipe(baseIngredient, blockSet.getBricksBlock().get(), withFeature(blockSet.feature, recipeOutput));
-        stonecutterRecipes(baseIngredient, blockSet.getBricksBlock().get(), 1, withFeature(blockSet.feature, recipeOutput));
+        var bricksOptional = blockSet.getBlock(BlockPart.PLANKS_OR_BASE);
+        if (bricksOptional.isEmpty()) return;
+        var bricks = bricksOptional.get().get();
+        
+        bricksLikeBlockRecipe(baseIngredient, bricks, withFeature(blockSet.feature, recipeOutput));
+        stonecutterRecipes(baseIngredient, bricks, 1, withFeature(blockSet.feature, recipeOutput));
 
-        stairRecipes(blockSet.getBricksBlock().get(), blockSet.getStairsBlock().get(), withFeature(blockSet.feature, recipeOutput));
-        stonecutterRecipes(baseIngredient, blockSet.getStairsBlock().get(), 1, withFeature(blockSet.feature, recipeOutput));
-        stonecutterRecipes(blockSet.getBricksBlock().get(), blockSet.getStairsBlock().get(), 1, withFeature(blockSet.feature, recipeOutput));
+        blockSet.getBlock(BlockPart.STAIRS).ifPresent(stairs -> {
+            stairRecipes(bricks, stairs.get(), withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(baseIngredient, stairs.get(), 1, withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(bricks, stairs.get(), 1, withFeature(blockSet.feature, recipeOutput));
+        });
+        
+        blockSet.getBlock(BlockPart.SLAB).ifPresent(slab -> {
+            slabRecipes(bricks, slab.get(), withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(baseIngredient, slab.get(), 2, withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(bricks, slab.get(), 2, withFeature(blockSet.feature, recipeOutput));
+        });
 
-        slabRecipes(blockSet.getBricksBlock().get(), blockSet.getSlabBlock().get(), withFeature(blockSet.feature, recipeOutput));
-        stonecutterRecipes(baseIngredient, blockSet.getSlabBlock().get(), 2, withFeature(blockSet.feature, recipeOutput));
-        stonecutterRecipes(blockSet.getBricksBlock().get(), blockSet.getSlabBlock().get(), 2, withFeature(blockSet.feature, recipeOutput));
+        blockSet.getBlock(BlockPart.WALL).ifPresent(wall -> {
+            wall(withFeature(blockSet.feature, recipeOutput), RecipeCategory.BUILDING_BLOCKS, wall.get(), bricks);
+            stonecutterRecipes(baseIngredient, wall.get(), 1, withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(bricks, wall.get(), 1, withFeature(blockSet.feature, recipeOutput));
+        });
 
-        if (blockSet.getWallBlock().isPresent()) {
-            wall(withFeature(blockSet.feature, recipeOutput), RecipeCategory.BUILDING_BLOCKS, blockSet.getWallBlock().get().get(), blockSet.getBricksBlock().get());
-            stonecutterRecipes(baseIngredient, blockSet.getWallBlock().get().get(), 1, withFeature(blockSet.feature, recipeOutput));
-            stonecutterRecipes(blockSet.getBricksBlock().get(), blockSet.getWallBlock().get().get(), 1, withFeature(blockSet.feature, recipeOutput));
-        }
+        blockSet.getBlock(BlockPart.PILLAR).ifPresent(pillar -> {
+            pillarRecipes(bricks, pillar.get(), withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(baseIngredient, pillar.get(), 1, withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(bricks, pillar.get(), 1, withFeature(blockSet.feature, recipeOutput));
+        });
 
-        if (blockSet.getPillarBlock().isPresent()) {
-            pillarRecipes(blockSet.getBricksBlock().get(), blockSet.getPillarBlock().get().get(), withFeature(blockSet.feature, recipeOutput));
-            stonecutterRecipes(baseIngredient, blockSet.getPillarBlock().get().get(), 1, withFeature(blockSet.feature, recipeOutput));
-            stonecutterRecipes(blockSet.getBricksBlock().get(), blockSet.getPillarBlock().get().get(), 1, withFeature(blockSet.feature, recipeOutput));
-        }
-
-        if (blockSet.getChiseledBlock().isPresent()) {
-            chiseled(withFeature(blockSet.feature, recipeOutput), RecipeCategory.BUILDING_BLOCKS, blockSet.getChiseledBlock().get().get(), blockSet.getBricksBlock().get());
-            stonecutterRecipes(baseIngredient, blockSet.getChiseledBlock().get().get(), 1, withFeature(blockSet.feature, recipeOutput));
-            stonecutterRecipes(blockSet.getBricksBlock().get(), blockSet.getChiseledBlock().get().get(), 1, withFeature(blockSet.feature, recipeOutput));
-        }
+        blockSet.getBlock(BlockPart.CHISELED).ifPresent(chiseled -> {
+            chiseled(withFeature(blockSet.feature, recipeOutput), RecipeCategory.BUILDING_BLOCKS, chiseled.get(), bricks);
+            stonecutterRecipes(baseIngredient, chiseled.get(), 1, withFeature(blockSet.feature, recipeOutput));
+            stonecutterRecipes(bricks, chiseled.get(), 1, withFeature(blockSet.feature, recipeOutput));
+        });
     }
 
     private void createForWoodSet(WoodBlockRegistrySet blockSet, RecipeOutput recipeOutput) {

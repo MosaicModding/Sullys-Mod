@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
-import net.mehvahdjukaar.moonlight.api.block.ModStairBlock;
+import com.mosaicmodding.sullysmod.core.blocks.SMStairBlock;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
@@ -14,13 +14,11 @@ import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-import java.util.function.Supplier;
-
-public class AmberStairBlock extends ModStairBlock {
+public class AmberStairBlock extends SMStairBlock {
     public static final BooleanProperty IS_MELTED = AmberHandler.IS_MELTED;
 
-    public AmberStairBlock(Supplier<Block> pBaseState, Properties pProperties) {
-        super(pBaseState, pProperties);
+    public AmberStairBlock(Properties pProperties) {
+        super(pProperties);
         this.registerDefaultState(this.stateDefinition.any().setValue(IS_MELTED, false));
     }
 

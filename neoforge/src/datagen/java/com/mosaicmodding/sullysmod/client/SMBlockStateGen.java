@@ -5,8 +5,9 @@ import com.mosaicmodding.sullysmod.content.amber.AmberLayeredCauldronBlock;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.registry.registry_sets.SimpleBlockRegistrySet;
-import com.mosaicmodding.sullysmod.registry.registry_sets.WoodBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.SimpleBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.WoodBlockRegistrySet;
+import com.mosaicmodding.sullysmod.registry.registry_set.system.BlockPart;
 import dev.uraneptus.chromatica_model_smithing.provider.block.ChromaticaBlockStateSystem;
 import dev.uraneptus.chromatica_model_smithing.provider.item.ChromaticaItemModelSystem;
 import dev.uraneptus.chromatica_model_smithing.smith.ChromaticaBlockStateSmithTypes;
@@ -74,18 +75,24 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
     }
 
     public static void createForBlockSet(ChromaticaBlockStateSystemData<SMBlockStateGen> data, SimpleBlockRegistrySet blockSet) {
-        ChromaticaBlockStateSmithTypes.FULL_BLOCK.act(data, blockSet.getBricksBlock());
-        ChromaticaBlockStateSmithTypes.STAIRS_BLOCK.act(data, blockSet.getStairsBlock());
-        ChromaticaBlockStateSmithTypes.SLAB_BLOCK.act(data, blockSet.getSlabBlock());
-        if (blockSet.getWallBlock().isPresent()) {
-            ChromaticaBlockStateSmithTypes.WALL_BLOCK.act(data, blockSet.getWallBlock().get());
-        }
-        if (blockSet.getPillarBlock().isPresent()) {
-            ChromaticaBlockStateSmithTypes.ROTATED_PILLAR_BLOCK.act(data, blockSet.getPillarBlock().get());
-        }
-        if (blockSet.getChiseledBlock().isPresent()) {
-            ChromaticaBlockStateSmithTypes.FULL_BLOCK.act(data, blockSet.getChiseledBlock().get());
-        }
+        blockSet.getBlock(BlockPart.PLANKS_OR_BASE).ifPresent(block -> {
+            ChromaticaBlockStateSmithTypes.FULL_BLOCK.act(data, block);
+        });
+        blockSet.getBlock(BlockPart.STAIRS).ifPresent(block -> {
+            ChromaticaBlockStateSmithTypes.STAIRS_BLOCK.act(data, block);
+        });
+        blockSet.getBlock(BlockPart.SLAB).ifPresent(block -> {
+            ChromaticaBlockStateSmithTypes.SLAB_BLOCK.act(data, block);
+        });
+        blockSet.getBlock(BlockPart.WALL).ifPresent(block -> {
+            ChromaticaBlockStateSmithTypes.WALL_BLOCK.act(data, block);
+        });
+        blockSet.getBlock(BlockPart.PILLAR).ifPresent(block -> {
+            ChromaticaBlockStateSmithTypes.ROTATED_PILLAR_BLOCK.act(data, block);
+        });
+        blockSet.getBlock(BlockPart.CHISELED).ifPresent(block -> {
+            ChromaticaBlockStateSmithTypes.FULL_BLOCK.act(data, block);
+        });
     }
 
     public static void createForWoodSet(ChromaticaBlockStateSystemData<SMBlockStateGen> data, WoodBlockRegistrySet blockSet) {
@@ -111,18 +118,11 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
         ChromaticaBlockStateSmithTypes.CROSS_MODEL_BLOCK.act(data, blockSet.getSapling());
         ChromaticaBlockStateSmithTypes.POTTED_PLANT.act(data, blockSet.getPottedSaplingBlock());
 
-        WOODEN_SIGN_BLOCK.act(data, blockSet.getSign().getLeft());
-        WOODEN_SIGN_BLOCK.act(data, blockSet.getSign().getRight());
-        WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getLeft());
-        WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getRight());
+        ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getSign().getLeft());
+        ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getSign().getRight());
+        ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getLeft());
+        ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getRight());
     }
-
-    @Deprecated //use updated tessera variant on next build
-    public static ChromaticaBlockStateSmith<SignBlock> WOODEN_SIGN_BLOCK = new ChromaticaBlockStateSmith<>(SignBlock.class, ChromaticaItemModelSmithTypes.GENERATED_ITEM, (block, provider) -> {
-        var name = provider.getBlockName(block);
-        var particleTextureName = name.replace("_wall", "").replace("_sign", "").replace("_hanging", "") + "_planks";
-        provider.getVariantBuilder(block).partialState().addModels(ConfiguredModel.builder().modelFile(provider.models().sign(name, provider.getBlockTexture(particleTextureName))).build());
-    });
 
     public static ChromaticaBlockStateSmith<AmberLayeredCauldronBlock> AMBER_CAULDRON = new ChromaticaBlockStateSmith<>(AmberLayeredCauldronBlock.class, ChromaticaItemModelSmithTypes.NO_DATAGEN, (block, provider) -> {
         provider.getVariantBuilder(block).forAllStates(blockState -> {
