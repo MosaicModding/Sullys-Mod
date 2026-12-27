@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-21T00:04:33.8968051	Loot Tables
+// 1.21.1	2026-12-27T01:33:14.950283	Loot Tables
 a5363d3716447e69b830f687413913a89e80b656 data/sullysmod/loot_table/archaeology/gravel_petrified_sapling_tree.json
 16e77da8bd54e7247de8850a990ec4eaa3e1ca08 data/sullysmod/loot_table/archaeology/gravel_petrified_tree.json
 ddc8bc31a5ac0f0a32e91ed98023f41c9fa05cf9 data/sullysmod/loot_table/archaeology/overworld_artifacts.json
@@ -21,11 +21,13 @@ fb038fc2a6b0bd46689ccbb4fd54132f00494bbf data/sullysmod/loot_table/blocks/dried_
 9026477a597d9de78284f421755ed5ba228a8d4b data/sullysmod/loot_table/blocks/fixed_cup.json
 28aa6f5bb8b65d93e2c3fc2b9b3d55991a064cf8 data/sullysmod/loot_table/blocks/fixed_vase.json
 0070bc0728b6fdbab239abbbc47801419bd184a2 data/sullysmod/loot_table/blocks/frog_idol.json
+8124b1dd0e58b6be4097d04cb7548cfa015c9ac9 data/sullysmod/loot_table/blocks/giganto_crop.json
 3e96dc409b181cf1332e80aecd81490ea373dfe0 data/sullysmod/loot_table/blocks/giganto_gourd.json
 5954f488f6734900547e1a26f8a38ea25128c403 data/sullysmod/loot_table/blocks/giganto_gourd_carved.json
 fb32f82192f2f63aebb6af4587c66eba1b3d06e6 data/sullysmod/loot_table/blocks/giganto_gourd_lantern.json
 0b79dba0ed8ce1988d0addf903688dd912a5ddb7 data/sullysmod/loot_table/blocks/golden_goblet.json
 6c1314f043c43c450d1849fdabbde5ad6dc562ce data/sullysmod/loot_table/blocks/golden_idol.json
+acb5e2ae03a6dd0b578f2b7c1353b30a45a69455 data/sullysmod/loot_table/blocks/minimu_crop.json
 d3616f6d74c01c2ce9bdec69f7a48be0e1a1e4c9 data/sullysmod/loot_table/blocks/minimu_gourd.json
 97bdb48f4de1377940f2170d65d50da7502813a9 data/sullysmod/loot_table/blocks/minimu_gourd_carved.json
 db70666b37bd610ea8d0d7dd1555410df2b07d4a data/sullysmod/loot_table/blocks/minimu_gourd_lantern.json

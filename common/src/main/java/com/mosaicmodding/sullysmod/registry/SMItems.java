@@ -8,6 +8,7 @@ import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.MobBucketItem;
 import net.minecraft.world.item.SolidBucketItem;
 import net.minecraft.world.level.material.Fluids;
@@ -20,13 +21,12 @@ public class SMItems {
     public static final RegSupplier<Item> BOULDERING_ZOMBIE_SPAWN_EGG = RegHelper.registerItem(path("bouldering_zombie_spawn_egg"), () -> PlatHelper.newSpawnEgg(SMEntityTypes.BOULDERING_ZOMBIE, 0x7C3E22, 0x465152, new Item.Properties()));
     public static final RegSupplier<Item> MAULED_SPAWN_EGG = RegHelper.registerItem(path("mauled_spawn_egg"), () -> PlatHelper.newSpawnEgg(SMEntityTypes.MAULED, 0x828282, 0x907990, new Item.Properties()));
 
-
     public static final RegSupplier<Item> MOLTEN_AMBER_BUCKET = RegHelper.registerItem(path("molten_amber_bucket"), () -> new SolidBucketItem(SMBlocks.AMBER.get(), SoundEvents.BUCKET_EMPTY, new Item.Properties().stacksTo(1)));
 
     public static final RegSupplier<Item> MINIMU_SLICE = RegHelper.registerItem(path("minimu_slice"), () -> foodItem(SMFoods.MINIMU_SLICE));
-    public static final RegSupplier<Item> MINIMU_SEEDS = RegHelper.registerItem(path("minimu_seeds"), SMItems::basicItem);
+    public static final RegSupplier<Item> MINIMU_SEEDS = RegHelper.registerItem(path("minimu_seeds"), () -> new ItemNameBlockItem(SMBlocks.MINIMU_GOURD_CROP.get(), DEFAULT()));
     public static final RegSupplier<Item> GIGANTO_SLICE = RegHelper.registerItem(path("giganto_slice"), () -> foodItem(SMFoods.GIGANTO_SLICE));
-    public static final RegSupplier<Item> GIGANTO_SEEDS = RegHelper.registerItem(path("giganto_seeds"), SMItems::basicItem);
+    public static final RegSupplier<Item> GIGANTO_SEEDS = RegHelper.registerItem(path("giganto_seeds"), () -> new ItemNameBlockItem(SMBlocks.GIGANTO_GOURD_CROP.get(), DEFAULT()));
     public static final RegSupplier<Item> GOURD_STEW = RegHelper.registerItem(path("gourd_stew"), () -> new GourdStewItem(GOURD_STEW()));
 
     public static final RegSupplier<Item> LANTERNFISH_SPAWN_EGG = RegHelper.registerItem(path("lanternfish_spawn_egg"), () -> PlatHelper.newSpawnEgg(SMEntityTypes.LANTERNFISH, 0xFCE3D3, 0x8DFFE5, new Item.Properties()));

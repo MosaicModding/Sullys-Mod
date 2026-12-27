@@ -4,6 +4,7 @@ import com.mosaicmodding.sullysmod.content.amber.*;
 import com.mosaicmodding.sullysmod.content.gourd.CarvedGourdBlock;
 import com.mosaicmodding.sullysmod.content.gourd.EquipableGourdBlock;
 import com.mosaicmodding.sullysmod.content.gourd.GourdBlock;
+import com.mosaicmodding.sullysmod.content.gourd.GourdCropBlock;
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedSapling;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.core.events.StrippableBlockRegistryEvent;
@@ -61,10 +62,12 @@ public class SMBlocks {
     public static final RegSupplier<Block> CARVED_MINIMU_GOURD = RegHelper.registerBlockWithItem(path("minimu_gourd_carved"), () -> new EquipableGourdBlock(GOURD(MapColor.COLOR_PINK, false)));
     public static final RegSupplier<Block> MINIMU_GOURD = RegHelper.registerBlockWithItem(path("minimu_gourd"), () -> new GourdBlock(CARVED_MINIMU_GOURD, SMItems.MINIMU_SEEDS, GOURD(MapColor.COLOR_PINK, false)));
     public static final RegSupplier<Block> MINIMU_GOURD_LANTERN = RegHelper.registerBlockWithItem(path("minimu_gourd_lantern"), () -> new CarvedGourdBlock(GOURD(MapColor.COLOR_PINK, true)));
+    public static final RegSupplier<Block> MINIMU_GOURD_CROP = RegHelper.registerBlock(path("minimu_crop"), () -> new GourdCropBlock(MINIMU_GOURD, SMItems.MINIMU_SEEDS, CROP()));
 
     public static final RegSupplier<Block> CARVED_GIGANTO_GOURD = RegHelper.registerBlockWithItem(path("giganto_gourd_carved"), () -> new EquipableGourdBlock(GOURD(MapColor.COLOR_LIGHT_GREEN, false)));
     public static final RegSupplier<Block> GIGANTO_GOURD = RegHelper.registerBlockWithItem(path("giganto_gourd"), () -> new GourdBlock(CARVED_GIGANTO_GOURD, SMItems.GIGANTO_SEEDS, GOURD(MapColor.COLOR_LIGHT_GREEN, false)));
     public static final RegSupplier<Block> GIGANTO_GOURD_LANTERN = RegHelper.registerBlockWithItem(path("giganto_gourd_lantern"), () -> new CarvedGourdBlock(GOURD(MapColor.COLOR_LIGHT_GREEN, true)));
+    public static final RegSupplier<Block> GIGANTO_GOURD_CROP = RegHelper.registerBlock(path("giganto_crop"), () -> new GourdCropBlock(GIGANTO_GOURD, SMItems.GIGANTO_SEEDS, CROP()));
 
     public static void addStrippableBlocks(StrippableBlockRegistryEvent event) {
         event.register(PETRIFIED_WOOD_BLOCK_SET.getLog(), PETRIFIED_WOOD_BLOCK_SET.getStrippedLog(), true);

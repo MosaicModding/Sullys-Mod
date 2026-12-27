@@ -23,7 +23,6 @@ import java.util.EnumMap;
 import java.util.Map;
 import java.util.function.Supplier;
 
-//TODO modify to make work like WoodBlockRegistrySet (with Builder etc)
 public class SimpleBlockRegistrySet extends AbstractOptionalBlockRegSet<BasicContext> {
     private final EnumMap<BlockPart, RegSupplier<Block>> blocks = new EnumMap<>(BlockPart.class);
     private final RegSupplier<Block> baseIngredient; //Used for crafting

@@ -128,6 +128,17 @@ public class SMBlockProperties {
                 .setCutout();
     }
 
+    public static ChromaticaBlockProperties CROP() {
+        return ChromaticaBlockProperties.of()
+                .mapColor(MapColor.PLANT)
+                .noCollission()
+                .randomTicks()
+                .instabreak()
+                .sound(SoundType.HARD_CROP)
+                .pushReaction(PushReaction.DESTROY)
+                .setCutout();
+    }
+
     public static boolean never(BlockState state, BlockGetter getter, BlockPos pos) {
         return false;
     }

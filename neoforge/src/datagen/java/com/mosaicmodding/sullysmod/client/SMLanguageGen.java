@@ -9,6 +9,7 @@ import dev.uraneptus.chromatica_language.provider.ChromaticaDefaultLangProvider;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.SolidBucketItem;
 import net.minecraft.world.item.alchemy.Potion;
@@ -27,7 +28,7 @@ public class SMLanguageGen extends ChromaticaDefaultLangProvider {
     @Override
     protected void addTranslations() {
         var modItems = SMUtils.getAllModItems();
-        SMUtils.takeAll(modItems, i -> i.get() instanceof BlockItem blockItem && !(blockItem instanceof SolidBucketItem));
+        SMUtils.takeAll(modItems, i -> i.get() instanceof BlockItem blockItem && !(blockItem instanceof SolidBucketItem || blockItem instanceof ItemNameBlockItem));
         forItems(modItems);
 
         var modBlocks = SMUtils.getAllModBlocks();

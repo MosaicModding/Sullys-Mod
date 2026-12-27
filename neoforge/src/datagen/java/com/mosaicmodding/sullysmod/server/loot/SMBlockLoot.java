@@ -1,6 +1,7 @@
 package com.mosaicmodding.sullysmod.server.loot;
 
 import com.mosaicmodding.sullysmod.core.SMUtils;
+import com.mosaicmodding.sullysmod.registry.SMItems;
 import dev.uraneptus.chromatica_loot.provider.ChromaticaBlockLootSubProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.flag.FeatureFlags;
@@ -29,6 +30,8 @@ public class SMBlockLoot extends ChromaticaBlockLootSubProvider {
         this.dropOther(AMBER.get(), ROUGH_AMBER.get());
         this.dropOther(AMBER_SOLID.get(), ROUGH_AMBER.get());
         this.dropOther(AMBER_CAULDRON.get(), Blocks.CAULDRON);
+        this.dropOther(GIGANTO_GOURD_CROP.get(), SMItems.GIGANTO_SEEDS.get());
+        this.dropOther(MINIMU_GOURD_CROP.get(), SMItems.MINIMU_SEEDS.get());
 
         this.addLootFromBlockProperties();
     }
