@@ -62,15 +62,17 @@ public class SMCommonConfig {
 
     public static final Pair<Supplier<Boolean>, String> JUNGLE_SPIDER;
 
-    public static final Supplier<Boolean> CAVE_SPIDER_POISON_COLLECTION;
+    public static final Pair<Supplier<Boolean>, String> VANILLA_POTION_ADDITIONS;
+    public static final Pair<Supplier<Boolean>, String> ENABLE_UNLUCK_POTION;
+    public static final Pair<Supplier<Boolean>, String> ENABLE_RESISTANCE_POTION;
+
+    public static final Supplier<Boolean> CAVE_SPIDER_POISON_COLLECTION; //TODO this will be a default feature, so this config is not needed.
 
     public static final Supplier<Double> ZOMBIE_IN_DEEPSLATE_REPLACEMENT_RATE;
     public static final Supplier<Double> SPIDER_IN_JUNGLE_REPLACEMENT_RATE;
     public static final Supplier<Double> SKELETON_IN_DEEPSLATE_REPLACEMENT_RATE;
     public static final Supplier<Boolean> ENABLE_WOLF_CARNIVORE;
     public static final Supplier<Boolean> ENABLE_DYNAMIC_VELOCITY;
-    public static final Supplier<Boolean> ENABLE_UNLUCK_POTION;
-    public static final Supplier<Boolean> ENABLE_RESISTANCE_POTION;
 
     /*
       builder::pushFeature -> creates config category (folder) and a corresponding config feature inside it (enabled by default)
@@ -122,6 +124,11 @@ public class SMCommonConfig {
         JADE_HORSE_ARMOR = handleNamedFeature("jade_horse_armor", builder::feature);
         builder.pop();
 
+        VANILLA_POTION_ADDITIONS = handleNamedFeature("vanilla_potion_additions", builder::pushFeature);
+        ENABLE_UNLUCK_POTION = handleNamedFeature("unluck_potion", builder::feature);
+        ENABLE_RESISTANCE_POTION = handleNamedFeature("resistance_potion", builder::feature);
+        builder.pop();
+
         GOURDS = handleNamedFeature("gourds", builder::feature);
 
         COPPER_BUTTONS = handleNamedFeature("copper_buttons", builder::feature);
@@ -153,10 +160,6 @@ public class SMCommonConfig {
         ZOMBIE_IN_DEEPSLATE_REPLACEMENT_RATE = builder.comment("Sets a percentage for how many vanilla zombies should be replaced by bouldering zombies in deepslate levels.").define("zombie_deepslate_replacement_rate", 1.0D, 0.0D, 1.0D);
         SPIDER_IN_JUNGLE_REPLACEMENT_RATE = builder.comment("Sets a percentage for how many vanilla spiders should be replaced by jungle spiders in jungle biomes.").define("spider_jungle_replacement_rate", 0.0D, 0.0D, 1.0D);
         SKELETON_IN_DEEPSLATE_REPLACEMENT_RATE = builder.comment("Sets a percentage for how many vanilla skeletons should be replaced by the mauled in deepslate levels.").define("skeleton_deepslate_replacement_rate", 0.2D, 0.0D, 1.0D);
-        builder.pop();
-        builder.push("vanilla_potion_additions");
-        ENABLE_UNLUCK_POTION = builder.define("unluck_potion", true);
-        ENABLE_RESISTANCE_POTION = builder.define("resistance_potion", true);
         builder.pop();
         ENABLE_DYNAMIC_VELOCITY = builder.comment("If the velocity of projectiles bounced off of a Jade block should be based on its previous velocity instead of a static value.").define("dynamic_ricochet_velocity", false);
         ENABLE_WOLF_CARNIVORE = builder.comment("Enables wolves consuming meat when killing an entity, similar to what the piranha does").define("enable_wolf_carnivore", false);
