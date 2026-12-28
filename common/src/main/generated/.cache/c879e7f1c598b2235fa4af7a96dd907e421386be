@@ -1,9 +1,8 @@
-// 1.21.1	2026-12-27T01:33:14.9512846	Sully's Mod Block Tags
+// 1.21.1	2026-12-29T00:19:17.4889659	Sully's Mod Block Tags
 cb74ac3479b1cba3601f2f1f276d8db4bd380b5d data/c/tags/block/stripped_logs.json
 f3ecc2d55cb6d929f38019416c98f82f6a21cbdc data/c/tags/block/stripped_woods.json
 1277504e35a41014911336e0ef1133af472b118e data/minecraft/tags/block/buttons.json
 c2d5e5c375924b0e323a6d66de43ad71fa37ad87 data/minecraft/tags/block/ceiling_hanging_signs.json
-cd717916a2ccd90348815a1c6bf3f5e3eeaf3057 data/minecraft/tags/block/crops.json
 315fe92cea523cec5b5f27ba072212ab886c6326 data/minecraft/tags/block/doors.json
 4e6d79136810b524c017e66c4c10fae52775c1a0 data/minecraft/tags/block/fences.json
 1c6cca4b3ce09af1c698589678f65f804bbb0480 data/minecraft/tags/block/fence_gates.json

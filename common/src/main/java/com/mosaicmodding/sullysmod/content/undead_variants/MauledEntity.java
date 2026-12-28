@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.content.undead_variants;
 
-import com.mosaicmodding.sullysmod.registry.SMSoundEvents;
+import com.mosaicmodding.sullysmod.registry.sound.SMSoundEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ItemParticleOption;
 import net.minecraft.core.particles.ParticleTypes;

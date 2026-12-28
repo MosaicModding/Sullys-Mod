@@ -46,5 +46,56 @@
       "entity/fish/hurt4"
     ],
     "subtitle": "sullysmod.subtitle.entity.lanternfish.hurt"
+  },
+  "petrified_wood_break": {
+    "sounds": [
+      "sullysmod:block/petrified_wood/break1",
+      "sullysmod:block/petrified_wood/break2",
+      "sullysmod:block/petrified_wood/break3",
+      "sullysmod:block/petrified_wood/break4"
+    ],
+    "subtitle": "sullysmod.subtitle.petrified_wood_break"
+  },
+  "petrified_wood_fall": {
+    "sounds": [
+      "sullysmod:block/petrified_wood/step1",
+      "sullysmod:block/petrified_wood/step2",
+      "sullysmod:block/petrified_wood/step3",
+      "sullysmod:block/petrified_wood/step4",
+      "sullysmod:block/petrified_wood/step5",
+      "sullysmod:block/petrified_wood/step6"
+    ],
+    "subtitle": "sullysmod.subtitle.petrified_wood_fall"
+  },
+  "petrified_wood_hit": {
+    "sounds": [
+      "sullysmod:block/petrified_wood/step1",
+      "sullysmod:block/petrified_wood/step2",
+      "sullysmod:block/petrified_wood/step3",
+      "sullysmod:block/petrified_wood/step4",
+      "sullysmod:block/petrified_wood/step5",
+      "sullysmod:block/petrified_wood/step6"
+    ],
+    "subtitle": "sullysmod.subtitle.petrified_wood_hit"
+  },
+  "petrified_wood_place": {
+    "sounds": [
+      "sullysmod:block/petrified_wood/place1",
+      "sullysmod:block/petrified_wood/place2",
+      "sullysmod:block/petrified_wood/place3",
+      "sullysmod:block/petrified_wood/place4"
+    ],
+    "subtitle": "sullysmod.subtitle.petrified_wood_place"
+  },
+  "petrified_wood_step": {
+    "sounds": [
+      "sullysmod:block/petrified_wood/step1",
+      "sullysmod:block/petrified_wood/step2",
+      "sullysmod:block/petrified_wood/step3",
+      "sullysmod:block/petrified_wood/step4",
+      "sullysmod:block/petrified_wood/step5",
+      "sullysmod:block/petrified_wood/step6"
+    ],
+    "subtitle": "sullysmod.subtitle.petrified_wood_step"
   }
 }

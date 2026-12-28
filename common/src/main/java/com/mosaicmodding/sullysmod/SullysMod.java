@@ -5,6 +5,7 @@ import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.platform.SMPlatHelper;
 import com.mosaicmodding.sullysmod.registry.*;
+import com.mosaicmodding.sullysmod.registry.sound.SMSoundEvents;
 import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

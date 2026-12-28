@@ -5,6 +5,8 @@ import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.registry.properties.SMBlockProperties;
 import com.mosaicmodding.sullysmod.registry.properties.SMFoods;
 import com.mosaicmodding.sullysmod.registry.properties.SMItemProperties;
+import com.mosaicmodding.sullysmod.registry.sound.SMSoundEvents;
+import dev.uraneptus.chromatica.ChromaticaBlockProperties;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
@@ -96,16 +98,16 @@ public class SMArtifacts {
     public static final RegSupplier<Block> DRIED_RED_FLOWER = registerPlaceable("dried_red_flower", "A delicate red flower that feels like home", () -> new ArtifactFlowerBlock(SMBlockProperties.ARTIFACT_FLOWER()), 22);
     public static final RegSupplier<Block> POTTED_DRIED_RED_FLOWER = RegHelper.registerBlock(path("potted_dried_red_flower"), () -> PlatHelper.newFlowerPot(() -> (FlowerPotBlock) Blocks.FLOWER_POT, DRIED_RED_FLOWER, SMBlockProperties.FLOWER_POT()));
 
-    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_BOWL = registerPlaceableWithFixed("bowl", "A large crack runs down the edge", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.BOWL(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 9);
-    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_VASE = registerPlaceableWithFixed("vase", "A large piece of the side is missing", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.VASE(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
-    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_CUP = registerPlaceableWithFixed("cup", "A small crack keeps it from retaining any liquid", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.CUP(), SMBlockProperties.FLOWER_POT().lootDropSelf()), 10);
-    public static final RegSupplier<Block> GOLDEN_IDOL = registerPlaceable("golden_idol", "The red rock on top is warm to the touch", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.GOLDEN_IDOL(), SMBlockProperties.GOLDEN_IDOL()), 35);
-    public static final RegSupplier<Block> GOLDEN_GOBLET = registerPlaceable("golden_goblet", "An old but beautiful chalice made by a skilled goldsmith", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.GOLDEN_GOBLET(), SMBlockProperties.GOLDEN_GOBLET()), 29);
-    public static final RegSupplier<Block> FAMILIAR_CUBE = registerPlaceable("familiar_cube", "Hot to the touch and has strange growths on it", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.FAMILIAR_CUBE(), SMBlockProperties.FAMILIAR_CUBE()), 30);
+    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_BOWL = registerPlaceableWithFixed("bowl", "A large crack runs down the edge", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.BOWL(), SMBlockProperties.FLOWER_POT().lootDropSelf().setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 9);
+    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_VASE = registerPlaceableWithFixed("vase", "A large piece of the side is missing", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.VASE(), SMBlockProperties.FLOWER_POT().lootDropSelf().setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 10);
+    public static final Pair<RegSupplier<Block>, RegSupplier<Block>> FIXABLE_CUP = registerPlaceableWithFixed("cup", "A small crack keeps it from retaining any liquid", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.CUP(), SMBlockProperties.FLOWER_POT().lootDropSelf().setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 10);
+    public static final RegSupplier<Block> GOLDEN_IDOL = registerPlaceable("golden_idol", "The red rock on top is warm to the touch", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.GOLDEN_IDOL(), SMBlockProperties.GOLDEN_IDOL().setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 35);
+    public static final RegSupplier<Block> GOLDEN_GOBLET = registerPlaceable("golden_goblet", "An old but beautiful chalice made by a skilled goldsmith", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.GOLDEN_GOBLET(), SMBlockProperties.GOLDEN_GOBLET().setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 29);
+    public static final RegSupplier<Block> FAMILIAR_CUBE = registerPlaceable("familiar_cube", "Hot to the touch and has strange growths on it", () -> new ArtifactBlockWithShape(ArtifactBlockShapes.FAMILIAR_CUBE(), SMBlockProperties.FAMILIAR_CUBE().setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 30);
 
-    public static final RegSupplier<Block> STONE_IDOL = registerPlaceable("stone_idol", "Almost looks alive", () -> new ArtifactDirectionalBlockWithShape(ArtifactBlockShapes.STONE_IDOL(), SMBlockProperties.IDOL(MapColor.STONE)), 20);
+    public static final RegSupplier<Block> STONE_IDOL = registerPlaceable("stone_idol", "Almost looks alive", () -> new ArtifactDirectionalBlockWithShape(ArtifactBlockShapes.STONE_IDOL(), SMBlockProperties.IDOL(MapColor.STONE).setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 20);
 
-    public static final RegSupplier<Block> FROG_IDOL = registerPlaceable("frog_idol", "Everybody likes frogs", () -> new ArtifactDirectionalBlockWithShape(ArtifactBlockShapes.FROG_IDOL(), SMBlockProperties.IDOL(MapColor.COLOR_BROWN)), 29);
+    public static final RegSupplier<Block> FROG_IDOL = registerPlaceable("frog_idol", "Everybody likes frogs", () -> new ArtifactDirectionalBlockWithShape(ArtifactBlockShapes.FROG_IDOL(), SMBlockProperties.IDOL(MapColor.COLOR_BROWN).setRenderType(ChromaticaBlockProperties.BlockRenderType.CUTOUT)), 29);
 
 
     //Ancient Skulls

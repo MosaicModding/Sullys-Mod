@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.lanternfish;
 
 import com.mosaicmodding.sullysmod.registry.SMItems;
-import com.mosaicmodding.sullysmod.registry.SMSoundEvents;
+import com.mosaicmodding.sullysmod.registry.sound.SMSoundEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;

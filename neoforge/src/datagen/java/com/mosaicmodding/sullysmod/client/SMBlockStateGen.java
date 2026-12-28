@@ -19,13 +19,18 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.SignBlock;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.level.block.state.properties.Property;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 import javax.annotation.Nullable;
+import java.util.Collection;
 
 public class SMBlockStateGen extends ChromaticaBlockStateSystem {
 
@@ -55,8 +60,10 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
         ChromaticaBlockStateSmithTypes.ORIENTABLE_WITH_BOTTOM_BLOCK.act(data, SMBlocks.CARVED_MINIMU_GOURD);
         ChromaticaBlockStateSmithTypes.ORIENTABLE_WITH_BOTTOM_BLOCK.act(data, SMBlocks.GIGANTO_GOURD_LANTERN);
         ChromaticaBlockStateSmithTypes.ORIENTABLE_WITH_BOTTOM_BLOCK.act(data, SMBlocks.MINIMU_GOURD_LANTERN);
-        ChromaticaBlockStateSmithTypes.CROSS_CROP_MODEL_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, SMBlocks.GIGANTO_GOURD_CROP);
-        ChromaticaBlockStateSmithTypes.CROSS_CROP_MODEL_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, SMBlocks.MINIMU_GOURD_CROP);
+
+        //todo requires a chromatica update
+        //ChromaticaBlockStateSmithTypes.CROSS_CROP_MODEL_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, SMBlocks.GIGANTO_GOURD_CROP);
+        //ChromaticaBlockStateSmithTypes.CROSS_CROP_MODEL_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, SMBlocks.MINIMU_GOURD_CROP);
 
         setTexturePath("artifacts");
         basedOnTemplate(data, SMArtifacts.FIXABLE_BOWL.getLeft(), "bowl", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
@@ -126,6 +133,14 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
         ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getRight());
     }
 
+    //MOVETO ChromaticaBlockStateSystem && ChromaticaBlockStateSmith for adding a special property
+    public static <T extends Comparable<T>> T getProperty(BlockState state, Property<T> property) {
+        if (!state.hasProperty(property)) {
+            throw new IllegalArgumentException("Block {" + state.getBlock() + "} does not contain given IntegerProperty: " + property.toString());
+        }
+        return state.getValue(property);
+    }
+
     public static ChromaticaBlockStateSmith<AmberLayeredCauldronBlock> AMBER_CAULDRON = new ChromaticaBlockStateSmith<>(AmberLayeredCauldronBlock.class, ChromaticaItemModelSmithTypes.NO_DATAGEN, (block, provider) -> {
         provider.getVariantBuilder(block).forAllStates(blockState -> {
             int level = blockState.getValue(AmberLayeredCauldronBlock.LEVEL);
@@ -161,8 +176,7 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
                 ResourceLocation baseTexture = provider.getBlockTexture(block);
                 ModelFile file = models().withExistingParent(provider.getBlockName(block), templateLoc)
                         .texture("0", baseTexture)
-                        .texture("1", customParticle != null ? customParticle : baseTexture)
-                        .renderType("cutout");
+                        .texture("1", customParticle != null ? customParticle : baseTexture);
 
                 var builder = ConfiguredModel.builder();
                 builder.modelFile(file);

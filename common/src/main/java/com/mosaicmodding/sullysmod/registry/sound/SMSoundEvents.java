@@ -1,8 +1,10 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.sound;
 
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
 import net.minecraft.sounds.SoundEvent;
+
+import java.util.function.Supplier;
 
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
@@ -24,5 +26,11 @@ public class SMSoundEvents {
 
     public static final RegSupplier<SoundEvent> BROKEN_BOTTLE_SHATTERS = RegHelper.registerSound(path("item.broken_bottle.shatter"));
 
-    public static void init() {}
+    public static RegSupplier<SoundEvent> register(SoundEvent soundEvent) {
+        return RegHelper.registerSound(soundEvent.getLocation(), () -> soundEvent);
+    }
+
+    public static void init() {
+        SMBlockSoundEvents.init();
+    }
 }
