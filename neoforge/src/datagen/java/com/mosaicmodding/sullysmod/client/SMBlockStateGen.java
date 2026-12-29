@@ -2,6 +2,8 @@ package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.content.amber.AmberLayeredCauldronBlock;
+import com.mosaicmodding.sullysmod.content.gourd.GourdBlock;
+import com.mosaicmodding.sullysmod.content.gourd.GourdCropBlock;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMBlocks;
@@ -61,9 +63,8 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
         ChromaticaBlockStateSmithTypes.ORIENTABLE_WITH_BOTTOM_BLOCK.act(data, SMBlocks.GIGANTO_GOURD_LANTERN);
         ChromaticaBlockStateSmithTypes.ORIENTABLE_WITH_BOTTOM_BLOCK.act(data, SMBlocks.MINIMU_GOURD_LANTERN);
 
-        //todo requires a chromatica update
-        //ChromaticaBlockStateSmithTypes.CROSS_CROP_MODEL_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, SMBlocks.GIGANTO_GOURD_CROP);
-        //ChromaticaBlockStateSmithTypes.CROSS_CROP_MODEL_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, SMBlocks.MINIMU_GOURD_CROP);
+        ChromaticaBlockStateSmithTypes.CROSS_MODEL_WITH_AGE_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, GourdCropBlock.AGE, SMBlocks.GIGANTO_GOURD_CROP);
+        ChromaticaBlockStateSmithTypes.CROSS_MODEL_WITH_AGE_BLOCK.act(data, ChromaticaItemModelSmithTypes.NO_DATAGEN, GourdCropBlock.AGE, SMBlocks.MINIMU_GOURD_CROP);
 
         setTexturePath("artifacts");
         basedOnTemplate(data, SMArtifacts.FIXABLE_BOWL.getLeft(), "bowl", false, data.provider().getVanillaBlockTexture(Blocks.TERRACOTTA));
@@ -131,14 +132,6 @@ public class SMBlockStateGen extends ChromaticaBlockStateSystem {
         ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getSign().getRight());
         ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getLeft());
         ChromaticaBlockStateSmithTypes.WOODEN_SIGN_BLOCK.act(data, blockSet.getHangingSign().getRight());
-    }
-
-    //MOVETO ChromaticaBlockStateSystem && ChromaticaBlockStateSmith for adding a special property
-    public static <T extends Comparable<T>> T getProperty(BlockState state, Property<T> property) {
-        if (!state.hasProperty(property)) {
-            throw new IllegalArgumentException("Block {" + state.getBlock() + "} does not contain given IntegerProperty: " + property.toString());
-        }
-        return state.getValue(property);
     }
 
     public static ChromaticaBlockStateSmith<AmberLayeredCauldronBlock> AMBER_CAULDRON = new ChromaticaBlockStateSmith<>(AmberLayeredCauldronBlock.class, ChromaticaItemModelSmithTypes.NO_DATAGEN, (block, provider) -> {
