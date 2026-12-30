@@ -1,0 +1,13 @@
+{
+  "type": "sullysmod:optional_add_spawns",
+  "biomes": "#sullysmod:piranha_spawn_in",
+  "required_mod_features": [
+    "piranha"
+  ],
+  "spawners": {
+    "type": "sullysmod:piranha",
+    "maxCount": 5,
+    "minCount": 2,
+    "weight": 10
+  }
+}

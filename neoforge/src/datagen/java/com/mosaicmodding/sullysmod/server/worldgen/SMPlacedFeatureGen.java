@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.server.worldgen;
 
 import com.google.common.collect.ImmutableList;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
@@ -16,7 +16,7 @@ import org.apache.commons.lang3.tuple.Pair;
 
 import java.util.List;
 
-import static com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions.*;
+import static com.mosaicmodding.sullysmod.registry.worldgen.SMWorldgenFeatureDefinitions.*;
 
 //Rely more on PlacementUtils
 public class SMPlacedFeatureGen {

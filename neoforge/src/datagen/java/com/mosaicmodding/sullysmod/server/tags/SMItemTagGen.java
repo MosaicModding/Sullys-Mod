@@ -3,7 +3,7 @@ package com.mosaicmodding.sullysmod.server.tags;
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
+import com.mosaicmodding.sullysmod.registry.SMTags;
 import dev.uraneptus.chromatica_tag.provider.ChromaticaBlockTagsSystem;
 import dev.uraneptus.chromatica_tag.provider.ChromaticaItemTagsSystem;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;

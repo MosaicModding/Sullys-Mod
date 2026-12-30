@@ -3,9 +3,9 @@ package com.mosaicmodding.sullysmod.server.worldgen;
 import com.google.common.collect.ImmutableList;
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeConfig;
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeGravelDecorator;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.registry.SMWorldgenFeatures;
-import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMWorldgenFeatures;
+import com.mosaicmodding.sullysmod.registry.SMTags;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -33,7 +33,7 @@ import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import java.util.List;
 import java.util.OptionalInt;
 
-import static com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions.*;
+import static com.mosaicmodding.sullysmod.registry.worldgen.SMWorldgenFeatureDefinitions.*;
 
 //TODO rely more on FeatureUtils
 public class SMConfiguredFeatureGen {

@@ -13,6 +13,10 @@ public class SMItemProperties {
         return new Item.Properties().stacksTo(1);
     }
 
+    public static Item.Properties SIXTEEN_STACK() {
+        return new Item.Properties().stacksTo(16);
+    }
+
     public static Item.Properties FOOD(FoodProperties props) {
         return new Item.Properties().food(props);
     }

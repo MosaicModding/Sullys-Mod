@@ -31,10 +31,22 @@
   },
   "entity.lanternfish.flop": {
     "sounds": [
-      "entity/fish/flop1",
-      "entity/fish/flop2",
-      "entity/fish/flop3",
-      "entity/fish/flop4"
+      {
+        "name": "entity/fish/flop1",
+        "volume": 0.3
+      },
+      {
+        "name": "entity/fish/flop2",
+        "volume": 0.3
+      },
+      {
+        "name": "entity/fish/flop3",
+        "volume": 0.3
+      },
+      {
+        "name": "entity/fish/flop4",
+        "volume": 0.3
+      }
     ],
     "subtitle": "sullysmod.subtitle.entity.lanternfish.flop"
   },
@@ -46,6 +58,123 @@
       "entity/fish/hurt4"
     ],
     "subtitle": "sullysmod.subtitle.entity.lanternfish.hurt"
+  },
+  "entity.mauled.ambient": {
+    "sounds": [
+      "mob/skeleton/say1",
+      "mob/skeleton/say2",
+      "mob/skeleton/say3"
+    ],
+    "subtitle": "sullysmod.subtitle.entity.mauled.ambient"
+  },
+  "entity.mauled.death": {
+    "sounds": [
+      "mob/skeleton/death"
+    ],
+    "subtitle": "sullysmod.subtitle.entity.mauled.death"
+  },
+  "entity.mauled.hurt": {
+    "sounds": [
+      "mob/skeleton/hurt1",
+      "mob/skeleton/hurt2",
+      "mob/skeleton/hurt3",
+      "mob/skeleton/hurt4"
+    ],
+    "subtitle": "sullysmod.subtitle.entity.mauled.hurt"
+  },
+  "entity.mauled.shed": {
+    "sounds": [
+      "sullysmod:entity/mauled/shed"
+    ],
+    "subtitle": "sullysmod.subtitle.entity.mauled.shed"
+  },
+  "entity.mauled.step": {
+    "sounds": [
+      "mob/skeleton/step1",
+      "mob/skeleton/step2",
+      "mob/skeleton/step3",
+      "mob/skeleton/step4"
+    ],
+    "subtitle": "block.generic.footsteps"
+  },
+  "entity.piranha.death": {
+    "sounds": [
+      "entity/fish/hurt1",
+      "entity/fish/hurt2",
+      "entity/fish/hurt3",
+      "entity/fish/hurt4"
+    ],
+    "subtitle": "sullysmod.subtitle.entity.piranha.death"
+  },
+  "entity.piranha.flop": {
+    "sounds": [
+      {
+        "name": "entity/fish/flop1",
+        "volume": 0.3
+      },
+      {
+        "name": "entity/fish/flop2",
+        "volume": 0.3
+      },
+      {
+        "name": "entity/fish/flop3",
+        "volume": 0.3
+      },
+      {
+        "name": "entity/fish/flop4",
+        "volume": 0.3
+      }
+    ],
+    "subtitle": "sullysmod.subtitle.entity.piranha.flop"
+  },
+  "entity.piranha.hurt": {
+    "sounds": [
+      "entity/fish/hurt1",
+      "entity/fish/hurt2",
+      "entity/fish/hurt3",
+      "entity/fish/hurt4"
+    ],
+    "subtitle": "sullysmod.subtitle.entity.piranha.hurt"
+  },
+  "item.broken_bottle.shatter": {
+    "sounds": [
+      {
+        "name": "random/glass1",
+        "pitch": 1.3
+      },
+      {
+        "name": "random/glass2",
+        "pitch": 1.3
+      },
+      {
+        "name": "random/glass3",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "sullysmod.subtitle.item.broken_bottle.shatter"
+  },
+  "item.throwing_knife.hit": {
+    "sounds": [
+      "sullysmod:item/throwing_knife/hit1",
+      "sullysmod:item/throwing_knife/hit2",
+      "sullysmod:item/throwing_knife/hit3"
+    ],
+    "subtitle": "sullysmod.subtitle.item.throwing_knife.hit"
+  },
+  "item.throwing_knife.hit_ground": {
+    "sounds": [
+      "sullysmod:item/throwing_knife/hit1",
+      "sullysmod:item/throwing_knife/hit2",
+      "sullysmod:item/throwing_knife/hit3"
+    ],
+    "subtitle": "sullysmod.subtitle.item.throwing_knife.hit_ground"
+  },
+  "item.throwing_knife.throw": {
+    "sounds": [
+      "sullysmod:item/throwing_knife/throw1",
+      "sullysmod:item/throwing_knife/throw2"
+    ],
+    "subtitle": "sullysmod.subtitle.item.throwing_knife.throw"
   },
   "petrified_wood_break": {
     "sounds": [

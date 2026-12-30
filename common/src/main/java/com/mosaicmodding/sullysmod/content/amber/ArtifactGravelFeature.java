@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
 import com.mojang.serialization.Codec;
-import com.mosaicmodding.sullysmod.registry.datapack.SMBuiltInLootTables;
+import com.mosaicmodding.sullysmod.registry.SMBuiltInLootTables;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.Block;

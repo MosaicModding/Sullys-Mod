@@ -10,6 +10,7 @@ import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 public class SMSoundEvents {
 
+    //Entity
     public static final RegSupplier<SoundEvent> BOULDERING_ZOMBIE_AMBIENT = RegHelper.registerSound(path("entity.bouldering_zombie.ambient"));
     public static final RegSupplier<SoundEvent> BOULDERING_ZOMBIE_HURT = RegHelper.registerSound(path("entity.bouldering_zombie.hurt"));
     public static final RegSupplier<SoundEvent> BOULDERING_ZOMBIE_DEATH = RegHelper.registerSound(path("entity.bouldering_zombie.death"));
@@ -24,7 +25,17 @@ public class SMSoundEvents {
     public static final RegSupplier<SoundEvent> LANTERNFISH_HURT = RegHelper.registerSound(path("entity.lanternfish.hurt"));
     public static final RegSupplier<SoundEvent> LANTERNFISH_DEATH = RegHelper.registerSound(path("entity.lanternfish.death"));
 
+    public static final RegSupplier<SoundEvent> PIRANHA_FLOP = RegHelper.registerSound(path("entity.piranha.flop"));
+    public static final RegSupplier<SoundEvent> PIRANHA_HURT = RegHelper.registerSound(path("entity.piranha.hurt"));
+    public static final RegSupplier<SoundEvent> PIRANHA_DEATH = RegHelper.registerSound(path("entity.piranha.death"));
+
+    public static final RegSupplier<SoundEvent> THROWING_KNIFE_HIT = RegHelper.registerSound(path("item.throwing_knife.hit"));
+    public static final RegSupplier<SoundEvent> THROWING_KNIFE_HIT_GROUND = RegHelper.registerSound(path("item.throwing_knife.hit_ground"));
+    public static final RegSupplier<SoundEvent> THROWING_KNIFE_THROW = RegHelper.registerSound(path("item.throwing_knife.throw"));
+
+    //Items
     public static final RegSupplier<SoundEvent> BROKEN_BOTTLE_SHATTERS = RegHelper.registerSound(path("item.broken_bottle.shatter"));
+
 
     public static RegSupplier<SoundEvent> register(SoundEvent soundEvent) {
         return RegHelper.registerSound(soundEvent.getLocation(), () -> soundEvent);

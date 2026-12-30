@@ -1,10 +1,8 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.block;
 
 import com.mosaicmodding.sullysmod.mixin.accessors.WoodTypeAccessor;
 import com.mosaicmodding.sullysmod.registry.sound.SMBlockSoundEvents;
-import com.mosaicmodding.sullysmod.registry.sound.SMSoundType;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.properties.WoodType;
 
 public class SMWoodTypes {

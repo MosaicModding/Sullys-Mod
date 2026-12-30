@@ -4,6 +4,7 @@ import com.mosaicmodding.sullysmod.client.model.MinersHelmetModel;
 import com.mosaicmodding.sullysmod.client.model.entity.BoulderingZombieModel;
 import com.mosaicmodding.sullysmod.client.model.entity.LanternfishModel;
 import com.mosaicmodding.sullysmod.client.model.entity.MauledModel;
+import com.mosaicmodding.sullysmod.client.model.entity.PiranhaModel;
 import com.mosaicmodding.sullysmod.client.particle.AmberParticle;
 import com.mosaicmodding.sullysmod.client.particle.BlotEyesParticle;
 import com.mosaicmodding.sullysmod.client.particle.RicochetParticle;
@@ -11,10 +12,14 @@ import com.mosaicmodding.sullysmod.client.rendering.blockentity.AmberBER;
 import com.mosaicmodding.sullysmod.client.rendering.entity.BoulderingZombieRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.LanternfishRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.MauledRenderer;
+import com.mosaicmodding.sullysmod.client.rendering.entity.PiranhaRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.CarvedGourdExtension;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.MinersHelmetExtension;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.SmallDentedHelmetExtension;
 import com.mosaicmodding.sullysmod.registry.*;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlockEntityTypes;
+import com.mosaicmodding.sullysmod.registry.entity.SMEntityTypes;
 import net.mehvahdjukaar.moonlight.api.misc.EventCalled;
 import net.mehvahdjukaar.moonlight.api.platform.ClientHelper;
 import net.minecraft.client.model.HumanoidArmorModel;
@@ -39,6 +44,8 @@ public class SMClientRegistration {
         event.register(MauledModel.MAIN_LAYER, MauledModel::createBodyLayer);
         event.register(MauledModel.INNER_ARMOR, () -> MauledModel.INNER_ARMOR_DEF_M);
         event.register(MauledModel.OUTER_ARMOR, () -> MauledModel.OUTER_ARMOR_DEF_M);
+
+        event.register(PiranhaModel.LAYER_LOCATION, PiranhaModel::createBodyLayer);
     }
 
     @EventCalled
@@ -46,6 +53,7 @@ public class SMClientRegistration {
         event.register(SMEntityTypes.BOULDERING_ZOMBIE.get(), BoulderingZombieRenderer::new);
         event.register(SMEntityTypes.LANTERNFISH.get(), LanternfishRenderer::new);
         event.register(SMEntityTypes.MAULED.get(), MauledRenderer::new);
+        event.register(SMEntityTypes.PIRANHA.get(), PiranhaRenderer::new);
     }
 
     @EventCalled

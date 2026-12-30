@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.entity;
 
 import com.mosaicmodding.sullysmod.content.amber.StuckInAmberData;
 import net.mehvahdjukaar.moonlight.api.misc.IAttachmentType;

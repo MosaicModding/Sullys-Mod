@@ -2,8 +2,8 @@ package com.mosaicmodding.sullysmod.server.worldgen;
 
 import com.mosaicmodding.sullysmod.core.biome_modifiers.OptionalAddSingleFeatureModifier;
 import com.mosaicmodding.sullysmod.core.biome_modifiers.OptionalAddSpawnModifier;
-import com.mosaicmodding.sullysmod.registry.SMEntityTypes;
-import com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions;
+import com.mosaicmodding.sullysmod.registry.entity.SMEntityTypes;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMWorldgenFeatureDefinitions;
 import net.mehvahdjukaar.moonlight.api.util.Utils;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;

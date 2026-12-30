@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
 import com.mojang.serialization.Codec;
-import com.mosaicmodding.sullysmod.registry.SMEntityAttachments;
+import com.mosaicmodding.sullysmod.registry.entity.SMEntityAttachments;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;

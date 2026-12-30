@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.content.petrified;
 
-import com.mosaicmodding.sullysmod.registry.datapack.SMWorldgenFeatureDefinitions;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMWorldgenFeatureDefinitions;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelReader;

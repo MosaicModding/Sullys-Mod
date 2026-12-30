@@ -2,7 +2,7 @@ package com.mosaicmodding.sullysmod.content.artifacts;
 
 import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
+import com.mosaicmodding.sullysmod.registry.SMTags;
 import net.mehvahdjukaar.moonlight.api.client.PostShadersHelper;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;

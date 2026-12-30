@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.server.worldgen;
 
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeVariant;
-import com.mosaicmodding.sullysmod.registry.datapack.SMPetrifiedTreeVariants;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMPetrifiedTreeVariants;
 import net.minecraft.data.worldgen.BootstrapContext;
 
 public class SMPetrifiedTreeVariantGen {

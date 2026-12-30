@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-21T01:12:08.7497222	Item Models: sullysmod
+// 1.21.1	2026-12-30T03:56:51.5474083	Item Models: sullysmod
 332a97ed32255e25f5d26ef800632de9ea5be066 assets/sullysmod/models/item/amber_encased_bug.json
 32361b5bb07b045d40e8dff9be1b75d17766887b assets/sullysmod/models/item/ancient_relic.json
 f863e5069194421d105b2dc4d39bb276f5ff436b assets/sullysmod/models/item/arrowhead.json
@@ -13,6 +13,7 @@ fb5881a59235b65c73f4a727a0ef8de4cb80c8ff assets/sullysmod/models/item/bug_meat.j
 aa7ef2bbbd9c7a66425121017effe70548615ca3 assets/sullysmod/models/item/cave_carrot.json
 f8f7bdc69d4f6115499c28c8a60ecf73bb790b6d assets/sullysmod/models/item/cooked_bug_meat.json
 af59e9a4f0ee0e3d6ecbb0ed84372f63b244b467 assets/sullysmod/models/item/cooked_lanternfish.json
+c3710b86b01ee3fbf0eb8f1e7ba8409c7a365a89 assets/sullysmod/models/item/cooked_piranha.json
 c3a96a9fa6e41314b0dad13f31c8689b60b6cd91 assets/sullysmod/models/item/copper_cog.json
 72c25f9984ed8484360d71286737ee19be9c053f assets/sullysmod/models/item/copper_spoon.json
 2e031e2cc21824bf419dec0e946200691dc63992 assets/sullysmod/models/item/dark_tablet.json
@@ -63,6 +64,10 @@ b84cb5af74f926f1df6f7c61bfbd9e1abdf8e52c assets/sullysmod/models/item/moon_table
 4c2f88f89bef4f1b8e77c595ac2ccb81e350e8b2 assets/sullysmod/models/item/ominous_tablet.json
 fdc91a36d2964a7c6642008528bb6313ba9870fb assets/sullysmod/models/item/petrified_cookie.json
 08f8506ff0b60eefe6ea75f85f43961b29fa79fe assets/sullysmod/models/item/petrified_pillbug.json
+7b70c24e55580975b8fa68af2aa972608a61ffa9 assets/sullysmod/models/item/piranha.json
+50098d51c997e7411d8a7930d7bd98761c39a9f8 assets/sullysmod/models/item/piranha_bucket.json
+63ec6c618a3a23eab4cab9c52d7d3250de9b516e assets/sullysmod/models/item/piranha_spawn_egg.json
+777de14828043fd458e0fb04a1150323f27b28ad assets/sullysmod/models/item/piranha_tooth.json
 5938c25646cb0591d77aac1f9ac3cbc90c71501b assets/sullysmod/models/item/primitive_knife.json
 3fc601f5714918a0ef7dfffab0d01c1e675d0a18 assets/sullysmod/models/item/primitive_necklace.json
 3784a87fe88a6333752e49e4a8be38b3b9beb425 assets/sullysmod/models/item/primitive_ring.json
@@ -77,5 +82,6 @@ d6dadae5e11a9641247de518ba871e101511aef7 assets/sullysmod/models/item/small_diam
 26ea5945e677681c95acf75ba518abcc43c68397 assets/sullysmod/models/item/stone_idol.json
 52fad21a240770a9529796677b320667a54e0258 assets/sullysmod/models/item/stone_mask.json
 796a46d30e5264545ff8f043654fa121c0ba827f assets/sullysmod/models/item/strange_fur.json
+ddfbb14210fa3ee12ab1c63d37f9ba73a013b902 assets/sullysmod/models/item/throwing_knife.json
 04a52c3ceffac4bd2449b4e7044d5c03c3d1a797 assets/sullysmod/models/item/torn_cloth.json
 93aeb67355f33a1ca284e81905b3335c7592872f assets/sullysmod/models/item/torn_manuscript.json

@@ -12,7 +12,7 @@ import java.util.List;
 import java.util.Set;
 import java.util.function.Supplier;
 
-import static com.mosaicmodding.sullysmod.registry.SMBlocks.*;
+import static com.mosaicmodding.sullysmod.registry.block.SMBlocks.*;
 
 public class SMBlockLoot extends ChromaticaBlockLootSubProvider {
 

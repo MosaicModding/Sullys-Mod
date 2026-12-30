@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.client.events;
 
-import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
+import com.mosaicmodding.sullysmod.registry.SMTags;
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;

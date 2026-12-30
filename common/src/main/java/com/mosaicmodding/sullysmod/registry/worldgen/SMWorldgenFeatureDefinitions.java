@@ -1,7 +1,8 @@
-package com.mosaicmodding.sullysmod.registry.datapack;
+package com.mosaicmodding.sullysmod.registry.worldgen;
 
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.core.events.BiomeFeatureAdditionEvent;
+import com.mosaicmodding.sullysmod.registry.SMTags;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.levelgen.GenerationStep;

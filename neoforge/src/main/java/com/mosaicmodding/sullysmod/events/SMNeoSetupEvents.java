@@ -5,7 +5,7 @@ import com.mosaicmodding.sullysmod.core.NeoSpecificHandler;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.registry.SMDataMaps;
 import com.mosaicmodding.sullysmod.registry.SMPotions;
-import com.mosaicmodding.sullysmod.registry.datapack.SMPetrifiedTreeVariants;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMPetrifiedTreeVariants;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;

@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.server;
 
 import com.mosaicmodding.sullysmod.SullysMod;
-import com.mosaicmodding.sullysmod.registry.datapack.SMPetrifiedTreeVariants;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMPetrifiedTreeVariants;
 import com.mosaicmodding.sullysmod.server.worldgen.SMBiomeModifiersGen;
 import com.mosaicmodding.sullysmod.server.worldgen.SMConfiguredFeatureGen;
 import com.mosaicmodding.sullysmod.server.worldgen.SMPetrifiedTreeVariantGen;

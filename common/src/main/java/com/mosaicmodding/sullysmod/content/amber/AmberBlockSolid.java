@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.registry.SMEntityAttachments;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.entity.SMEntityAttachments;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;

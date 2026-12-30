@@ -1,8 +1,8 @@
 package com.mosaicmodding.sullysmod.content.petrified;
 
 import com.mojang.serialization.Codec;
-import com.mosaicmodding.sullysmod.registry.datapack.SMBuiltInLootTables;
-import com.mosaicmodding.sullysmod.registry.datapack.SMPetrifiedTreeVariants;
+import com.mosaicmodding.sullysmod.registry.SMBuiltInLootTables;
+import com.mosaicmodding.sullysmod.registry.worldgen.SMPetrifiedTreeVariants;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Vec3i;
 import net.minecraft.resources.ResourceKey;

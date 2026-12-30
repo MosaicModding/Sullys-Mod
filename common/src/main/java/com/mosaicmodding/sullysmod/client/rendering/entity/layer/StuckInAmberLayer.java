@@ -2,7 +2,7 @@ package com.mosaicmodding.sullysmod.client.rendering.entity.layer;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import com.mosaicmodding.sullysmod.registry.SMEntityAttachments;
+import com.mosaicmodding.sullysmod.registry.entity.SMEntityAttachments;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;

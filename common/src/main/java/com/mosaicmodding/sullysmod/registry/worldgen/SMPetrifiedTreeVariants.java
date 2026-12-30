@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry.datapack;
+package com.mosaicmodding.sullysmod.registry.worldgen;
 
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeVariant;
 import net.minecraft.core.Registry;

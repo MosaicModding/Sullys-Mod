@@ -1,8 +1,8 @@
 package com.mosaicmodding.sullysmod.server.loot;
 
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.registry.datapack.SMBuiltInLootTables;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.SMBuiltInLootTables;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableSubProvider;

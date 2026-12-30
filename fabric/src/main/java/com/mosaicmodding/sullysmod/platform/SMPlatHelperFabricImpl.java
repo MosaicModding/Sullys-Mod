@@ -1,6 +1,6 @@
 package com.mosaicmodding.sullysmod.platform;
 
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Block;
 

@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
-import com.mosaicmodding.sullysmod.registry.datapack.SMTags;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.SMTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.util.RandomSource;

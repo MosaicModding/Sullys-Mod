@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.worldgen;
 
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedTreeGravelDecorator;
 import com.mosaicmodding.sullysmod.mixin.accessors.TreeDecoratorTypeAccessor;

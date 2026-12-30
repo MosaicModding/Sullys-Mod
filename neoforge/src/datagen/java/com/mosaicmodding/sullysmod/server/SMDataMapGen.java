@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.server;
 
 import com.mosaicmodding.sullysmod.core.data_maps.PickaxeStrippable;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
 import com.mosaicmodding.sullysmod.registry.SMDataMaps;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;

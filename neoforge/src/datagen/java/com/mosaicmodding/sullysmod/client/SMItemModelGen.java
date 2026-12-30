@@ -32,6 +32,14 @@ public class SMItemModelGen extends ChromaticaItemModelSystem {
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.LANTERNFISH.get());
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.COOKED_LANTERNFISH.get());
 
+        setTexturePath("piranha");
+        ChromaticaItemModelSmithTypes.SPAWN_EGG_ITEM.act(data, SMItems.PIRANHA_SPAWN_EGG.get());
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.PIRANHA_BUCKET.get());
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.PIRANHA.get());
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.COOKED_PIRANHA.get());
+        ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.PIRANHA_TOOTH.get());
+        ChromaticaItemModelSmithTypes.HANDHELD_ITEM.act(data, SMItems.THROWING_KNIFE.get());
+
         setTexturePath("gourds");
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.MINIMU_SLICE.get());
         ChromaticaItemModelSmithTypes.GENERATED_ITEM.act(data, SMItems.GIGANTO_SLICE.get());

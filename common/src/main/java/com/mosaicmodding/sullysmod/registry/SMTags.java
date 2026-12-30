@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry.datapack;
+package com.mosaicmodding.sullysmod.registry;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;
@@ -59,7 +59,16 @@ public class SMTags {
     }
 
     public static class Entities {
+        public static final TagKey<EntityType<?>> FISHES = commonTag("fishes");
+
         public static final TagKey<EntityType<?>> SPAWN_IN_AMBER = modTag("spawn_in_amber");
+        public static final TagKey<EntityType<?>> PIRANHA_ALWAYS_ATTACKS = modTag("piranha_awlways_attacks");
+        public static final TagKey<EntityType<?>> IS_LIVING_INORGANIC = modTag("is_living_inorganic");
+
+        public static final TagKey<EntityType<?>> ATTACKS_BABY_TORTOISES = modTag("attacks_baby_tortoises");
+        public static final TagKey<EntityType<?>> CANNOT_BE_FLUNG = modTag("cannot_be_flung");
+        public static final TagKey<EntityType<?>> CANNOT_BOUNCE = modTag("cannot_bounce");
+        public static final TagKey<EntityType<?>> SCARES_TORTOISES = modTag("scares_tortoises");
 
         public static TagKey<EntityType<?>> modTag(String id) {
             return createModTag(Registries.ENTITY_TYPE, id);

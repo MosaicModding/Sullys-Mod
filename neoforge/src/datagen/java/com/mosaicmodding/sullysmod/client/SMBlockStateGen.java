@@ -2,11 +2,10 @@ package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.content.amber.AmberLayeredCauldronBlock;
-import com.mosaicmodding.sullysmod.content.gourd.GourdBlock;
 import com.mosaicmodding.sullysmod.content.gourd.GourdCropBlock;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
 import com.mosaicmodding.sullysmod.registry.registry_set.SimpleBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_set.WoodBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_set.system.BlockPart;
@@ -21,18 +20,12 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.CropBlock;
-import net.minecraft.world.level.block.SignBlock;
-import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.IntegerProperty;
-import net.minecraft.world.level.block.state.properties.Property;
 import net.neoforged.neoforge.client.model.generators.ConfiguredModel;
 import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
 import javax.annotation.Nullable;
-import java.util.Collection;
 
 public class SMBlockStateGen extends ChromaticaBlockStateSystem {
 

@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
-import com.mosaicmodding.sullysmod.registry.SMBlockEntityTypes;
-import com.mosaicmodding.sullysmod.registry.SMEntityAttachments;
+import com.mosaicmodding.sullysmod.registry.block.SMBlockEntityTypes;
+import com.mosaicmodding.sullysmod.registry.entity.SMEntityAttachments;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;

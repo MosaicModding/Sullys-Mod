@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.block;
 
 import com.mosaicmodding.sullysmod.content.amber.AmberBE;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;

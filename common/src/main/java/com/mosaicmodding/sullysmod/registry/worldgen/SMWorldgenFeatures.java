@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.worldgen;
 
 import com.mosaicmodding.sullysmod.content.amber.AmberBlobFeature;
 import com.mosaicmodding.sullysmod.content.amber.ArtifactGravelFeature;

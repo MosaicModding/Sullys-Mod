@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.content.amber;
 
 import com.mojang.datafixers.util.Pair;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;

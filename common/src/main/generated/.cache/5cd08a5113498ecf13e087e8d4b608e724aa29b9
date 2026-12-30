@@ -1,3 +1,10 @@
-// 1.21.1	2026-11-19T02:10:41.0216676	Tags for minecraft:entity_type mod id sullysmod
+// 1.21.1	2026-12-30T03:54:19.2241441	Tags for minecraft:entity_type mod id sullysmod
+3906708b1876521b9e2dadf09fb66447d8f8ebe3 data/c/tags/entity_type/fishes.json
 7c4112b7ae68c237bafbd75bdc7132bddabfeb77 data/minecraft/tags/entity_type/zombies.json
+9a49b26c9987ac65685b5734eaed973e5c19ebd4 data/sullysmod/tags/entity_type/attacks_baby_tortoises.json
+3d278b05f851f8988a1715847f34a5a42f64f571 data/sullysmod/tags/entity_type/cannot_be_flung.json
+3d278b05f851f8988a1715847f34a5a42f64f571 data/sullysmod/tags/entity_type/cannot_bounce.json
+d6169554d363e3602b2ae2f9f119beefc3038d0a data/sullysmod/tags/entity_type/is_living_inorganic.json
+7fb885b2790a0be7b8f1df9ad572bb786b180faf data/sullysmod/tags/entity_type/piranha_awlways_attacks.json
+75da3029995880d45585a010d275466549514490 data/sullysmod/tags/entity_type/scares_tortoises.json
 08b9de1f2f76a9cd1ae03ffa9e5e2ec38f3e81ac data/sullysmod/tags/entity_type/spawn_in_amber.json

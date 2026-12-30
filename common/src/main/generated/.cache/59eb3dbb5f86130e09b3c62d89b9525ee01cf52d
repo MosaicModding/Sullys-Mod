@@ -1,4 +1,4 @@
-// 1.21.1	2026-12-27T01:33:14.950283	Loot Tables
+// 1.21.1	2026-12-30T03:54:19.2167427	Loot Tables
 a5363d3716447e69b830f687413913a89e80b656 data/sullysmod/loot_table/archaeology/gravel_petrified_sapling_tree.json
 16e77da8bd54e7247de8850a990ec4eaa3e1ca08 data/sullysmod/loot_table/archaeology/gravel_petrified_tree.json
 ddc8bc31a5ac0f0a32e91ed98023f41c9fa05cf9 data/sullysmod/loot_table/archaeology/overworld_artifacts.json
@@ -55,3 +55,4 @@ bbfcda9b20ecba9f17e85a1c755731cc758acbc0 data/sullysmod/loot_table/blocks/stripp
 8558376e98df4b5f1c207f3e88c56300167dba45 data/sullysmod/loot_table/entities/bouldering_zombie.json
 8e1d5a691dc25ac204e722703272c001a480c8c4 data/sullysmod/loot_table/entities/lanternfish.json
 01c31b13db640225003eb505a47aaa12dd5cf22d data/sullysmod/loot_table/entities/mauled.json
+00477b9d0105f20d264823a678867258da0cefbc data/sullysmod/loot_table/entities/piranha.json

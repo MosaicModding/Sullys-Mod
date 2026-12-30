@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry.datapack;
+package com.mosaicmodding.sullysmod.registry;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;

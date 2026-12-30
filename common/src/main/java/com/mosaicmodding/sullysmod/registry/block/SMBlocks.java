@@ -1,4 +1,4 @@
-package com.mosaicmodding.sullysmod.registry;
+package com.mosaicmodding.sullysmod.registry.block;
 
 import com.mosaicmodding.sullysmod.content.amber.*;
 import com.mosaicmodding.sullysmod.content.gourd.CarvedGourdBlock;
@@ -8,6 +8,7 @@ import com.mosaicmodding.sullysmod.content.gourd.GourdCropBlock;
 import com.mosaicmodding.sullysmod.content.petrified.PetrifiedSapling;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.core.events.StrippableBlockRegistryEvent;
+import com.mosaicmodding.sullysmod.registry.SMItems;
 import com.mosaicmodding.sullysmod.registry.properties.SMBlockProperties;
 import com.mosaicmodding.sullysmod.registry.registry_set.SimpleBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_set.WoodBlockRegistrySet;

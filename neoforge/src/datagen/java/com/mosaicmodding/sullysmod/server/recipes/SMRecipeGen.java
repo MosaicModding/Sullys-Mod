@@ -3,7 +3,7 @@ package com.mosaicmodding.sullysmod.server.recipes;
 import com.mosaicmodding.sullysmod.SullysMod;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
-import com.mosaicmodding.sullysmod.registry.SMBlocks;
+import com.mosaicmodding.sullysmod.registry.block.SMBlocks;
 import com.mosaicmodding.sullysmod.registry.SMItems;
 import com.mosaicmodding.sullysmod.registry.registry_set.SimpleBlockRegistrySet;
 import com.mosaicmodding.sullysmod.registry.registry_set.WoodBlockRegistrySet;
@@ -44,6 +44,7 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
 
         cookingRecipes(SMItems.LANTERNFISH.get(), SMItems.COOKED_LANTERNFISH.get(), 0.35F, withFeature(SMCommonConfig.LANTERNFISH.getSecond(), recipeOutput));
         cookingRecipes(SMItems.BUG_MEAT.get(), SMItems.COOKED_BUG_MEAT.get(), 0.35F, withFeature(SMCommonConfig.BUG_MEAT.getSecond(), recipeOutput));
+        cookingRecipes(SMItems.PIRANHA.get(), SMItems.COOKED_PIRANHA.get(), 0.35F, withFeature(SMCommonConfig.PIRANHA.getSecond(), recipeOutput));
 
         convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_SKETCHBOOK.get(), () -> Items.PAPER, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
         convertRecipe(RecipeCategory.MISC, SMArtifacts.LOST_JOURNAL.get(), () -> Items.PAPER, 2, withFeature(SMCommonConfig.ARTIFACTS.getSecond(), recipeOutput));
@@ -71,6 +72,12 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
         fixArtifactRecipe(SMArtifacts.FIXABLE_CUP.getLeft().get(), () -> Items.BRICK, SMArtifacts.FIXABLE_CUP.getRight().get(), recipeOutput);
         fixArtifactRecipe(SMArtifacts.FIXABLE_BOWL.getLeft().get(), () -> Items.BRICK, SMArtifacts.FIXABLE_BOWL.getRight().get(), recipeOutput);
 
+        lanternRecipe(RecipeCategory.DECORATIONS, SMBlocks.CARVED_MINIMU_GOURD.get(), SMBlocks.MINIMU_GOURD_LANTERN.get(), withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+        lanternRecipe(RecipeCategory.DECORATIONS, SMBlocks.CARVED_GIGANTO_GOURD.get(), SMBlocks.GIGANTO_GOURD_LANTERN.get(), withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+
+        convertRecipe(RecipeCategory.FOOD, SMBlocks.MINIMU_GOURD.get(), SMItems.MINIMU_SEEDS.get(), 4, withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+        convertRecipe(RecipeCategory.FOOD, SMBlocks.GIGANTO_GOURD.get(), SMItems.GIGANTO_SEEDS.get(), 4, withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+
         ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, Items.ARROW, 4)
                 .define('#', Items.STICK).define('X', SMArtifacts.ARROWHEAD.get()).define('Y', Items.FEATHER)
                 .pattern("X").pattern("#").pattern("Y")
@@ -86,11 +93,18 @@ public class SMRecipeGen extends ChromaticaRecipeProvider {
                 .unlockedBy(getHasName(SMItems.GIGANTO_SLICE.get()), has(SMItems.GIGANTO_SLICE.get()))
                 .save(withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
 
-        lanternRecipe(RecipeCategory.DECORATIONS, SMBlocks.CARVED_MINIMU_GOURD.get(), SMBlocks.MINIMU_GOURD_LANTERN.get(), withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
-        lanternRecipe(RecipeCategory.DECORATIONS, SMBlocks.CARVED_GIGANTO_GOURD.get(), SMBlocks.GIGANTO_GOURD_LANTERN.get(), withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, Items.ARROW, 4)
+                .define('#', Items.STICK).define('X', SMItems.PIRANHA_TOOTH.get()).define('Y', Items.FEATHER)
+                .pattern("X").pattern("#").pattern("Y")
+                .unlockedBy(getHasName(Items.FEATHER), has(Items.FEATHER))
+                .unlockedBy(getHasName(SMItems.PIRANHA_TOOTH.get()), has(SMItems.PIRANHA_TOOTH.get()))
+                .save(withFeature(SMCommonConfig.PIRANHA.getSecond(), recipeOutput), path("arrow_from_piranha_tooth"));
 
-        convertRecipe(RecipeCategory.FOOD, SMBlocks.MINIMU_GOURD.get(), SMItems.MINIMU_SEEDS.get(), 4, withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
-        convertRecipe(RecipeCategory.FOOD, SMBlocks.GIGANTO_GOURD.get(), SMItems.GIGANTO_SEEDS.get(), 4, withFeature(SMCommonConfig.GOURDS.getSecond(), recipeOutput));
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, SMItems.THROWING_KNIFE.get())
+                .define('#', Items.STICK).define('X', SMItems.PIRANHA_TOOTH.get())
+                .pattern(" X").pattern("# ")
+                .unlockedBy(getHasName(SMItems.PIRANHA_TOOTH.get()), has(SMItems.PIRANHA_TOOTH.get()))
+                .save(withFeature(SMCommonConfig.THROWING_KNIFE.getSecond(), recipeOutput));
     }
 
     private void createForBlockSet(SimpleBlockRegistrySet blockSet, RecipeOutput recipeOutput) {
