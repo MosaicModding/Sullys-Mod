@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.registry;
 
-import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
+import com.mosaicmodding.sullysmod.core.constants.SMTextDefinitions;
 import com.mosaicmodding.sullysmod.core.events.BrewingRecipeEvent;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
@@ -66,7 +66,7 @@ public class SMPotions {
             customName = name;
         }
 
-        SMConstants.Text.addPotionTranslation(obj, customName);
+        SMTextDefinitions.addPotionTranslation(obj, customName);
         return obj;
     }
 

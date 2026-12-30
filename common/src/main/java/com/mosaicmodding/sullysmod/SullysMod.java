@@ -1,8 +1,8 @@
 package com.mosaicmodding.sullysmod;
 
 import com.mosaicmodding.sullysmod.client.SullysModClient;
-import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
+import com.mosaicmodding.sullysmod.core.constants.SMTextDefinitions;
 import com.mosaicmodding.sullysmod.platform.SMPlatHelper;
 import com.mosaicmodding.sullysmod.registry.*;
 import com.mosaicmodding.sullysmod.registry.block.SMBlockEntityTypes;
@@ -26,7 +26,7 @@ public class SullysMod {
 
     public static void init() {
         SMCommonConfig.init();
-        SMConstants.Text.init();
+        SMTextDefinitions.init();
 
         SMItems.init();
         SMBlocks.init();

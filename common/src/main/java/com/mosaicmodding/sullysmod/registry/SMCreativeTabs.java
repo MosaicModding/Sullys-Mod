@@ -1,10 +1,10 @@
 package com.mosaicmodding.sullysmod.registry;
 
 import com.mosaicmodding.sullysmod.SullysMod;
-import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
+import com.mosaicmodding.sullysmod.core.constants.SMTextDefinitions;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
 import net.mehvahdjukaar.moonlight.api.platform.TabAdderHelper;
@@ -22,11 +22,11 @@ import static com.mosaicmodding.sullysmod.registry.block.SMBlocks.*;
 public class SMCreativeTabs {
 
     public static final RegSupplier<CreativeModeTab> CONTENT_TAB = RegHelper.registerCreativeModeTab(path(SullysMod.ID), builder ->
-        builder.title(SMConstants.Text.MOD_TAB).icon(() -> CARVED_MINIMU_GOURD.get().asItem().getDefaultInstance()).build()
+        builder.title(SMTextDefinitions.MOD_TAB).icon(() -> CARVED_MINIMU_GOURD.get().asItem().getDefaultInstance()).build()
     );
 
     public static final RegSupplier<CreativeModeTab> ARTIFACTS_TAB = RegHelper.registerCreativeModeTab(path(SullysMod.ID).withSuffix("_artifacts"), builder ->
-            builder.title(SMConstants.Text.ARTIFACTS_TAB).icon(() -> SMArtifacts.BROKEN_FANCY_DAGGER.get().asItem().getDefaultInstance()).build()
+            builder.title(SMTextDefinitions.ARTIFACTS_TAB).icon(() -> SMArtifacts.BROKEN_FANCY_DAGGER.get().asItem().getDefaultInstance()).build()
     );
 
     public static void registerItemsToTabs(RegHelper.ItemToTabEvent event) {

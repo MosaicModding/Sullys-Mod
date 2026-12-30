@@ -1,10 +1,10 @@
 package com.mosaicmodding.sullysmod.client;
 
 import com.mosaicmodding.sullysmod.SullysMod;
-import com.mosaicmodding.sullysmod.core.SMConstants;
 import com.mosaicmodding.sullysmod.core.SMUtils;
 import com.mosaicmodding.sullysmod.core.config.SMClientConfig;
 import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
+import com.mosaicmodding.sullysmod.core.constants.SMTextDefinitions;
 import dev.uraneptus.chromatica_language.provider.ChromaticaDefaultLangProvider;
 import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.minecraft.data.PackOutput;
@@ -41,12 +41,12 @@ public class SMLanguageGen extends ChromaticaDefaultLangProvider {
 
         forStringMap(SMCommonConfig.HOLDER.getMissingTranslations());
         forStringMap(SMClientConfig.HOLDER.getMissingTranslations());
-        if (!SMConstants.Text.TRANSLATABLES.isEmpty()) {
-            forStringMap(SMConstants.Text.TRANSLATABLES);
+        if (!SMTextDefinitions.TRANSLATABLES.isEmpty()) {
+            forStringMap(SMTextDefinitions.TRANSLATABLES);
         }
 
-        if (!SMConstants.Text.POTION_TRANSLATIONS.isEmpty()) {
-            SMConstants.Text.POTION_TRANSLATIONS.forEach(this::addPotionsForEffect);
+        if (!SMTextDefinitions.POTION_TRANSLATIONS.isEmpty()) {
+            SMTextDefinitions.POTION_TRANSLATIONS.forEach(this::addPotionsForEffect);
         }
 
 

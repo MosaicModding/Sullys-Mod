@@ -1,7 +1,7 @@
 package com.mosaicmodding.sullysmod.registry;
 
 import com.mosaicmodding.sullysmod.content.artifacts.*;
-import com.mosaicmodding.sullysmod.core.SMConstants;
+import com.mosaicmodding.sullysmod.core.constants.SMTextDefinitions;
 import com.mosaicmodding.sullysmod.registry.properties.SMBlockProperties;
 import com.mosaicmodding.sullysmod.registry.properties.SMFoods;
 import com.mosaicmodding.sullysmod.registry.properties.SMItemProperties;
@@ -164,7 +164,7 @@ public class SMArtifacts {
 
     private static RegSupplier<Item> registerArtifact(String name, String description, Supplier<Item> item, int price) {
         RegSupplier<Item> object = RegHelper.registerItem(path(name), item);
-        SMConstants.Text.artifactDesc(name, description);
+        SMTextDefinitions.artifactDesc(name, description);
         MOD_ARTIFACTS.add(object);
         TRADES.put(object, price);
         return object;

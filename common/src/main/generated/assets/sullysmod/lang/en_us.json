@@ -293,5 +293,8 @@
   "sullysmod.configuration.vanilla_spawn_modifications.spider_jungle_replacement_rate": "Spider Jungle Replacement Rate",
   "sullysmod.configuration.vanilla_spawn_modifications.spider_jungle_replacement_rate.description": "Sets a percentage for how many vanilla spiders should be replaced by jungle spiders in jungle biomes.",
   "sullysmod.configuration.vanilla_spawn_modifications.zombie_deepslate_replacement_rate": "Zombie Deepslate Replacement Rate",
-  "sullysmod.configuration.vanilla_spawn_modifications.zombie_deepslate_replacement_rate.description": "Sets a percentage for how many vanilla zombies should be replaced by bouldering zombies in deepslate levels."
+  "sullysmod.configuration.vanilla_spawn_modifications.zombie_deepslate_replacement_rate.description": "Sets a percentage for how many vanilla zombies should be replaced by bouldering zombies in deepslate levels.",
+  "sullysmod.item.modifiers.thrown": "When Thrown:",
+  "sullysmod.item.throwing_knife.damage": " 2 Attack Damage",
+  "sullysmod.item.throwing_knife.damage.air": " 4 Airborne Bonus"
 }
