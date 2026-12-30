@@ -32,6 +32,7 @@ public class SMTags {
         public static final TagKey<Block> MELTS_AMBER = modTag("melts_amber");
         public static final TagKey<Block> IS_PETRIFIED = modTag("is_petrified");
         public static final TagKey<Block> GOURD_GROWS_ON = modTag("gourd_grows_on");
+        public static final TagKey<Block> PROJECTILES_BOUNCE_ON = modTag("projectiles_bounce_on");
 
         public static TagKey<Block> modTag(String id) {
             return createModTag(Registries.BLOCK, id);

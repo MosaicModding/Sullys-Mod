@@ -4,8 +4,6 @@ import net.mehvahdjukaar.moonlight.api.misc.RegSupplier;
 import net.mehvahdjukaar.moonlight.api.platform.RegHelper;
 import net.minecraft.sounds.SoundEvent;
 
-import java.util.function.Supplier;
-
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
 
 public class SMSoundEvents {

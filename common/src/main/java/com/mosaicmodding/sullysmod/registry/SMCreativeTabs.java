@@ -16,8 +16,8 @@ import net.minecraft.world.item.Items;
 import java.util.function.Supplier;
 
 import static com.mosaicmodding.sullysmod.core.SMUtils.path;
-import static com.mosaicmodding.sullysmod.registry.block.SMBlocks.*;
 import static com.mosaicmodding.sullysmod.registry.SMItems.*;
+import static com.mosaicmodding.sullysmod.registry.block.SMBlocks.*;
 
 public class SMCreativeTabs {
 
