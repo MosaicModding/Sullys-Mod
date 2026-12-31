@@ -147,7 +147,7 @@ public class MauledEntity extends AbstractSkeleton {
     }
 
     @Override
-    protected SoundEvent getStepSound() {
+    public SoundEvent getStepSound() {
         return SMSoundEvents.MAULED_STEP.get();
     }
 }
