@@ -4,15 +4,13 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import com.mosaicmodding.sullysmod.client.model.entity.PiranhaModel;
 import com.mosaicmodding.sullysmod.content.piranha.PiranhaEntity;
+import com.mosaicmodding.sullysmod.core.constants.SMTextureDefinitions;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 
-import static com.mosaicmodding.sullysmod.core.SMUtils.path;
-
 public class PiranhaRenderer<E extends PiranhaEntity> extends MobRenderer<E, PiranhaModel<E>> {
-    private static final ResourceLocation TEXTURE = path("textures/entity/piranha/piranha.png");
 
     public PiranhaRenderer(EntityRendererProvider.Context context) {
         super(context, new PiranhaModel<>(context.bakeLayer(PiranhaModel.LAYER_LOCATION)), 0.3F);
@@ -35,6 +33,6 @@ public class PiranhaRenderer<E extends PiranhaEntity> extends MobRenderer<E, Pir
 
     @Override
     public ResourceLocation getTextureLocation(E entity) {
-        return TEXTURE;
+        return SMTextureDefinitions.PIRANHA;
     }
 }

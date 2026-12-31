@@ -5,15 +5,13 @@ import com.mojang.math.Axis;
 import com.mosaicmodding.sullysmod.client.model.entity.LanternfishModel;
 import com.mosaicmodding.sullysmod.client.rendering.entity.layer.LanternfishGlowLayer;
 import com.mosaicmodding.sullysmod.content.lanternfish.LanternfishEntity;
+import com.mosaicmodding.sullysmod.core.constants.SMTextureDefinitions;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 
-import static com.mosaicmodding.sullysmod.core.SMUtils.path;
-
 public class LanternfishRenderer <E extends LanternfishEntity> extends MobRenderer<E, LanternfishModel<E>> {
-    public static final ResourceLocation TEXTURE = path("textures/entity/lanternfish/lanternfish.png");
 
     public LanternfishRenderer(EntityRendererProvider.Context context) {
         super(context, new LanternfishModel<>(context.bakeLayer(LanternfishModel.LAYER_LOCATION)), 0.3F);
@@ -22,7 +20,7 @@ public class LanternfishRenderer <E extends LanternfishEntity> extends MobRender
 
     @Override
     public ResourceLocation getTextureLocation(E pEntity) {
-        return TEXTURE;
+        return SMTextureDefinitions.LANTERNFISH;
     }
 
     protected void setupRotations(E pEntityLiving, PoseStack poseStack, float bob, float yBodyRot, float partialTick, float scale) {

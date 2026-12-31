@@ -10,9 +10,9 @@ import com.mosaicmodding.sullysmod.client.rendering.entity.BoulderingZombieRende
 import com.mosaicmodding.sullysmod.client.rendering.entity.LanternfishRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.MauledRenderer;
 import com.mosaicmodding.sullysmod.client.rendering.entity.PiranhaRenderer;
-import com.mosaicmodding.sullysmod.client.rendering.item_extensions.CarvedGourdExtension;
+import com.mosaicmodding.sullysmod.client.rendering.item_extensions.BasicScreenOverlayExtension;
 import com.mosaicmodding.sullysmod.client.rendering.item_extensions.MinersHelmetExtension;
-import com.mosaicmodding.sullysmod.client.rendering.item_extensions.SmallDentedHelmetExtension;
+import com.mosaicmodding.sullysmod.core.constants.SMTextureDefinitions;
 import com.mosaicmodding.sullysmod.registry.SMArtifacts;
 import com.mosaicmodding.sullysmod.registry.SMParticleTypes;
 import com.mosaicmodding.sullysmod.registry.block.SMBlockEntityTypes;
@@ -72,9 +72,9 @@ public class SMClientRegistration {
     @EventCalled
     private static void registerItemRenderExtensions(ClientHelper.ItemRendererEvent event) {
         event.register(SMArtifacts.MINERS_HELMET.get(), new MinersHelmetExtension());
-        event.register(SMArtifacts.SMALL_DENTED_HELMET.get(), new SmallDentedHelmetExtension());
-        event.register(SMBlocks.CARVED_GIGANTO_GOURD.get(), new CarvedGourdExtension("giganto"));
-        event.register(SMBlocks.CARVED_MINIMU_GOURD.get(), new CarvedGourdExtension("minimu"));
+        event.register(SMArtifacts.SMALL_DENTED_HELMET.get(), new BasicScreenOverlayExtension(SMTextureDefinitions.SMALL_DENTED_HELMET_OVERLAY));
+        event.register(SMBlocks.CARVED_GIGANTO_GOURD.get(), new BasicScreenOverlayExtension(SMTextureDefinitions.GIGANTO_GOURD_OVERLAY));
+        event.register(SMBlocks.CARVED_MINIMU_GOURD.get(), new BasicScreenOverlayExtension(SMTextureDefinitions.MINIMU_GOURD_OVERLAY));
     }
 
     public static void init() {
