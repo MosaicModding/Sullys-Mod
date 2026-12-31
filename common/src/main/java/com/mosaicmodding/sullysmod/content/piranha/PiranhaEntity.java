@@ -1,5 +1,6 @@
 package com.mosaicmodding.sullysmod.content.piranha;
 
+import com.mosaicmodding.sullysmod.core.config.SMCommonConfig;
 import com.mosaicmodding.sullysmod.registry.SMItems;
 import com.mosaicmodding.sullysmod.registry.SMTags;
 import com.mosaicmodding.sullysmod.registry.sound.SMSoundEvents;
@@ -54,7 +55,7 @@ public class PiranhaEntity extends AbstractSchoolingFish implements NeutralMob {
     private static final double WATER_LEAP_VERTICAL_GRAVITY = 0.08D;
     private static final double WATER_LEAP_HORIZONTAL_DRAG = 0.91D;
     private static final int WATER_SEARCH_INTERVAL_TICKS = 20;
-    private static int attackLeapCooldownTicks = 400; //TODO turn this into a config value
+
     private static final EntityDataAccessor<Integer> DATA_REMAINING_ANGER_TIME = SynchedEntityData.defineId(PiranhaEntity.class, EntityDataSerializers.INT);
     private static final UniformInt PERSISTENT_ANGER_TIME = TimeUtil.rangeOfSeconds(5, 10);
     private static final EntityDataAccessor<Boolean> HAS_BOAT_TARGET = SynchedEntityData.defineId(PiranhaEntity.class, EntityDataSerializers.BOOLEAN);
@@ -62,6 +63,7 @@ public class PiranhaEntity extends AbstractSchoolingFish implements NeutralMob {
     private static final EntityDataAccessor<Boolean> IS_FLOPPING = SynchedEntityData.defineId(PiranhaEntity.class, EntityDataSerializers.BOOLEAN);
     // This just checks if the piranha is intentionally jumping and not flopping. (Mostly used for rotating the fish)
     private static final EntityDataAccessor<Boolean> IS_LEAPING = SynchedEntityData.defineId(PiranhaEntity.class, EntityDataSerializers.BOOLEAN);
+
     public final AnimationState swimState = new AnimationState();
     public final AnimationState angrySwimState = new AnimationState();
     @Nullable
@@ -276,7 +278,7 @@ public class PiranhaEntity extends AbstractSchoolingFish implements NeutralMob {
     }
 
     private void startAttackLeapCooldown() {
-        this.nextAttackLeapGameTime = this.level().getGameTime() + attackLeapCooldownTicks;
+        this.nextAttackLeapGameTime = this.level().getGameTime() + (SMCommonConfig.PIRANHA_ATTACK_LEAP_COOLDOWN.get() * 20L);
     }
 
     private float getYawTowards(double targetX, double targetZ) {

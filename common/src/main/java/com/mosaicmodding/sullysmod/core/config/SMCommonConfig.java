@@ -50,6 +50,7 @@ public class SMCommonConfig {
     public static final Pair<Supplier<Boolean>, String> PIRANHA_FEATURES;
     public static final Pair<Supplier<Boolean>, String> PIRANHA;
     public static final Pair<Supplier<Boolean>, String> THROWING_KNIFE;
+    public static final Supplier<Integer> PIRANHA_ATTACK_LEAP_COOLDOWN;
 
     public static final Pair<Supplier<Boolean>, String> JADE_FEATURES;
     public static final Pair<Supplier<Boolean>, String> ORE_GENERATION;
@@ -111,6 +112,9 @@ public class SMCommonConfig {
         PIRANHA_FEATURES = handleNamedFeature("piranha_features", builder::pushFeature);
         PIRANHA = handleNamedFeature("piranha", builder::feature);
         THROWING_KNIFE = handleNamedFeature("throwing_knife", builder::feature);
+        PIRANHA_ATTACK_LEAP_COOLDOWN = builder
+                .comment("Defines how long the piranha has to wait to start a new jumping attack. (Seconds)")
+                .define("piranha_attack_leap_cooldown", 20, 0, 60);
         builder.pop();
 
         JADE_FEATURES = handleNamedFeature("jade_features", builder::pushFeature);
